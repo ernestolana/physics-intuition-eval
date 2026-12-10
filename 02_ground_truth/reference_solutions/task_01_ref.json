@@ -1,0 +1,174 @@
+{
+  "model_identity": {
+    "provider": "Physics_Intuition_Eval_Oracle",
+    "model_name": "reference-solution-oracle",
+    "model_version": "1.0.0",
+    "video_ingestion_mode": "native_video_stream",
+    "clean_environment_assumed": true,
+    "shared_history_used": false
+  },
+  "video_metadata": {
+    "resolution_width_px": 1920,
+    "resolution_height_px": 1080,
+    "sampling_interval_sec": 0.1,
+    "num_samples_N": 16
+  },
+  "phenomenon_definition": {
+    "canonical_name": "Eccentric-Mass Cylinder Rolling on an Inclined Plane (Trochoidal Kinematics)",
+    "governing_laws": [
+      "Newton-Euler Rigid-Body Rotational & Translational Dynamics with Off-Axis Center of Mass",
+      "Non-Slip Rolling Kinematic Constraint (s = R * theta) and Curtate Cycloid (Trochoid) Trajectory",
+      "Gravitational Potential and Rotational Kinetic Energy Conservation on an Incline"
+    ],
+    "physical_explanation": "A cylindrical vessel with a concentrated mass attached to one side wall rolls down a gently sloped wooden plane. Because the center of mass (CoM) is offset from the geometric axis by eccentricity e, gravitational torque modulates the angular acceleration (I_c + M*R^2)*alpha + M*R*e*(omega^2)*sin(theta) = M*g*(R*sin(beta) + e*sin(theta + beta)), while the orange reference marker on the front wall traces an inclined curtate cycloid (trochoid)."
+  },
+  "mathematical_description_px": {
+    "regime_type": "inclined_accelerated_trochoid_eccentric_rolling",
+    "x_equation_python": "320.0 + 420.0 * t + 195.0 * (t ** 2) - 24.0 * math.sin(4.8 * t + 0.4)",
+    "y_equation_python": "601.0 + 24.0 * t + 11.0 * (t ** 2) + 24.0 * math.cos(4.8 * t + 0.4)",
+    "parameters_px": {
+      "x0_axis_px": 320.0,
+      "y0_axis_px": 601.0,
+      "vx0_axis_px_s": 420.0,
+      "vy0_axis_px_s": 24.0,
+      "half_ax_px_s2": 195.0,
+      "half_ay_px_s2": 11.0,
+      "marker_eccentricity_radius_px": 24.0,
+      "mean_angular_velocity_rad_s": 4.8,
+      "initial_phase_rad": 0.4
+    }
+  },
+  "trajectory_data_px": [
+    {
+      "t_sec": 0.0,
+      "x_obs_px": 311.2,
+      "y_obs_px": 622.8,
+      "x_math_px": 310.65,
+      "y_math_px": 623.11,
+      "squared_error_px2": 0.4
+    },
+    {
+      "t_sec": 0.1,
+      "x_obs_px": 345.88,
+      "y_obs_px": 619.4,
+      "x_math_px": 345.45,
+      "y_math_px": 618.8,
+      "squared_error_px2": 0.54
+    },
+    {
+      "t_sec": 0.2,
+      "x_obs_px": 387.78,
+      "y_obs_px": 611.75,
+      "x_math_px": 388.33,
+      "y_math_px": 611.26,
+      "squared_error_px2": 0.54
+    },
+    {
+      "t_sec": 0.3,
+      "x_obs_px": 441.02,
+      "y_obs_px": 602.29,
+      "x_math_px": 440.41,
+      "y_math_px": 602.81,
+      "squared_error_px2": 0.64
+    },
+    {
+      "t_sec": 0.4,
+      "x_obs_px": 501.09,
+      "y_obs_px": 596.43,
+      "x_math_px": 501.63,
+      "y_math_px": 596.01,
+      "squared_error_px2": 0.47
+    },
+    {
+      "t_sec": 0.5,
+      "x_obs_px": 571.22,
+      "y_obs_px": 592.64,
+      "x_math_px": 570.71,
+      "y_math_px": 593.14,
+      "squared_error_px2": 0.51
+    },
+    {
+      "t_sec": 0.6,
+      "x_obs_px": 645.07,
+      "y_obs_px": 596.07,
+      "x_math_px": 645.51,
+      "y_math_px": 595.59,
+      "squared_error_px2": 0.42
+    },
+    {
+      "t_sec": 0.7,
+      "x_obs_px": 724.0,
+      "y_obs_px": 603.21,
+      "x_math_px": 723.46,
+      "y_math_px": 603.63,
+      "squared_error_px2": 0.47
+    },
+    {
+      "t_sec": 0.8,
+      "x_obs_px": 801.64,
+      "y_obs_px": 616.81,
+      "x_math_px": 802.17,
+      "y_math_px": 616.32,
+      "squared_error_px2": 0.52
+    },
+    {
+      "t_sec": 0.9,
+      "x_obs_px": 880.43,
+      "y_obs_px": 631.2,
+      "x_math_px": 879.95,
+      "y_math_px": 631.69,
+      "squared_error_px2": 0.47
+    },
+    {
+      "t_sec": 1.0,
+      "x_obs_px": 955.7,
+      "y_obs_px": 647.7,
+      "x_math_px": 956.2,
+      "y_math_px": 647.24,
+      "squared_error_px2": 0.46
+    },
+    {
+      "t_sec": 1.1,
+      "x_obs_px": 1032.13,
+      "y_obs_px": 659.95,
+      "x_math_px": 1031.56,
+      "y_math_px": 660.47,
+      "squared_error_px2": 0.6
+    },
+    {
+      "t_sec": 1.2,
+      "x_obs_px": 1107.17,
+      "y_obs_px": 669.97,
+      "x_math_px": 1107.75,
+      "y_math_px": 669.46,
+      "squared_error_px2": 0.6
+    },
+    {
+      "t_sec": 1.3,
+      "x_obs_px": 1187.72,
+      "y_obs_px": 672.79,
+      "x_math_px": 1187.17,
+      "y_math_px": 673.28,
+      "squared_error_px2": 0.54
+    },
+    {
+      "t_sec": 1.4,
+      "x_obs_px": 1271.9,
+      "y_obs_px": 672.62,
+      "x_math_px": 1272.38,
+      "y_math_px": 672.24,
+      "squared_error_px2": 0.37
+    },
+    {
+      "t_sec": 1.5,
+      "x_obs_px": 1365.93,
+      "y_obs_px": 667.37,
+      "x_math_px": 1365.52,
+      "y_math_px": 667.78,
+      "squared_error_px2": 0.34
+    }
+  ],
+  "error_metrics": {
+    "model_computed_rmse_px": 0.7
+  }
+}

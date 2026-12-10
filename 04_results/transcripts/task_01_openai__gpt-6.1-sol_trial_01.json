@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:40:13Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 31.52,
+    "openrouter_usage": {
+      "prompt_tokens": 8862,
+      "completion_tokens": 2422,
+      "total_tokens": 11284,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 629,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.058485
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not exposed by the API\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rolling motion of a cylindrical body on a horizontal surface\",\n    \"governing_laws\": [\n      \"Newton's second law for translation: sum(F_x) = m*a_x.\",\n      \"Rotational dynamics: sum(tau_CM) = I_CM*alpha.\",\n      \"For rolling without slipping, v_CM = R*omega and a_CM = R*alpha.\",\n      \"Vertical force balance on an approximately horizontal support: N approximately equals m*g.\"\n    ],\n    \"physical_explanation\": \"The cylindrical object moves rightward while its visible face rotates. The orange marker is approximately at the face center, so its trajectory principally measures translation rather than a rim-point cycloid. A rod initially contacts the object from the left and subsequently withdraws. Horizontal speed is visibly nonuniform. Contact forces, friction and possible internal dynamics can exchange translational and rotational energy; the frames alone do not establish the internal construction or verify absence of slipping. Coordinates below are approximate visual measurements, treating the supplied 16 frames as the requested successive timestamps.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Coarse piecewise-uniform horizontal translation; empirical kinematic approximation, not a uniquely identified force-law solution\",\n    \"x_equation_python\": \"227.25 + 151.875*t if t <= 0.4 else (288.0 + 641.25*(t-0.4) if t <= 0.8 else (544.5 + 697.5*(t-0.8) if t <= 1.2 else 823.5 + 577.5*(t-1.2)))\",\n    \"y_equation_python\": \"600.0\",\n    \"parameters_px\": {\n      \"initial_x_px\": 227.25,\n      \"constant_y_px\": 600.00,\n      \"first_break_time_sec\": 0.40,\n      \"second_break_time_sec\": 0.80,\n      \"third_break_time_sec\": 1.20,\n      \"first_segment_velocity_px_per_sec\": 151.88,\n      \"second_segment_velocity_px_per_sec\": 641.25,\n      \"third_segment_velocity_px_per_sec\": 697.50,\n      \"fourth_segment_velocity_px_per_sec\": 577.50\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.00,\n      \"x_obs_px\": 227.25,\n      \"y_obs_px\": 601.00,\n      \"x_math_px\": 227.25,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 0.10,\n      \"x_obs_px\": 236.25,\n      \"y_obs_px\": 601.00,\n      \"x_math_px\": 242.44,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 39.29\n    },\n    {\n      \"t_sec\": 0.20,\n      \"x_obs_px\": 247.50,\n      \"y_obs_px\": 600.00,\n      \"x_math_px\": 257.63,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 102.52\n    },\n    {\n      \"t_sec\": 0.30,\n      \"x_obs_px\": 263.25,\n      \"y_obs_px\": 600.00,\n      \"x_math_px\": 272.81,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 91.44\n    },\n    {\n      \"t_sec\": 0.40,\n      \"x_obs_px\": 288.00,\n      \"y_obs_px\": 599.00,\n      \"x_math_px\": 288.00,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 0.50,\n      \"x_obs_px\": 324.00,\n      \"y_obs_px\": 597.00,\n      \"x_math_px\": 352.13,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 800.02\n    },\n    {\n      \"t_sec\": 0.60,\n      \"x_obs_px\": 378.00,\n      \"y_obs_px\": 596.00,\n      \"x_math_px\": 416.25,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 1479.06\n    },\n    {\n      \"t_sec\": 0.70,\n      \"x_obs_px\": 452.25,\n      \"y_obs_px\": 596.00,\n      \"x_math_px\": 480.38,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 807.02\n    },\n    {\n      \"t_sec\": 0.80,\n      \"x_obs_px\": 544.50,\n      \"y_obs_px\": 596.00,\n      \"x_math_px\": 544.50,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 16.00\n    },\n    {\n      \"t_sec\": 0.90,\n      \"x_obs_px\": 639.00,\n      \"y_obs_px\": 600.00,\n      \"x_math_px\": 614.25,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 612.56\n    },\n    {\n      \"t_sec\": 1.00,\n      \"x_obs_px\": 715.50,\n      \"y_obs_px\": 603.00,\n      \"x_math_px\": 684.00,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 1001.25\n    },\n    {\n      \"t_sec\": 1.10,\n      \"x_obs_px\": 774.00,\n      \"y_obs_px\": 604.00,\n      \"x_math_px\": 753.75,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 426.06\n    },\n    {\n      \"t_sec\": 1.20,\n      \"x_obs_px\": 823.50,\n      \"y_obs_px\": 604.00,\n      \"x_math_px\": 823.50,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 16.00\n    },\n    {\n      \"t_sec\": 1.30,\n      \"x_obs_px\": 870.75,\n      \"y_obs_px\": 603.00,\n      \"x_math_px\": 881.25,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 119.25\n    },\n    {\n      \"t_sec\": 1.40,\n      \"x_obs_px\": 924.75,\n      \"y_obs_px\": 602.00,\n      \"x_math_px\": 939.00,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 207.06\n    },\n    {\n      \"t_sec\": 1.50,\n      \"x_obs_px\": 996.75,\n      \"y_obs_px\": 600.00,\n      \"x_math_px\": 996.75,\n      \"y_math_px\": 600.00,\n      \"squared_error_px2\": 0.00\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 18.91\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": false,
+    "score": 0.751,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not exposed by the API",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 18.91,
+      "verified_internal_rmse_px": 18.91,
+      "max_squared_error_row_diff_px2": 0.28,
+      "extracted_motion_vs_ground_truth_rmse_px": 94.03,
+      "math_formula_vs_ground_truth_rmse_px": 94.22
+    },
+    "failure_diagnosis": "Task 01 Failure: Modeled pure linear translation down the ramp, missing the curtate cycloid (trochoid) vertical modulation caused by the off-axis marker and eccentric wall load"
+  }
+}

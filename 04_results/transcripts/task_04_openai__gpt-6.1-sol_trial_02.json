@@ -1,0 +1,51 @@
+{
+  "trial_metadata": {
+    "task_id": "task_04",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-06T17:41:07Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_04_prompt.md",
+    "video_file": "01_videos/task_04.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 15.29,
+    "openrouter_usage": {
+      "prompt_tokens": 8797,
+      "completion_tokens": 613,
+      "total_tokens": 9410,
+      "prompt_tokens_details": {
+        "cached_tokens": 8704,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.031187
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not exposed by the API context\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 61\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Damped free flexural vibration of a cantilever-like elastic strip\",\n    \"governing_laws\": [\n      \"Newton's second law: inertia balances elastic restoring forces and dissipative forces.\",\n      \"Elastic bending: M = EI*kappa; the linear Euler\u2013Bernoulli approximation gives rho*A*w_tt + c*w_t + EI*w_ssss = 0.\",\n      \"For a dominant underdamped mode, q_tt + 2*beta*q_t + omega_n^2*q = 0.\"\n    ],\n    \"physical_explanation\": \"The black flexible object is held near the right edge, initially bent by another hand, and released. Its orange-marked free end oscillates about a resting configuration with decreasing amplitude. Elastic bending energy exchanges with kinetic energy, while material damping, air resistance, and losses at the hand-held support dissipate energy. The initial large deformation can produce nonlinear motion; a damped single-mode oscillator is an approximate description after the amplitude decreases. The supplied frames support this identification, but do not expose reliable frame timestamps. Consequently, assigning the visible centroids to the requested 0.10-second sampling grid, fitting time-dependent parameters, and reporting a numerical RMSE would require unsupported assumptions.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Initially large-deflection free vibration, followed by approximately underdamped small-deflection vibration. A local pixel-coordinate model would be x(t)=x_eq+Ax*exp(-beta*(t-t_release))*cos(omega_d*(t-t_release)+phi_x), with an analogous expression for y(t), applicable after release. No numerical fit is reported because the supplied frame-to-time mapping is unavailable. Null equations and an empty trajectory denote unavailable measurements, not zero motion.\",\n    \"x_equation_python\": null,\n    \"y_equation_python\": null,\n    \"parameters_px\": {}\n  },\n  \"trajectory_data_px\": [],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": null\n  }\n}",
+  "grader_result": {
+    "task_id": "task_04",
+    "passed": false,
+    "score": 0.2,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not exposed by the API context",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 0,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon."
+    },
+    "failure_diagnosis": "Trajectory array contains fewer than 5 valid numeric timestamps (0)."
+  }
+}

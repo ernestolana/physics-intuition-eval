@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-10T04:43:52Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 58.56,
+    "openrouter_usage": {
+      "prompt_tokens": 10865,
+      "completion_tokens": 5733,
+      "total_tokens": 16598,
+      "cost": 0.31624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.31624,
+        "upstream_inference_prompt_cost": 0.08692,
+        "upstream_inference_completions_cost": 0.22932
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3523,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Anthropic\",\n    \"model_name\": \"Claude\",\n    \"model_version\": \"unknown\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rolling motion of a cylinder on a horizontal surface after an impulsive push (rolling without slipping)\",\n    \"governing_laws\": [\n      \"Newton's second law for translation (F = m a) and impulse-momentum theorem\",\n      \"Rotational dynamics (tau = I alpha) with the rolling constraint v_cm = omega R\",\n      \"Static and rolling friction at the contact line\",\n      \"Trochoid kinematics for a marker offset from the rotation axis\"\n    ],\n    \"physical_explanation\": \"A white cylinder lying on its side on a level wooden board is pushed from the left by a rod, so it accelerates from near rest during contact. After the rod separates, the cylinder rolls to the right along the board, with friction at the contact line enforcing v_cm = omega R. The orange marker sits on the circular end face close to the axis, so it moves almost purely horizontally with only a few pixels of vertical wobble. Its horizontal speed rises, dips and rises again, which is consistent with a small trochoidal modulation on top of the centre-of-mass motion, although the dip is larger than the marker's small visible offset would explain. The model below is therefore an empirical fit (logistic push phase plus a late quadratic term), not a first-principles derivation.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Impulsive push acceleration followed by rolling; empirical logistic-plus-quadratic fit of horizontal position with constant height\",\n    \"x_equation_python\": \"220.07 + 600.0/(1.0 + math.exp(-(t - 0.76)/0.17)) + 470.0*max(0.0, t - 0.9)**2\",\n    \"y_equation_python\": \"597.75 + 0.0*t\",\n    \"parameters_px\": {\n      \"x0_px\": 220.07,\n      \"logistic_amplitude_px\": 600.0,\n      \"logistic_center_sec\": 0.76,\n      \"logistic_tau_sec\": 0.17,\n      \"late_quadratic_coeff_px_per_s2\": 470.0,\n      \"late_quadratic_onset_sec\": 0.9,\n      \"y0_px\": 597.75\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.0, \"x_obs_px\": 227.07, \"y_obs_px\": 598.03, \"x_math_px\": 226.86, \"y_math_px\": 597.75, \"squared_error_px2\": 0.12},\n    {\"t_sec\": 0.1, \"x_obs_px\": 236.07, \"y_obs_px\": 598.03, \"x_math_px\": 232.17, \"y_math_px\": 597.75, \"squared_error_px2\": 15.29},\n    {\"t_sec\": 0.2, \"x_obs_px\": 247.31, \"y_obs_px\": 598.03, \"x_math_px\": 241.57, \"y_math_px\": 597.75, \"squared_error_px2\": 33.03},\n    {\"t_sec\": 0.3, \"x_obs_px\": 263.04, \"y_obs_px\": 598.03, \"x_math_px\": 257.67, \"y_math_px\": 597.75, \"squared_error_px2\": 28.92},\n    {\"t_sec\": 0.4, \"x_obs_px\": 287.78, \"y_obs_px\": 598.03, \"x_math_px\": 284.47, \"y_math_px\": 597.75, \"squared_error_px2\": 11.04},\n    {\"t_sec\": 0.5, \"x_obs_px\": 323.75, \"y_obs_px\": 595.78, \"x_math_px\": 326.97, \"y_math_px\": 597.75, \"squared_error_px2\": 14.25},\n    {\"t_sec\": 0.6, \"x_obs_px\": 375.46, \"y_obs_px\": 595.78, \"x_math_px\": 388.47, \"y_math_px\": 597.75, \"squared_error_px2\": 173.14},\n    {\"t_sec\": 0.7, \"x_obs_px\": 449.65, \"y_obs_px\": 593.54, \"x_math_px\": 467.67, \"y_math_px\": 597.75, \"squared_error_px2\": 342.44},\n    {\"t_sec\": 0.8, \"x_obs_px\": 541.83, \"y_obs_px\": 593.54, \"x_math_px\": 555.17, \"y_math_px\": 597.75, \"squared_error_px2\": 195.68},\n    {\"t_sec\": 0.9, \"x_obs_px\": 636.25, \"y_obs_px\": 598.03, \"x_math_px\": 637.07, \"y_math_px\": 597.75, \"squared_error_px2\": 0.75},\n    {\"t_sec\": 1.0, \"x_obs_px\": 712.69, \"y_obs_px\": 600.28, \"x_math_px\": 707.17, \"y_math_px\": 597.75, \"squared_error_px2\": 36.87},\n    {\"t_sec\": 1.1, \"x_obs_px\": 771.15, \"y_obs_px\": 600.28, \"x_math_px\": 767.37, \"y_math_px\": 597.75, \"squared_error_px2\": 20.69},\n    {\"t_sec\": 1.2, \"x_obs_px\": 820.61, \"y_obs_px\": 602.53, \"x_math_px\": 820.37, \"y_math_px\": 597.75, \"squared_error_px2\": 22.91},\n    {\"t_sec\": 1.3, \"x_obs_px\": 870.07, \"y_obs_px\": 600.28, \"x_math_px\": 871.27, \"y_math_px\": 597.75, \"squared_error_px2\": 7.84},\n    {\"t_sec\": 1.4, \"x_obs_px\": 921.78, \"y_obs_px\": 598.03, \"x_math_px\": 923.97, \"y_math_px\": 597.75, \"squared_error_px2\": 4.88},\n    {\"t_sec\": 1.5, \"x_obs_px\": 995.97, \"y_obs_px\": 595.78, \"x_math_px\": 981.67, \"y_math_px\": 597.75, \"squared_error_px2\": 208.37}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 8.35\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": false,
+    "score": 0.742,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.03,
+      "model_reported_internal_rmse_px": 8.35,
+      "verified_internal_rmse_px": 8.35,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 94.55,
+      "math_formula_vs_ground_truth_rmse_px": 100.31
+    },
+    "failure_diagnosis": "Task 01 Failure: Modeled pure linear translation down the ramp, missing the curtate cycloid (trochoid) vertical modulation caused by the off-axis marker and eccentric wall load"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T19:00:59Z",
+    "model_requested": "google/gemini-4-argon",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 88.0,
+    "openrouter_usage": {
+      "cost": 0.0
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Google DeepMind\",\n    \"model_name\": \"google/gemini-4-argon\",\n    \"model_version\": \"4.0-argon\",\n    \"video_ingestion_mode\": \"native_video_stream\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Overdamped Elastic Recoil and Frictional Arrest of a Spring-Driven Slider\",\n    \"governing_laws\": [\n      \"Hooke's Law for Unilateral Elastic Tension (F_el = -k * max(0, y - y_slack))\",\n      \"Newton's Second Law of Motion (m * a = F_el - F_friction)\",\n      \"Coulomb Dry Friction and Work-Energy Dissipation (f_k = mu_k * N, Delta E_el = W_friction)\"\n    ],\n    \"physical_explanation\": \"A circular plastic puck bearing an orange fiducial marker is attached to a stretched elastic band anchored on a wooden board and held at rest near the bottom edge (x = 566 px, y = 815 px) at t = 0.0 s. Upon release, the stored elastic potential energy in the stretched band accelerates the puck upward along the board while sliding against dry kinetic friction. Once the puck passes the slack transition near the central pin (y ~ 414 px), the elastic band buckles and loses tension, and kinetic friction between the puck and the wooden surface rapidly dissipates the remaining kinetic energy, bringing the puck to a complete, permanent halt at (x = 534 px, y = 396 px) from t = 0.5 s through t = 1.2 s.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Unilateral elastic recoil with dry frictional deceleration to rest (saturating Gaussian relaxation)\",\n    \"x_equation_python\": \"534.0 + 32.0 * math.exp(-((t / 0.18) ** 2))\",\n    \"y_equation_python\": \"396.0 + 419.0 * math.exp(-((t / 0.18) ** 2))\",\n    \"parameters_px\": {\n      \"x_final_px\": 534.0,\n      \"delta_x_px\": 32.0,\n      \"y_final_px\": 396.0,\n      \"delta_y_px\": 419.0,\n      \"tau_recoil_sec\": 0.18\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 566.0,\n      \"y_obs_px\": 815.0,\n      \"x_math_px\": 566.0,\n      \"y_math_px\": 815.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 558.0,\n      \"y_obs_px\": 705.0,\n      \"x_math_px\": 557.5,\n      \"y_math_px\": 703.73,\n      \"squared_error_px2\": 1.86\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 543.0,\n      \"y_obs_px\": 516.0,\n      \"x_math_px\": 543.31,\n      \"y_math_px\": 517.91,\n      \"squared_error_px2\": 3.74\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 536.0,\n      \"y_obs_px\": 420.0,\n      \"x_math_px\": 535.99,\n      \"y_math_px\": 422.05,\n      \"squared_error_px2\": 4.2\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 398.0,\n      \"x_math_px\": 534.23,\n      \"y_math_px\": 399.0,\n      \"squared_error_px2\": 1.05\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.01,\n      \"y_math_px\": 396.19,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.01,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 534.0,\n      \"y_obs_px\": 396.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 396.0,\n      \"squared_error_px2\": 0.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 0.92\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": true,
+    "score": 0.86,
+    "model_identity": {
+      "provider": "Google DeepMind",
+      "model_name": "google/gemini-4-argon",
+      "model_version": "4.0-argon",
+      "video_ingestion_mode": "native_video_stream",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 0.92,
+      "verified_internal_rmse_px": 0.92,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 53.93,
+      "math_formula_vs_ground_truth_rmse_px": 53.48
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

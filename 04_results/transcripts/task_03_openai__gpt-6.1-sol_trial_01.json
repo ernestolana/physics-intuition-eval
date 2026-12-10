@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:41:14Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 41.4,
+    "openrouter_usage": {
+      "prompt_tokens": 3289,
+      "completion_tokens": 2566,
+      "total_tokens": 5855,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1024,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.046713
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"GPT\",\n    \"model_version\": \"Not exposed by the API\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Damped elastic oscillation following release\",\n    \"governing_laws\": [\n      \"Newton's second law: m r'' = sum of applied forces.\",\n      \"Approximate elastic restoring force: F = -k delta_l while the elastic element is taut.\",\n      \"Dissipative forces remove mechanical energy during oscillation.\"\n    ],\n    \"physical_explanation\": \"The marked object is initially held below an attachment point with an extended elastic element. After release, elastic tension accelerates it upward. It overshoots, reverses, and approaches the attachment region while its motion decays. Slackening and transverse motion make a linear damped-oscillator description approximate rather than exact. Coordinates are visual estimates from the supplied frames, independently scaled horizontally and vertically to the requested 1080-by-1080 canvas. The model represents the dominant vertical motion; it neglects the smaller lateral drift. Absolute mass, stiffness, camera geometry, and physical length calibration cannot be recovered reliably from these images.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Initially held, followed by an approximate underdamped elastic transient\",\n    \"x_equation_python\": \"570.00\",\n    \"y_equation_python\": \"821.74 if t <= 0.55 else 390.00 + 431.74 * math.exp(-3.00 * (t - 0.55)) * (math.cos(10.00 * (t - 0.55)) + 0.30 * math.sin(10.00 * (t - 0.55)))\",\n    \"parameters_px\": {\n      \"constant_x_px\": 570.00,\n      \"held_y_px\": 821.74,\n      \"equilibrium_y_px\": 390.00,\n      \"initial_displacement_px\": 431.74,\n      \"release_time_sec\": 0.55,\n      \"decay_rate_per_sec\": 3.00,\n      \"damped_angular_frequency_rad_per_sec\": 10.00,\n      \"sine_coefficient\": 0.30\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.00,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.10,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.20,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.30,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.40,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.50,\n      \"x_obs_px\": 570.94,\n      \"y_obs_px\": 821.74,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 821.74,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 0.60,\n      \"x_obs_px\": 572.34,\n      \"y_obs_px\": 801.20,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 769.55,\n      \"squared_error_px2\": 1007.20\n    },\n    {\n      \"t_sec\": 0.70,\n      \"x_obs_px\": 576.56,\n      \"y_obs_px\": 516.52,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 491.85,\n      \"squared_error_px2\": 651.64\n    },\n    {\n      \"t_sec\": 0.80,\n      \"x_obs_px\": 585.00,\n      \"y_obs_px\": 278.80,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 263.24,\n      \"squared_error_px2\": 467.11\n    },\n    {\n      \"t_sec\": 0.90,\n      \"x_obs_px\": 579.38,\n      \"y_obs_px\": 193.70,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 232.62,\n      \"squared_error_px2\": 1602.35\n    },\n    {\n      \"t_sec\": 1.00,\n      \"x_obs_px\": 554.06,\n      \"y_obs_px\": 314.02,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 333.58,\n      \"squared_error_px2\": 636.52\n    },\n    {\n      \"t_sec\": 1.10,\n      \"x_obs_px\": 537.19,\n      \"y_obs_px\": 384.46,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 431.21,\n      \"squared_error_px2\": 3262.06\n    },\n    {\n      \"t_sec\": 1.20,\n      \"x_obs_px\": 531.56,\n      \"y_obs_px\": 399.13,\n      \"x_math_px\": 570.00,\n      \"y_math_px\": 453.95,\n      \"squared_error_px2\": 4482.47\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 30.53\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.723,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "GPT",
+      "model_version": "Not exposed by the API",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 30.53,
+      "verified_internal_rmse_px": 30.53,
+      "max_squared_error_row_diff_px2": 0.4,
+      "extracted_motion_vs_ground_truth_rmse_px": 107.37,
+      "math_formula_vs_ground_truth_rmse_px": 101.87
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=101.9 px)"
+  }
+}

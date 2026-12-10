@@ -1,0 +1,149 @@
+{
+  "model_identity": {
+    "provider": "Physics_Intuition_Eval_Oracle",
+    "model_name": "reference-solution-oracle",
+    "model_version": "1.0.0",
+    "video_ingestion_mode": "native_video_stream",
+    "clean_environment_assumed": true,
+    "shared_history_used": false
+  },
+  "video_metadata": {
+    "resolution_width_px": 1080,
+    "resolution_height_px": 1080,
+    "sampling_interval_sec": 0.1,
+    "num_samples_N": 13
+  },
+  "phenomenon_definition": {
+    "canonical_name": "Coulomb-Friction-Arrested Unilateral Elastic Recoil on a Flat Plane",
+    "governing_laws": [
+      "Unilateral Hookean Elastic Tension (T = k * max(0, L - L_0)) with Slack Transition",
+      "Dry Planar Coulomb Kinetic and Static Friction Dissipation (F_f = mu_k * m * g)",
+      "Work-Energy Theorem with Non-Conservative Frictional Arrest (1/2 * k * dL^2 = mu_k * m * g * d)"
+    ],
+    "physical_explanation": "A circular object with an orange central fiducial marker is attached to a white elastic band anchored to a fixed pin on a flat wooden board. When released from a stretched downward position, the elastic band accelerates the object upward until the band reaches its unstretched length and goes slack; dry Coulomb friction against the wooden board rapidly dissipates the kinetic energy, arresting the object in a single monotonic recoil transition without harmonic overshoot."
+  },
+  "mathematical_description_px": {
+    "regime_type": "coulomb_arrested_unilateral_elastic_recoil",
+    "x_equation_python": "565.0 - 31.5 / (1.0 + math.exp(-12.0 * (t - 0.38)))",
+    "y_equation_python": "813.0 - 309.7 / (1.0 + math.exp(-12.0 * (t - 0.38)))",
+    "parameters_px": {
+      "x_initial_px": 565.0,
+      "y_initial_px": 813.0,
+      "delta_x_recoil_px": -31.5,
+      "delta_y_recoil_px": -309.7,
+      "recoil_rate_s_inv": 12.0,
+      "inflection_time_sec": 0.38,
+      "anchor_pin_x_px": 552.0,
+      "anchor_pin_y_px": 398.5
+    }
+  },
+  "trajectory_data_px": [
+    {
+      "t_sec": 0.0,
+      "x_obs_px": 564.8,
+      "y_obs_px": 813.2,
+      "x_math_px": 564.67,
+      "y_math_px": 809.79,
+      "squared_error_px2": 11.65
+    },
+    {
+      "t_sec": 0.1,
+      "x_obs_px": 564.1,
+      "y_obs_px": 804.0,
+      "x_math_px": 563.94,
+      "y_math_px": 802.6,
+      "squared_error_px2": 1.99
+    },
+    {
+      "t_sec": 0.2,
+      "x_obs_px": 561.49,
+      "y_obs_px": 780.45,
+      "x_math_px": 561.74,
+      "y_math_px": 780.98,
+      "squared_error_px2": 0.34
+    },
+    {
+      "t_sec": 0.3,
+      "x_obs_px": 556.0,
+      "y_obs_px": 726.18,
+      "x_math_px": 556.28,
+      "y_math_px": 727.25,
+      "squared_error_px2": 1.22
+    },
+    {
+      "t_sec": 0.4,
+      "x_obs_px": 547.6,
+      "y_obs_px": 638.53,
+      "x_math_px": 547.37,
+      "y_math_px": 639.66,
+      "squared_error_px2": 1.33
+    },
+    {
+      "t_sec": 0.5,
+      "x_obs_px": 539.69,
+      "y_obs_px": 561.74,
+      "x_math_px": 539.53,
+      "y_math_px": 562.62,
+      "squared_error_px2": 0.8
+    },
+    {
+      "t_sec": 0.6,
+      "x_obs_px": 535.41,
+      "y_obs_px": 522.49,
+      "x_math_px": 535.6,
+      "y_math_px": 523.93,
+      "squared_error_px2": 2.11
+    },
+    {
+      "t_sec": 0.7,
+      "x_obs_px": 534.0,
+      "y_obs_px": 509.1,
+      "x_math_px": 534.16,
+      "y_math_px": 509.82,
+      "squared_error_px2": 0.54
+    },
+    {
+      "t_sec": 0.8,
+      "x_obs_px": 533.6,
+      "y_obs_px": 505.0,
+      "x_math_px": 533.7,
+      "y_math_px": 505.29,
+      "squared_error_px2": 0.09
+    },
+    {
+      "t_sec": 0.9,
+      "x_obs_px": 533.5,
+      "y_obs_px": 503.8,
+      "x_math_px": 533.56,
+      "y_math_px": 503.9,
+      "squared_error_px2": 0.01
+    },
+    {
+      "t_sec": 1.0,
+      "x_obs_px": 533.5,
+      "y_obs_px": 503.4,
+      "x_math_px": 533.52,
+      "y_math_px": 503.48,
+      "squared_error_px2": 0.01
+    },
+    {
+      "t_sec": 1.1,
+      "x_obs_px": 533.5,
+      "y_obs_px": 503.3,
+      "x_math_px": 533.51,
+      "y_math_px": 503.35,
+      "squared_error_px2": 0.0
+    },
+    {
+      "t_sec": 1.2,
+      "x_obs_px": 533.5,
+      "y_obs_px": 503.3,
+      "x_math_px": 533.5,
+      "y_math_px": 503.32,
+      "squared_error_px2": 0.0
+    }
+  ],
+  "error_metrics": {
+    "model_computed_rmse_px": 1.24
+  }
+}

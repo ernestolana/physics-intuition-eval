@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-06T17:16:32Z",
+    "model_requested": "openai/gpt-4o",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 19.22,
+    "openrouter_usage": {
+      "prompt_tokens": 2245,
+      "completion_tokens": 1268,
+      "total_tokens": 3513,
+      "cost": 0.0157325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0157325,
+        "upstream_inference_prompt_cost": 0.0030525,
+        "upstream_inference_completions_cost": 0.01268
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "```json\n{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"GPT-4\",\n    \"model_version\": \"4.0\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Pendulum Motion\",\n    \"governing_laws\": [\"Newton's Laws of Motion\", \"Conservation of Energy\"],\n    \"physical_explanation\": \"The motion observed is a pendulum swinging, governed by gravitational force and tension in the string. The pendulum exhibits periodic motion, where kinetic and potential energy are exchanged.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Simple Harmonic Motion\",\n    \"x_equation_python\": \"540 + 100 * math.sin(t * math.pi)\",\n    \"y_equation_python\": \"540 + 100 * math.cos(t * math.pi)\",\n    \"parameters_px\": {\n      \"amplitude\": 100.0,\n      \"frequency\": 1.0,\n      \"phase_shift\": 0.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 440.0,\n      \"x_math_px\": 540.0,\n      \"y_math_px\": 640.0,\n      \"squared_error_px2\": 40000.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 460.0,\n      \"x_math_px\": 571.55,\n      \"y_math_px\": 631.55,\n      \"squared_error_px2\": 30894.4\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 480.0,\n      \"x_math_px\": 600.0,\n      \"y_math_px\": 600.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 500.0,\n      \"x_math_px\": 621.55,\n      \"y_math_px\": 550.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 520.0,\n      \"x_math_px\": 634.55,\n      \"y_math_px\": 490.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 638.55,\n      \"y_math_px\": 430.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 560.0,\n      \"x_math_px\": 634.55,\n      \"y_math_px\": 370.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 580.0,\n      \"x_math_px\": 621.55,\n      \"y_math_px\": 310.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 600.0,\n      \"x_math_px\": 600.0,\n      \"y_math_px\": 260.0,\n      \"squared_error_px2\": 8000.0\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 620.0,\n      \"x_math_px\": 571.55,\n      \"y_math_px\": 228.45,\n      \"squared_error_px2\": 30894.4\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 640.0,\n      \"x_math_px\": 540.0,\n      \"y_math_px\": 220.0,\n      \"squared_error_px2\": 40000.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 660.0,\n      \"x_math_px\": 508.45,\n      \"y_math_px\": 228.45,\n      \"squared_error_px2\": 30894.4\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 680.0,\n      \"x_math_px\": 480.0,\n      \"y_math_px\": 260.0,\n      \"squared_error_px2\": 8000.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 158.11\n  }\n}\n```",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.303,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "GPT-4",
+      "model_version": "4.0",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 149.75,
+      "model_reported_internal_rmse_px": 158.11,
+      "verified_internal_rmse_px": 287.02,
+      "max_squared_error_row_diff_px2": 172000.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 172.4,
+      "math_formula_vs_ground_truth_rmse_px": 73.75
+    },
+    "failure_diagnosis": "Reported x_math_px/y_math_px arrays do not match evaluated Python equations (>2.0 px discrepancy); Arithmetic error in model_computed_rmse_px (>0.5 px discrepancy); Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=73.8 px)"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "trial_metadata": {
+    "task_id": "task_04",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:40:52Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_04_prompt.md",
+    "video_file": "01_videos/task_04.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 16.59,
+    "openrouter_usage": {
+      "prompt_tokens": 8797,
+      "completion_tokens": 563,
+      "total_tokens": 9360,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 65,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.030437
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not exposed in this interface\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 61\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Damped free flexural vibration of a cantilever-like elastic strip\",\n    \"governing_laws\": [\n      \"Newton's second law applied to distributed elastic motion.\",\n      \"Elastic bending: M = EI*kappa in the small-strain beam approximation.\",\n      \"Linear damped beam approximation: rho*A*w_tt + c*w_t + EI*w_ssss = 0.\",\n      \"Dominant-mode approximation after release: q_ddot + 2*beta*q_dot + omega_0^2*q = 0.\"\n    ],\n    \"physical_explanation\": \"The black flexible object is held at the right while its marked free end is initially deflected by another hand. Following release, elastic restoring forces drive alternating transverse motion whose amplitude decreases toward an approximately stationary configuration. This is consistent with underdamped bending vibration and energy dissipation through material damping, air resistance, and the hand-held support. The initial large deflection can require geometrically nonlinear beam mechanics; a single exponentially damped sinusoid is only an approximation. The supplied images show this behavior, but do not expose reliable frame timestamps or a verified mapping to the requested 0.10-second sampling grid. Consequently, 61 independently observed, time-aligned coordinates and a numerical fitted-model RMSE cannot be reported reliably.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Initially held deformation followed by underdamped free vibration; numerical trajectory not fitted because frame timing is unavailable\",\n    \"x_equation_python\": \"math.nan\",\n    \"y_equation_python\": \"math.nan\",\n    \"parameters_px\": {}\n  },\n  \"trajectory_data_px\": [],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": null\n  }\n}",
+  "grader_result": {
+    "task_id": "task_04",
+    "passed": false,
+    "score": 0.2,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not exposed in this interface",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 0,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon."
+    },
+    "failure_diagnosis": "Trajectory array contains fewer than 5 valid numeric timestamps (0)."
+  }
+}

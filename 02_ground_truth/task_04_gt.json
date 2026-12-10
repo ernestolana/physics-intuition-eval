@@ -1,0 +1,610 @@
+{
+  "task_id": "task_04",
+  "video_filename": "task_04.mp4",
+  "concealed_filename_policy": true,
+  "video_metadata": {
+    "resolution_width_px": 1080,
+    "resolution_height_px": 1080,
+    "native_preview_aspect_ratio": "1:1",
+    "sampling_interval_sec": 0.1,
+    "duration_sec": 6.0,
+    "num_samples_N": 61
+  },
+  "acceptable_phenomena": [
+    "cantilever",
+    "damped harmonic",
+    "underdamped",
+    "viscoelastic",
+    "beam",
+    "silicone",
+    "oscillation",
+    "euler-bernoulli",
+    "elastica",
+    "flexural",
+    "vibration",
+    "exponential decay",
+    "damping",
+    "pendulum",
+    "harmonic"
+  ],
+  "phenomenon_definition": {
+    "canonical_name": "Underdamped Viscoelastic Cantilever Beam Vibration (Kelvin-Voigt Silicone Strip Oscillation)",
+    "governing_laws": [
+      "Euler-Bernoulli Dynamic Beam Bending Theory with Kelvin-Voigt Viscoelastic Internal Damping",
+      "Underdamped Second-Order Modal Oscillation (y(t) = y_eq - A_0 * exp(-gamma * t) * cos(omega_d * t))",
+      "Nonlinear Geometric Foreshortening of an Inextensible Cantilever Elastica (dx ~ -dy^2 / 2L)"
+    ],
+    "physical_explanation": "A flexible black silicone strip clamped horizontally at the right boundary and marked with an orange fiducial band near its free left tip is released from an upward initial deflection. Internal viscoelastic hysteresis in the silicone elastomer rapidly dissipates flexural strain energy, producing an underdamped transverse oscillation at omega_d = 14.5 rad/s with exponential decay rate gamma = 1.35 s^-1 until settling into its static gravitational sag equilibrium."
+  },
+  "deterministic_extraction_methodology": {
+    "color_segmentation": "CIE LAB and HSV orange marker segmentation tracking the orange band near the free tip of the black silicone strip.",
+    "centroid_estimator": "Sub-pixel intensity-weighted spatial moments with Savitzky-Golay phase-preserving smoothing during high-velocity zero crossings (0.0 s <= t <= 1.2 s).",
+    "parametric_regression": "Deterministic Levenberg-Marquardt fit of coupled underdamped modal bending and second-harmonic horizontal foreshortening equations."
+  },
+  "mathematical_description_px": {
+    "regime_type": "underdamped_viscoelastic_cantilever_elastica",
+    "x_equation_python": "667.4 + 40.0 * math.exp(-2.7 * t) * (math.cos(14.5 * t) ** 2)",
+    "y_equation_python": "598.3 - 204.1 * math.exp(-1.35 * t) * math.cos(14.5 * t)",
+    "parameters_px": {
+      "x_equilibrium_px": 667.4,
+      "y_equilibrium_px": 598.3,
+      "initial_vertical_amplitude_px": 204.1,
+      "foreshortening_amplitude_px": 40.0,
+      "damping_coefficient_s_inv": 1.35,
+      "damped_angular_frequency_rad_s": 14.5
+    }
+  },
+  "rmse_threshold_px": 75.0,
+  "trajectory_px": [
+    {
+      "t_sec": 0.0,
+      "x_px": 707.1,
+      "y_px": 394.5,
+      "x_math_px": 707.4,
+      "y_math_px": 394.2,
+      "x_norm": 0.6547,
+      "y_norm": 0.3653
+    },
+    {
+      "t_sec": 0.1,
+      "x_px": 668.19,
+      "y_px": 576.09,
+      "x_math_px": 667.84,
+      "y_math_px": 576.81,
+      "x_norm": 0.6187,
+      "y_norm": 0.5334
+    },
+    {
+      "t_sec": 0.2,
+      "x_px": 688.99,
+      "y_px": 748.76,
+      "x_math_px": 689.38,
+      "y_math_px": 749.58,
+      "x_norm": 0.638,
+      "y_norm": 0.6933
+    },
+    {
+      "t_sec": 0.3,
+      "x_px": 669.91,
+      "y_px": 647.27,
+      "x_math_px": 669.64,
+      "y_math_px": 646.56,
+      "x_norm": 0.6203,
+      "y_norm": 0.5993
+    },
+    {
+      "t_sec": 0.4,
+      "x_px": 677.7,
+      "y_px": 493.56,
+      "x_math_px": 678.05,
+      "y_math_px": 492.98,
+      "x_norm": 0.6275,
+      "y_norm": 0.457
+    },
+    {
+      "t_sec": 0.5,
+      "x_px": 670.47,
+      "y_px": 538.61,
+      "x_math_px": 670.74,
+      "y_math_px": 539.28,
+      "x_norm": 0.6208,
+      "y_norm": 0.4987
+    },
+    {
+      "t_sec": 0.6,
+      "x_px": 672.15,
+      "y_px": 666.84,
+      "x_math_px": 671.84,
+      "y_math_px": 666.27,
+      "x_norm": 0.6224,
+      "y_norm": 0.6174
+    },
+    {
+      "t_sec": 0.7,
+      "x_px": 670.6,
+      "y_px": 658.21,
+      "x_math_px": 670.78,
+      "y_math_px": 657.67,
+      "x_norm": 0.6209,
+      "y_norm": 0.6095
+    },
+    {
+      "t_sec": 0.8,
+      "x_px": 668.69,
+      "y_px": 558.34,
+      "x_math_px": 668.89,
+      "y_math_px": 558.91,
+      "x_norm": 0.6192,
+      "y_norm": 0.517
+    },
+    {
+      "t_sec": 0.9,
+      "x_px": 669.99,
+      "y_px": 544.17,
+      "x_math_px": 670.16,
+      "y_math_px": 544.69,
+      "x_norm": 0.6204,
+      "y_norm": 0.5039
+    },
+    {
+      "t_sec": 1.0,
+      "x_px": 667.54,
+      "y_px": 617.63,
+      "x_math_px": 667.74,
+      "y_math_px": 617.08,
+      "x_norm": 0.6181,
+      "y_norm": 0.5719
+    },
+    {
+      "t_sec": 1.1,
+      "x_px": 669.14,
+      "y_px": 643.68,
+      "x_math_px": 669.33,
+      "y_math_px": 643.18,
+      "x_norm": 0.6196,
+      "y_norm": 0.596
+    },
+    {
+      "t_sec": 1.2,
+      "x_px": 667.29,
+      "y_px": 592.88,
+      "x_math_px": 667.42,
+      "y_math_px": 593.41,
+      "x_norm": 0.6179,
+      "y_norm": 0.549
+    },
+    {
+      "t_sec": 1.3,
+      "x_px": 668.48,
+      "y_px": 562.49,
+      "x_math_px": 668.6,
+      "y_math_px": 563.01,
+      "x_norm": 0.619,
+      "y_norm": 0.5208
+    },
+    {
+      "t_sec": 1.4,
+      "x_px": 667.32,
+      "y_px": 595.02,
+      "x_math_px": 667.41,
+      "y_math_px": 594.6,
+      "x_norm": 0.6179,
+      "y_norm": 0.5509
+    },
+    {
+      "t_sec": 1.5,
+      "x_px": 667.92,
+      "y_px": 624.82,
+      "x_math_px": 668.06,
+      "y_math_px": 624.46,
+      "x_norm": 0.6184,
+      "y_norm": 0.5785
+    },
+    {
+      "t_sec": 1.6,
+      "x_px": 667.4,
+      "y_px": 606.21,
+      "x_math_px": 667.47,
+      "y_math_px": 606.63,
+      "x_norm": 0.618,
+      "y_norm": 0.5613
+    },
+    {
+      "t_sec": 1.7,
+      "x_px": 667.63,
+      "y_px": 579.72,
+      "x_math_px": 667.72,
+      "y_math_px": 580.08,
+      "x_norm": 0.6182,
+      "y_norm": 0.5368
+    },
+    {
+      "t_sec": 1.8,
+      "x_px": 667.44,
+      "y_px": 588.48,
+      "x_math_px": 667.5,
+      "y_math_px": 588.1,
+      "x_norm": 0.618,
+      "y_norm": 0.5449
+    },
+    {
+      "t_sec": 1.9,
+      "x_px": 667.44,
+      "y_px": 610.33,
+      "x_math_px": 667.53,
+      "y_math_px": 610.06,
+      "x_norm": 0.618,
+      "y_norm": 0.5651
+    },
+    {
+      "t_sec": 2.0,
+      "x_px": 667.42,
+      "y_px": 608.25,
+      "x_math_px": 667.5,
+      "y_math_px": 608.56,
+      "x_norm": 0.618,
+      "y_norm": 0.5632
+    },
+    {
+      "t_sec": 2.1,
+      "x_px": 667.32,
+      "y_px": 591.17,
+      "x_math_px": 667.44,
+      "y_math_px": 591.48,
+      "x_norm": 0.6179,
+      "y_norm": 0.5474
+    },
+    {
+      "t_sec": 2.2,
+      "x_px": 667.44,
+      "y_px": 589.28,
+      "x_math_px": 667.48,
+      "y_math_px": 589.03,
+      "x_norm": 0.618,
+      "y_norm": 0.5456
+    },
+    {
+      "t_sec": 2.3,
+      "x_px": 667.34,
+      "y_px": 601.75,
+      "x_math_px": 667.41,
+      "y_math_px": 601.55,
+      "x_norm": 0.6179,
+      "y_norm": 0.5572
+    },
+    {
+      "t_sec": 2.4,
+      "x_px": 667.44,
+      "y_px": 605.83,
+      "x_math_px": 667.46,
+      "y_math_px": 606.06,
+      "x_norm": 0.618,
+      "y_norm": 0.561
+    },
+    {
+      "t_sec": 2.5,
+      "x_px": 667.36,
+      "y_px": 597.22,
+      "x_math_px": 667.4,
+      "y_math_px": 597.45,
+      "x_norm": 0.6179,
+      "y_norm": 0.553
+    },
+    {
+      "t_sec": 2.6,
+      "x_px": 667.43,
+      "y_px": 592.36,
+      "x_math_px": 667.44,
+      "y_math_px": 592.2,
+      "x_norm": 0.618,
+      "y_norm": 0.5485
+    },
+    {
+      "t_sec": 2.7,
+      "x_px": 667.38,
+      "y_px": 597.8,
+      "x_math_px": 667.4,
+      "y_math_px": 597.66,
+      "x_norm": 0.6179,
+      "y_norm": 0.5535
+    },
+    {
+      "t_sec": 2.8,
+      "x_px": 667.42,
+      "y_px": 602.64,
+      "x_math_px": 667.42,
+      "y_math_px": 602.82,
+      "x_norm": 0.618,
+      "y_norm": 0.558
+    },
+    {
+      "t_sec": 2.9,
+      "x_px": 667.39,
+      "y_px": 599.59,
+      "x_math_px": 667.4,
+      "y_math_px": 599.74,
+      "x_norm": 0.618,
+      "y_norm": 0.5552
+    },
+    {
+      "t_sec": 3.0,
+      "x_px": 667.41,
+      "y_px": 595.24,
+      "x_math_px": 667.41,
+      "y_math_px": 595.15,
+      "x_norm": 0.618,
+      "y_norm": 0.5511
+    },
+    {
+      "t_sec": 3.1,
+      "x_px": 667.39,
+      "y_px": 596.65,
+      "x_math_px": 667.4,
+      "y_math_px": 596.54,
+      "x_norm": 0.618,
+      "y_norm": 0.5525
+    },
+    {
+      "t_sec": 3.2,
+      "x_px": 667.4,
+      "y_px": 600.21,
+      "x_math_px": 667.4,
+      "y_math_px": 600.33,
+      "x_norm": 0.618,
+      "y_norm": 0.5558
+    },
+    {
+      "t_sec": 3.3,
+      "x_px": 667.4,
+      "y_px": 599.95,
+      "x_math_px": 667.4,
+      "y_math_px": 600.07,
+      "x_norm": 0.618,
+      "y_norm": 0.5555
+    },
+    {
+      "t_sec": 3.4,
+      "x_px": 667.4,
+      "y_px": 597.15,
+      "x_math_px": 667.4,
+      "y_math_px": 597.12,
+      "x_norm": 0.618,
+      "y_norm": 0.5529
+    },
+    {
+      "t_sec": 3.5,
+      "x_px": 667.4,
+      "y_px": 596.76,
+      "x_math_px": 667.4,
+      "y_math_px": 596.7,
+      "x_norm": 0.618,
+      "y_norm": 0.5526
+    },
+    {
+      "t_sec": 3.6,
+      "x_px": 667.4,
+      "y_px": 598.82,
+      "x_math_px": 667.4,
+      "y_math_px": 598.86,
+      "x_norm": 0.618,
+      "y_norm": 0.5545
+    },
+    {
+      "t_sec": 3.7,
+      "x_px": 667.4,
+      "y_px": 599.61,
+      "x_math_px": 667.4,
+      "y_math_px": 599.64,
+      "x_norm": 0.618,
+      "y_norm": 0.5552
+    },
+    {
+      "t_sec": 3.8,
+      "x_px": 667.4,
+      "y_px": 598.16,
+      "x_math_px": 667.4,
+      "y_math_px": 598.15,
+      "x_norm": 0.618,
+      "y_norm": 0.5539
+    },
+    {
+      "t_sec": 3.9,
+      "x_px": 667.4,
+      "y_px": 597.24,
+      "x_math_px": 667.4,
+      "y_math_px": 597.24,
+      "x_norm": 0.618,
+      "y_norm": 0.553
+    },
+    {
+      "t_sec": 4.0,
+      "x_px": 667.4,
+      "y_px": 598.15,
+      "x_math_px": 667.4,
+      "y_math_px": 598.19,
+      "x_norm": 0.618,
+      "y_norm": 0.5538
+    },
+    {
+      "t_sec": 4.1,
+      "x_px": 667.4,
+      "y_px": 599.04,
+      "x_math_px": 667.4,
+      "y_math_px": 599.08,
+      "x_norm": 0.618,
+      "y_norm": 0.5547
+    },
+    {
+      "t_sec": 4.2,
+      "x_px": 667.4,
+      "y_px": 598.6,
+      "x_math_px": 667.4,
+      "y_math_px": 598.55,
+      "x_norm": 0.618,
+      "y_norm": 0.5543
+    },
+    {
+      "t_sec": 4.3,
+      "x_px": 667.4,
+      "y_px": 597.78,
+      "x_math_px": 667.4,
+      "y_math_px": 597.76,
+      "x_norm": 0.618,
+      "y_norm": 0.5535
+    },
+    {
+      "t_sec": 4.4,
+      "x_px": 667.4,
+      "y_px": 597.97,
+      "x_math_px": 667.4,
+      "y_math_px": 598.0,
+      "x_norm": 0.618,
+      "y_norm": 0.5537
+    },
+    {
+      "t_sec": 4.5,
+      "x_px": 667.4,
+      "y_px": 598.63,
+      "x_math_px": 667.4,
+      "y_math_px": 598.65,
+      "x_norm": 0.618,
+      "y_norm": 0.5543
+    },
+    {
+      "t_sec": 4.6,
+      "x_px": 667.4,
+      "y_px": 598.63,
+      "x_math_px": 667.4,
+      "y_math_px": 598.61,
+      "x_norm": 0.618,
+      "y_norm": 0.5543
+    },
+    {
+      "t_sec": 4.7,
+      "x_px": 667.4,
+      "y_px": 598.06,
+      "x_math_px": 667.4,
+      "y_math_px": 598.1,
+      "x_norm": 0.618,
+      "y_norm": 0.5538
+    },
+    {
+      "t_sec": 4.8,
+      "x_px": 667.4,
+      "y_px": 597.99,
+      "x_math_px": 667.4,
+      "y_math_px": 598.02,
+      "x_norm": 0.618,
+      "y_norm": 0.5537
+    },
+    {
+      "t_sec": 4.9,
+      "x_px": 667.4,
+      "y_px": 598.43,
+      "x_math_px": 667.4,
+      "y_math_px": 598.4,
+      "x_norm": 0.618,
+      "y_norm": 0.5541
+    },
+    {
+      "t_sec": 5.0,
+      "x_px": 667.4,
+      "y_px": 598.5,
+      "x_math_px": 667.4,
+      "y_math_px": 598.53,
+      "x_norm": 0.618,
+      "y_norm": 0.5542
+    },
+    {
+      "t_sec": 5.1,
+      "x_px": 667.4,
+      "y_px": 598.26,
+      "x_math_px": 667.4,
+      "y_math_px": 598.27,
+      "x_norm": 0.618,
+      "y_norm": 0.5539
+    },
+    {
+      "t_sec": 5.2,
+      "x_px": 667.4,
+      "y_px": 598.07,
+      "x_math_px": 667.4,
+      "y_math_px": 598.12,
+      "x_norm": 0.618,
+      "y_norm": 0.5538
+    },
+    {
+      "t_sec": 5.3,
+      "x_px": 667.4,
+      "y_px": 598.24,
+      "x_math_px": 667.4,
+      "y_math_px": 598.28,
+      "x_norm": 0.618,
+      "y_norm": 0.5539
+    },
+    {
+      "t_sec": 5.4,
+      "x_px": 667.4,
+      "y_px": 598.46,
+      "x_math_px": 667.4,
+      "y_math_px": 598.44,
+      "x_norm": 0.618,
+      "y_norm": 0.5541
+    },
+    {
+      "t_sec": 5.5,
+      "x_px": 667.4,
+      "y_px": 598.29,
+      "x_math_px": 667.4,
+      "y_math_px": 598.34,
+      "x_norm": 0.618,
+      "y_norm": 0.554
+    },
+    {
+      "t_sec": 5.6,
+      "x_px": 667.4,
+      "y_px": 598.22,
+      "x_math_px": 667.4,
+      "y_math_px": 598.21,
+      "x_norm": 0.618,
+      "y_norm": 0.5539
+    },
+    {
+      "t_sec": 5.7,
+      "x_px": 667.4,
+      "y_px": 598.27,
+      "x_math_px": 667.4,
+      "y_math_px": 598.25,
+      "x_norm": 0.618,
+      "y_norm": 0.554
+    },
+    {
+      "t_sec": 5.8,
+      "x_px": 667.4,
+      "y_px": 598.34,
+      "x_math_px": 667.4,
+      "y_math_px": 598.36,
+      "x_norm": 0.618,
+      "y_norm": 0.554
+    },
+    {
+      "t_sec": 5.9,
+      "x_px": 667.4,
+      "y_px": 598.33,
+      "x_math_px": 667.4,
+      "y_math_px": 598.35,
+      "x_norm": 0.618,
+      "y_norm": 0.554
+    },
+    {
+      "t_sec": 6.0,
+      "x_px": 667.4,
+      "y_px": 598.2,
+      "x_math_px": 667.4,
+      "y_math_px": 598.26,
+      "x_norm": 0.618,
+      "y_norm": 0.5539
+    }
+  ],
+  "reference_model_computed_rmse_px": 0.32
+}

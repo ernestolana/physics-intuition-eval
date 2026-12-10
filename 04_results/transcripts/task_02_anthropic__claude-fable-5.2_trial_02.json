@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-10T04:48:47Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 63.99,
+    "openrouter_usage": {
+      "prompt_tokens": 7113,
+      "completion_tokens": 7023,
+      "total_tokens": 14136,
+      "cost": 0.337824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.337824,
+        "upstream_inference_prompt_cost": 0.056904,
+        "upstream_inference_completions_cost": 0.28092
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4389,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\"model_identity\":{\"provider\":\"Anthropic\",\"model_name\":\"Claude\",\"model_version\":\"unknown\",\"video_ingestion_mode\":\"sampled_frames\",\"clean_environment_assumed\":true,\"shared_history_used\":false},\"video_metadata\":{\"resolution_width_px\":1080,\"resolution_height_px\":1080,\"sampling_interval_sec\":0.1,\"num_samples_N\":26},\"phenomenon_definition\":{\"canonical_name\":\"Off-center pushing of a rigid body on a frictional surface (combined translation and rotation of a planar rigid body)\",\"governing_laws\":[\"Newton's second law for translation (F_net = m*a_cm)\",\"Euler's rotational equation (torque = I*alpha about the center of mass)\",\"Coulomb sliding friction (dissipative force and torque from the table surface)\"],\"physical_explanation\":\"A flat rectangular plate resting on a wooden table is pushed by a hand-held pen-like rod acting on a tab at its edge. The line of action of the push does not pass through the plate's center of mass, so it produces both a net force and a net torque. The plate therefore translates (centroid moves left and up in the image) while rotating by roughly 80 degrees. Sliding friction with the table opposes the motion, so the motion is quasi-static and the plate stops at about t = 2.0 s once the driving action ceases. The centroid path is modelled as an eased transition between the start and end rest positions; coordinates are approximate visual estimates from the 26 sampled frames.\"},\"mathematical_description_px\":{\"regime_type\":\"Driven quasi-static planar rigid-body push with friction: rest, then eased translation of the centroid (ease-out in x, power-law in y), then rest\",\"x_equation_python\":\"663.3 - 219.4*(1 - (1 - min(1.0, max(0.0, (t - 0.25)/1.75)))**2)\",\"y_equation_python\":\"469.7 - 123.1*(min(1.0, max(0.0, (t - 0.25)/1.75)))**1.5\",\"parameters_px\":{\"x_start_px\":663.3,\"y_start_px\":469.7,\"x_displacement_px\":-219.4,\"y_displacement_px\":-123.1,\"motion_onset_time_sec\":0.25,\"motion_duration_sec\":1.75,\"y_power_exponent\":1.5}},\"trajectory_data_px\":[{\"t_sec\":0.0,\"x_obs_px\":663.3,\"y_obs_px\":469.7,\"x_math_px\":663.3,\"y_math_px\":469.7,\"squared_error_px2\":0.0},{\"t_sec\":0.1,\"x_obs_px\":663.3,\"y_obs_px\":469.7,\"x_math_px\":663.3,\"y_math_px\":469.7,\"squared_error_px2\":0.0},{\"t_sec\":0.2,\"x_obs_px\":658.9,\"y_obs_px\":469.0,\"x_math_px\":663.3,\"y_math_px\":469.7,\"squared_error_px2\":19.85},{\"t_sec\":0.3,\"x_obs_px\":653.8,\"y_obs_px\":466.9,\"x_math_px\":650.94,\"y_math_px\":469.11,\"squared_error_px2\":13.06},{\"t_sec\":0.4,\"x_obs_px\":639.8,\"y_obs_px\":466.2,\"x_math_px\":627.3,\"y_math_px\":466.61,\"squared_error_px2\":156.42},{\"t_sec\":0.5,\"x_obs_px\":619.3,\"y_obs_px\":461.3,\"x_math_px\":605.09,\"y_math_px\":463.05,\"squared_error_px2\":204.98},{\"t_sec\":0.6,\"x_obs_px\":600.9,\"y_obs_px\":458.4,\"x_math_px\":584.32,\"y_math_px\":458.69,\"squared_error_px2\":274.98},{\"t_sec\":0.7,\"x_obs_px\":581.9,\"y_obs_px\":453.5,\"x_math_px\":564.97,\"y_math_px\":453.65,\"squared_error_px2\":286.64},{\"t_sec\":0.8,\"x_obs_px\":565.0,\"y_obs_px\":449.3,\"x_math_px\":547.06,\"y_math_px\":448.01,\"squared_error_px2\":323.5},{\"t_sec\":0.9,\"x_obs_px\":546.6,\"y_obs_px\":443.0,\"x_math_px\":530.58,\"y_math_px\":441.83,\"squared_error_px2\":258.01},{\"t_sec\":1.0,\"x_obs_px\":527.6,\"y_obs_px\":435.9,\"x_math_px\":515.54,\"y_math_px\":435.16,\"squared_error_px2\":145.99},{\"t_sec\":1.1,\"x_obs_px\":510.7,\"y_obs_px\":426.1,\"x_math_px\":501.93,\"y_math_px\":428.03,\"squared_error_px2\":80.63},{\"t_sec\":1.2,\"x_obs_px\":496.7,\"y_obs_px\":419.8,\"x_math_px\":489.75,\"y_math_px\":420.46,\"squared_error_px2\":48.74},{\"t_sec\":1.3,\"x_obs_px\":485.7,\"y_obs_px\":412.0,\"x_math_px\":479.0,\"y_math_px\":412.49,\"squared_error_px2\":45.13},{\"t_sec\":1.4,\"x_obs_px\":476.9,\"y_obs_px\":405.0,\"x_math_px\":469.69,\"y_math_px\":404.12,\"squared_error_px2\":52.75},{\"t_sec\":1.5,\"x_obs_px\":468.1,\"y_obs_px\":395.2,\"x_math_px\":461.81,\"y_math_px\":395.39,\"squared_error_px2\":39.6},{\"t_sec\":1.6,\"x_obs_px\":460.8,\"y_obs_px\":383.9,\"x_math_px\":455.36,\"y_math_px\":386.29,\"squared_error_px2\":35.3},{\"t_sec\":1.7,\"x_obs_px\":453.5,\"y_obs_px\":370.5,\"x_math_px\":450.35,\"y_math_px\":376.86,\"squared_error_px2\":50.37},{\"t_sec\":1.8,\"x_obs_px\":448.3,\"y_obs_px\":360.0,\"x_math_px\":446.77,\"y_math_px\":367.09,\"squared_error_px2\":52.61},{\"t_sec\":1.9,\"x_obs_px\":445.4,\"y_obs_px\":349.5,\"x_math_px\":444.62,\"y_math_px\":357.0,\"squared_error_px2\":56.86},{\"t_sec\":2.0,\"x_obs_px\":442.5,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":1.96},{\"t_sec\":2.1,\"x_obs_px\":443.9,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":0.0},{\"t_sec\":2.2,\"x_obs_px\":443.9,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":0.0},{\"t_sec\":2.3,\"x_obs_px\":443.9,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":0.0},{\"t_sec\":2.4,\"x_obs_px\":443.9,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":0.0},{\"t_sec\":2.5,\"x_obs_px\":443.9,\"y_obs_px\":346.6,\"x_math_px\":443.9,\"y_math_px\":346.6,\"squared_error_px2\":0.0}],\"error_metrics\":{\"model_computed_rmse_px\":9.09}}",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": true,
+    "score": 0.871,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 9.09,
+      "verified_internal_rmse_px": 9.09,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 50.71,
+      "math_formula_vs_ground_truth_rmse_px": 48.51
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

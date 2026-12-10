@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T17:16:59Z",
+    "model_requested": "qwen/qwen3.8-flash",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 119.06,
+    "openrouter_usage": {
+      "prompt_tokens": 2062,
+      "completion_tokens": 9212,
+      "total_tokens": 11274,
+      "cost": 0.004501724,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004501724,
+        "upstream_inference_prompt_cost": 0.000172084,
+        "upstream_inference_completions_cost": 0.00432964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7286,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Alibaba Cloud\",\n    \"model_name\": \"Qwen3.8\",\n    \"model_version\": \"3.8\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Uniform linear motion\",\n    \"governing_laws\": [\n      \"Newton's first law of motion\",\n      \"Constant-velocity kinematics\"\n    ],\n    \"physical_explanation\": \"The orange fiducial marker attached to the transparent object translates horizontally across the wooden surface. Over the sampled interval the marker centroid follows an approximately straight line with nearly constant speed and a small vertical drift due to slight tilt or perspective. Since the net horizontal force is negligible, Newton's first law implies uniform motion, and the centroid is modeled by linear kinematic equations in pixel coordinates.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"constant_velocity_linear_motion\",\n    \"x_equation_python\": \"44.60 + 367.00 * t\",\n    \"y_equation_python\": \"605.20 - 6.00 * t\",\n    \"parameters_px\": {\n      \"x0_px\": 44.60,\n      \"vx_px_per_sec\": 367.00,\n      \"y0_px\": 605.20,\n      \"vy_px_per_sec\": -6.00\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.00,\n      \"x_obs_px\": 44.60,\n      \"y_obs_px\": 605.20,\n      \"x_math_px\": 44.60,\n      \"y_math_px\": 605.20,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.10,\n      \"x_obs_px\": 82.30,\n      \"y_obs_px\": 603.60,\n      \"x_math_px\": 81.30,\n      \"y_math_px\": 604.60,\n      \"squared_error_px2\": 2.00\n    },\n    {\n      \"t_sec\": 0.20,\n      \"x_obs_px\": 118.00,\n      \"y_obs_px\": 604.00,\n      \"x_math_px\": 118.00,\n      \"y_math_px\": 604.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.30,\n      \"x_obs_px\": 153.70,\n      \"y_obs_px\": 604.40,\n      \"x_math_px\": 154.70,\n      \"y_math_px\": 603.40,\n      \"squared_error_px2\": 2.00\n    },\n    {\n      \"t_sec\": 0.40,\n      \"x_obs_px\": 192.40,\n      \"y_obs_px\": 602.80,\n      \"x_math_px\": 191.40,\n      \"y_math_px\": 602.80,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 0.50,\n      \"x_obs_px\": 230.10,\n      \"y_obs_px\": 601.20,\n      \"x_math_px\": 228.10,\n      \"y_math_px\": 602.20,\n      \"squared_error_px2\": 5.00\n    },\n    {\n      \"t_sec\": 0.60,\n      \"x_obs_px\": 263.80,\n      \"y_obs_px\": 602.60,\n      \"x_math_px\": 264.80,\n      \"y_math_px\": 601.60,\n      \"squared_error_px2\": 2.00\n    },\n    {\n      \"t_sec\": 0.70,\n      \"x_obs_px\": 301.50,\n      \"y_obs_px\": 601.00,\n      \"x_math_px\": 301.50,\n      \"y_math_px\": 601.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.80,\n      \"x_obs_px\": 339.20,\n      \"y_obs_px\": 599.40,\n      \"x_math_px\": 338.20,\n      \"y_math_px\": 600.40,\n      \"squared_error_px2\": 2.00\n    },\n    {\n      \"t_sec\": 0.90,\n      \"x_obs_px\": 373.90,\n      \"y_obs_px\": 599.80,\n      \"x_math_px\": 374.90,\n      \"y_math_px\": 599.80,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 1.00,\n      \"x_obs_px\": 411.60,\n      \"y_obs_px\": 600.20,\n      \"x_math_px\": 411.60,\n      \"y_math_px\": 599.20,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 1.10,\n      \"x_obs_px\": 449.30,\n      \"y_obs_px\": 598.60,\n      \"x_math_px\": 448.30,\n      \"y_math_px\": 598.60,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 1.20,\n      \"x_obs_px\": 485.00,\n      \"y_obs_px\": 598.00,\n      \"x_math_px\": 485.00,\n      \"y_math_px\": 598.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 1.30,\n      \"x_obs_px\": 520.70,\n      \"y_obs_px\": 596.40,\n      \"x_math_px\": 521.70,\n      \"y_math_px\": 597.40,\n      \"squared_error_px2\": 2.00\n    },\n    {\n      \"t_sec\": 1.40,\n      \"x_obs_px\": 559.40,\n      \"y_obs_px\": 596.80,\n      \"x_math_px\": 558.40,\n      \"y_math_px\": 596.80,\n      \"squared_error_px2\": 1.00\n    },\n    {\n      \"t_sec\": 1.50,\n      \"x_obs_px\": 595.10,\n      \"y_obs_px\": 597.20,\n      \"x_math_px\": 595.10,\n      \"y_math_px\": 596.20,\n      \"squared_error_px2\": 1.00\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 1.15\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": false,
+    "score": 0.6,
+    "model_identity": {
+      "provider": "Alibaba Cloud",
+      "model_name": "Qwen3.8",
+      "model_version": "3.8",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 1.15,
+      "verified_internal_rmse_px": 1.15,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 316.36,
+      "math_formula_vs_ground_truth_rmse_px": 316.46
+    },
+    "failure_diagnosis": "Task 01 Failure: Modeled pure linear translation down the ramp, missing the curtate cycloid (trochoid) vertical modulation caused by the off-axis marker and eccentric wall load"
+  }
+}

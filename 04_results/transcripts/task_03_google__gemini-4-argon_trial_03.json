@@ -1,0 +1,44 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T19:02:04Z",
+    "model_requested": "google/gemini-4-argon",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 103.0,
+    "openrouter_usage": {
+      "cost": 0.0
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Google DeepMind\",\n    \"model_name\": \"google/gemini-4-argon\",\n    \"model_version\": \"4.0-argon\",\n    \"video_ingestion_mode\": \"native_video_stream\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Elastic Launch and Frictional Deceleration (Overdamped/Piecewise Elastodynamic Sliding Arrest)\",\n    \"governing_laws\": [\n      \"Hooke's Law for unilateral elastic restoring tension: F_e = -k * max(0, L - L_0)\",\n      \"Coulomb's Law of Kinetic Friction: F_f = -mu_k * N * v_hat\",\n      \"Newton's Second Law of Motion: m * a = F_e + F_f\",\n      \"Work-Energy Theorem: (1/2) * k * delta_L^2 = W_friction\"\n    ],\n    \"physical_explanation\": \"A white circular puck with an orange fiducial marker is pulled downward against a stretched elastic band along a wooden surface and released from rest at (572.40, 815.40) px. Upon release, elastic potential energy converts into kinetic energy as the band accelerates the puck upward (-y direction) toward the fixed pin. Once the elastic band goes slack near the pin, kinetic friction between the puck and the wooden board rapidly decelerates the puck until it comes to a complete stop at (530.30, 396.40) px around t = 0.4 s, remaining stationary thereafter.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Saturating elastodynamic launch to frictional rest (logistic relaxation profile)\",\n    \"x_equation_python\": \"530.3 + 42.6 / (1.0 + math.exp((t - 0.2) / 0.045))\",\n    \"y_equation_python\": \"396.4 + 423.9 / (1.0 + math.exp((t - 0.2) / 0.045))\",\n    \"parameters_px\": {\n      \"x_final_px\": 530.3,\n      \"delta_x_px\": 42.6,\n      \"y_final_px\": 396.4,\n      \"delta_y_px\": 423.9,\n      \"t_inflection_sec\": 0.2,\n      \"tau_transition_sec\": 0.045\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 572.4,\n      \"y_obs_px\": 815.4,\n      \"x_math_px\": 572.41,\n      \"y_math_px\": 815.38,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 569.1,\n      \"y_obs_px\": 780.2,\n      \"x_math_px\": 568.73,\n      \"y_math_px\": 778.85,\n      \"squared_error_px2\": 1.96\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 550.8,\n      \"y_obs_px\": 606.5,\n      \"x_math_px\": 551.6,\n      \"y_math_px\": 608.35,\n      \"squared_error_px2\": 4.06\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 533.9,\n      \"y_obs_px\": 435.8,\n      \"x_math_px\": 534.47,\n      \"y_math_px\": 437.85,\n      \"squared_error_px2\": 4.53\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.79,\n      \"y_math_px\": 401.32,\n      \"squared_error_px2\": 24.45\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.35,\n      \"y_math_px\": 396.94,\n      \"squared_error_px2\": 0.29\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.31,\n      \"y_math_px\": 396.46,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 530.3,\n      \"y_obs_px\": 396.4,\n      \"x_math_px\": 530.3,\n      \"y_math_px\": 396.4,\n      \"squared_error_px2\": 0.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 1.65\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": true,
+    "score": 0.857,
+    "model_identity": {
+      "provider": "Google DeepMind",
+      "model_name": "google/gemini-4-argon",
+      "model_version": "4.0-argon",
+      "video_ingestion_mode": "native_video_stream",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 1.65,
+      "verified_internal_rmse_px": 1.65,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 55.37,
+      "math_formula_vs_ground_truth_rmse_px": 54.68
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T17:42:29Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 39.72,
+    "openrouter_usage": {
+      "prompt_tokens": 3289,
+      "completion_tokens": 2514,
+      "total_tokens": 5803,
+      "prompt_tokens_details": {
+        "cached_tokens": 3200,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 840,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.045933
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"GPT\",\n    \"model_version\": \"Not exposed by the API\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Elastic recoil launch followed by damped tethered motion\",\n    \"governing_laws\": [\n      \"Newton's second law: net force equals mass times acceleration.\",\n      \"Elastic restoring force: approximately F = -k times extension while the elastic element is taut.\",\n      \"Elastic potential energy converts into kinetic energy during release.\",\n      \"Dissipative forces and tether interactions reduce mechanical energy.\"\n    ],\n    \"physical_explanation\": \"The marked object is initially held below an attachment point with an elongated flexible element. After release it moves rapidly upward, reaches an upper turning region, and returns toward the attachment region as the flexible element changes configuration. The images support elastic recoil, but do not uniquely establish the elastic force law, camera orientation relative to gravity, or individual damping forces. The equations below are a piecewise effective trajectory approximation, not a uniquely identified spring-system solution. Coordinates are approximate visual estimates scaled from the supplied 384-by-368 frame renderings to the requested 1080-by-1080 canvas. The 13 supplied images are assumed to correspond, in order, to the requested timestamps; independent frame timing is unavailable.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Piecewise held position, quadratic launch approximation, and exponentially relaxing return\",\n    \"x_equation_python\": \"571.00 if t <= 0.50 else (571.00 + 30.00*(t - 0.50) if t <= 0.90 else 583.00 - 170.00*(t - 0.90))\",\n    \"y_equation_python\": \"822.00 if t <= 0.50 else (194.00 + 6000.00*(t - 0.92)**2 if t <= 0.90 else 410.00 - 216.00*math.exp(-10.00*(t - 0.90)))\",\n    \"parameters_px\": {\n      \"held_x_px\": 571.00,\n      \"held_y_px\": 822.00,\n      \"held_interval_end_sec\": 0.50,\n      \"launch_horizontal_velocity_px_per_sec\": 30.00,\n      \"return_transition_sec\": 0.90,\n      \"return_initial_x_px\": 583.00,\n      \"return_horizontal_velocity_px_per_sec\": -170.00,\n      \"quadratic_vertex_y_px\": 194.00,\n      \"quadratic_vertex_time_sec\": 0.92,\n      \"quadratic_coefficient_px_per_sec2\": 6000.00,\n      \"return_asymptote_y_px\": 410.00,\n      \"return_amplitude_px\": 216.00,\n      \"return_decay_rate_per_sec\": 10.00\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.00,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.10,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.20,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.30,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.40,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.50,\n      \"x_obs_px\": 571.00,\n      \"y_obs_px\": 822.00,\n      \"x_math_px\": 571.00,\n      \"y_math_px\": 822.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.60,\n      \"x_obs_px\": 574.00,\n      \"y_obs_px\": 801.00,\n      \"x_math_px\": 574.00,\n      \"y_math_px\": 808.40,\n      \"squared_error_px2\": 54.76\n    },\n    {\n      \"t_sec\": 0.70,\n      \"x_obs_px\": 577.00,\n      \"y_obs_px\": 514.00,\n      \"x_math_px\": 577.00,\n      \"y_math_px\": 484.40,\n      \"squared_error_px2\": 876.16\n    },\n    {\n      \"t_sec\": 0.80,\n      \"x_obs_px\": 585.00,\n      \"y_obs_px\": 279.00,\n      \"x_math_px\": 580.00,\n      \"y_math_px\": 280.40,\n      \"squared_error_px2\": 26.96\n    },\n    {\n      \"t_sec\": 0.90,\n      \"x_obs_px\": 579.00,\n      \"y_obs_px\": 194.00,\n      \"x_math_px\": 583.00,\n      \"y_math_px\": 196.40,\n      \"squared_error_px2\": 21.76\n    },\n    {\n      \"t_sec\": 1.00,\n      \"x_obs_px\": 557.00,\n      \"y_obs_px\": 314.00,\n      \"x_math_px\": 566.00,\n      \"y_math_px\": 330.54,\n      \"squared_error_px2\": 354.54\n    },\n    {\n      \"t_sec\": 1.10,\n      \"x_obs_px\": 540.00,\n      \"y_obs_px\": 384.00,\n      \"x_math_px\": 549.00,\n      \"y_math_px\": 380.77,\n      \"squared_error_px2\": 91.46\n    },\n    {\n      \"t_sec\": 1.20,\n      \"x_obs_px\": 532.00,\n      \"y_obs_px\": 402.00,\n      \"x_math_px\": 532.00,\n      \"y_math_px\": 399.25,\n      \"squared_error_px2\": 7.58\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 10.50\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.715,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "GPT",
+      "model_version": "Not exposed by the API",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 10.5,
+      "verified_internal_rmse_px": 10.5,
+      "max_squared_error_row_diff_px2": 0.03,
+      "extracted_motion_vs_ground_truth_rmse_px": 107.43,
+      "math_formula_vs_ground_truth_rmse_px": 107.55
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=107.5 px)"
+  }
+}

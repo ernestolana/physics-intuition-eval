@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-06T17:41:50Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 43.93,
+    "openrouter_usage": {
+      "prompt_tokens": 5575,
+      "completion_tokens": 3424,
+      "total_tokens": 8999,
+      "prompt_tokens_details": {
+        "cached_tokens": 5504,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 964,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.065298
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not exposed by the API\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Externally driven planar rigid-body translation and rotation\",\n    \"governing_laws\": [\n      \"Newton's second law for translation: sum(F_external) = m * a_centroid.\",\n      \"Angular momentum balance about the center of mass: sum(torque_external) = I_centroid * angular_acceleration.\",\n      \"Contact constraints and friction govern interaction with the supporting surface.\"\n    ],\n    \"physical_explanation\": \"The marked plate translates leftward and upward in the image while rotating clockwise, then becomes approximately stationary as the hand-held implement continues moving. Contact forces applied away from the plate's center can produce both translation and rotation. The video does not establish the applied force history, mass, friction coefficient, or whether the marker centroid exactly coincides with the center of mass; consequently, a unique dynamical trajectory cannot be derived. Coordinates below are approximate visual estimates of the arithmetic mean of all four corner markers, rescaled to the requested canvas. The mathematical trajectory is a descriptive piecewise-linear kinematic fit, not a uniquely identified theoretical solution. It does not model the plate's orientation.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Approximate piecewise-constant centroid velocity followed by rest; descriptive fit rather than an independently determined dynamical model\",\n    \"x_equation_python\": \"663.00 - 82.00*t if t <= 0.50 else (622.00 - 182.00*(t - 0.50) if t <= 1.00 else (531.00 - 128.00*(t - 1.00) if t <= 1.50 else (467.00 - 48.00*(t - 1.50) if t <= 2.00 else 443.00)))\",\n    \"y_equation_python\": \"470.00 - 18.00*t if t <= 0.50 else (461.00 - 50.00*(t - 0.50) if t <= 1.00 else (436.00 - 78.00*(t - 1.00) if t <= 1.50 else (397.00 - 96.00*(t - 1.50) if t <= 2.00 else 349.00)))\",\n    \"parameters_px\": {\n      \"initial_x_px\": 663.00,\n      \"initial_y_px\": 470.00,\n      \"segment_duration_sec\": 0.50,\n      \"segment_1_vx_px_per_sec\": -82.00,\n      \"segment_1_vy_px_per_sec\": -18.00,\n      \"segment_2_vx_px_per_sec\": -182.00,\n      \"segment_2_vy_px_per_sec\": -50.00,\n      \"segment_3_vx_px_per_sec\": -128.00,\n      \"segment_3_vy_px_per_sec\": -78.00,\n      \"segment_4_vx_px_per_sec\": -48.00,\n      \"segment_4_vy_px_per_sec\": -96.00,\n      \"stationary_x_px\": 443.00,\n      \"stationary_y_px\": 349.00\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.00, \"x_obs_px\": 663.00, \"y_obs_px\": 470.00, \"x_math_px\": 663.00, \"y_math_px\": 470.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.10, \"x_obs_px\": 663.00, \"y_obs_px\": 470.00, \"x_math_px\": 654.80, \"y_math_px\": 468.20, \"squared_error_px2\": 70.48},\n    {\"t_sec\": 0.20, \"x_obs_px\": 660.00, \"y_obs_px\": 470.00, \"x_math_px\": 646.60, \"y_math_px\": 466.40, \"squared_error_px2\": 192.52},\n    {\"t_sec\": 0.30, \"x_obs_px\": 652.00, \"y_obs_px\": 467.00, \"x_math_px\": 638.40, \"y_math_px\": 464.60, \"squared_error_px2\": 190.72},\n    {\"t_sec\": 0.40, \"x_obs_px\": 640.00, \"y_obs_px\": 464.00, \"x_math_px\": 630.20, \"y_math_px\": 462.80, \"squared_error_px2\": 97.48},\n    {\"t_sec\": 0.50, \"x_obs_px\": 622.00, \"y_obs_px\": 461.00, \"x_math_px\": 622.00, \"y_math_px\": 461.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.60, \"x_obs_px\": 602.00, \"y_obs_px\": 456.00, \"x_math_px\": 603.80, \"y_math_px\": 456.00, \"squared_error_px2\": 3.24},\n    {\"t_sec\": 0.70, \"x_obs_px\": 584.00, \"y_obs_px\": 456.00, \"x_math_px\": 585.60, \"y_math_px\": 451.00, \"squared_error_px2\": 27.56},\n    {\"t_sec\": 0.80, \"x_obs_px\": 566.00, \"y_obs_px\": 450.00, \"x_math_px\": 567.40, \"y_math_px\": 446.00, \"squared_error_px2\": 17.96},\n    {\"t_sec\": 0.90, \"x_obs_px\": 549.00, \"y_obs_px\": 444.00, \"x_math_px\": 549.20, \"y_math_px\": 441.00, \"squared_error_px2\": 9.04},\n    {\"t_sec\": 1.00, \"x_obs_px\": 531.00, \"y_obs_px\": 436.00, \"x_math_px\": 531.00, \"y_math_px\": 436.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.10, \"x_obs_px\": 514.00, \"y_obs_px\": 428.00, \"x_math_px\": 518.20, \"y_math_px\": 428.20, \"squared_error_px2\": 17.68},\n    {\"t_sec\": 1.20, \"x_obs_px\": 496.00, \"y_obs_px\": 419.00, \"x_math_px\": 505.40, \"y_math_px\": 420.40, \"squared_error_px2\": 90.32},\n    {\"t_sec\": 1.30, \"x_obs_px\": 484.00, \"y_obs_px\": 411.00, \"x_math_px\": 492.60, \"y_math_px\": 412.60, \"squared_error_px2\": 76.52},\n    {\"t_sec\": 1.40, \"x_obs_px\": 472.00, \"y_obs_px\": 405.00, \"x_math_px\": 479.80, \"y_math_px\": 404.80, \"squared_error_px2\": 60.88},\n    {\"t_sec\": 1.50, \"x_obs_px\": 467.00, \"y_obs_px\": 397.00, \"x_math_px\": 467.00, \"y_math_px\": 397.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.60, \"x_obs_px\": 458.00, \"y_obs_px\": 388.00, \"x_math_px\": 462.20, \"y_math_px\": 387.40, \"squared_error_px2\": 18.00},\n    {\"t_sec\": 1.70, \"x_obs_px\": 452.00, \"y_obs_px\": 374.00, \"x_math_px\": 457.40, \"y_math_px\": 377.80, \"squared_error_px2\": 43.60},\n    {\"t_sec\": 1.80, \"x_obs_px\": 449.00, \"y_obs_px\": 363.00, \"x_math_px\": 452.60, \"y_math_px\": 368.20, \"squared_error_px2\": 40.00},\n    {\"t_sec\": 1.90, \"x_obs_px\": 446.00, \"y_obs_px\": 352.00, \"x_math_px\": 447.80, \"y_math_px\": 358.60, \"squared_error_px2\": 46.80},\n    {\"t_sec\": 2.00, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.10, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.20, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.30, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.40, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.50, \"x_obs_px\": 443.00, \"y_obs_px\": 349.00, \"x_math_px\": 443.00, \"y_math_px\": 349.00, \"squared_error_px2\": 0.00}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 6.21\n  }\n}",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": true,
+    "score": 0.871,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not exposed by the API",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 6.21,
+      "verified_internal_rmse_px": 6.21,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 50.08,
+      "math_formula_vs_ground_truth_rmse_px": 49.17
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

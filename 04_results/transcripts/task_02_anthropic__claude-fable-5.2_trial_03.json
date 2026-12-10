@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-10T04:49:50Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 63.13,
+    "openrouter_usage": {
+      "prompt_tokens": 7113,
+      "completion_tokens": 6810,
+      "total_tokens": 13923,
+      "cost": 0.329304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.329304,
+        "upstream_inference_prompt_cost": 0.056904,
+        "upstream_inference_completions_cost": 0.2724
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3767,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Anthropic\",\n    \"model_name\": \"Claude\",\n    \"model_version\": \"unknown\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Planar rigid-body sliding with rotation under an off-centre applied force against kinetic (Coulomb) friction (quasi-static pushing of a block on a rough table)\",\n    \"governing_laws\": [\n      \"Newton's second law for translation (F_net = m*a_cm)\",\n      \"Euler's rotational equation (tau_net = I*alpha) for an off-centre force\",\n      \"Coulomb dry friction law (static to kinetic transition, f_k = mu_k*N)\",\n      \"Rigid-body planar kinematics (translation plus rotation about the vertical axis)\"\n    ],\n    \"physical_explanation\": \"A flat grey rectangular block with four orange corner markers rests on a wooden table, held by static friction. A hand-held rod attached to a tab at the block's lower-right edge applies a force whose line of action does not pass through the centre of mass. Once this force exceeds static friction, the block slides left and up in the image while rotating roughly 80 degrees clockwise, with kinetic friction dissipating the work done. When the driving force stops, friction brings the block to rest almost immediately at about t = 2.0 s. The centroid therefore moves from one rest position to another along a smooth S-shaped (sigmoid) time profile. Coordinates are visual estimates from the 26 sampled frames, rescaled to the 1080 x 1080 canvas, and the model is an empirical fit to those estimates.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Friction-dominated driven rest-to-rest transition (logistic/sigmoid displacement profile in each axis)\",\n    \"x_equation_python\": \"443.2 + 220.1 / (1.0 + math.exp((t - 0.88) / 0.27))\",\n    \"y_equation_python\": \"345.9 + 123.8 / (1.0 + math.exp((t - 1.35) / 0.33))\",\n    \"parameters_px\": {\n      \"x_final_px\": 443.2,\n      \"x_displacement_px\": 220.1,\n      \"x_mid_time_sec\": 0.88,\n      \"x_time_constant_sec\": 0.27,\n      \"y_final_px\": 345.9,\n      \"y_displacement_px\": 123.8,\n      \"y_mid_time_sec\": 1.35,\n      \"y_time_constant_sec\": 0.33\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.0, \"x_obs_px\": 663.3, \"y_obs_px\": 469.7, \"x_math_px\": 655.16, \"y_math_px\": 467.66, \"squared_error_px2\": 70.42},\n    {\"t_sec\": 0.1, \"x_obs_px\": 663.3, \"y_obs_px\": 469.7, \"x_math_px\": 651.7, \"y_math_px\": 466.96, \"squared_error_px2\": 142.07},\n    {\"t_sec\": 0.2, \"x_obs_px\": 660.4, \"y_obs_px\": 469.7, \"x_math_px\": 646.9, \"y_math_px\": 466.02, \"squared_error_px2\": 195.79},\n    {\"t_sec\": 0.3, \"x_obs_px\": 654.5, \"y_obs_px\": 466.9, \"x_math_px\": 640.3, \"y_math_px\": 464.77, \"squared_error_px2\": 206.18},\n    {\"t_sec\": 0.4, \"x_obs_px\": 639.8, \"y_obs_px\": 466.9, \"x_math_px\": 631.5, \"y_math_px\": 463.11, \"squared_error_px2\": 83.25},\n    {\"t_sec\": 0.5, \"x_obs_px\": 619.3, \"y_obs_px\": 459.8, \"x_math_px\": 620.0, \"y_math_px\": 460.94, \"squared_error_px2\": 1.79},\n    {\"t_sec\": 0.6, \"x_obs_px\": 598.7, \"y_obs_px\": 458.4, \"x_math_px\": 605.7, \"y_math_px\": 458.14, \"squared_error_px2\": 49.07},\n    {\"t_sec\": 0.7, \"x_obs_px\": 581.1, \"y_obs_px\": 452.8, \"x_math_px\": 588.6, \"y_math_px\": 454.54, \"squared_error_px2\": 59.28},\n    {\"t_sec\": 0.8, \"x_obs_px\": 563.5, \"y_obs_px\": 450.0, \"x_math_px\": 569.4, \"y_math_px\": 450.03, \"squared_error_px2\": 34.81},\n    {\"t_sec\": 0.9, \"x_obs_px\": 545.9, \"y_obs_px\": 444.4, \"x_math_px\": 549.2, \"y_math_px\": 444.49, \"squared_error_px2\": 10.9},\n    {\"t_sec\": 1.0, \"x_obs_px\": 528.3, \"y_obs_px\": 435.9, \"x_math_px\": 529.2, \"y_math_px\": 437.86, \"squared_error_px2\": 4.65},\n    {\"t_sec\": 1.1, \"x_obs_px\": 510.7, \"y_obs_px\": 426.1, \"x_math_px\": 510.7, \"y_math_px\": 430.19, \"squared_error_px2\": 16.73},\n    {\"t_sec\": 1.2, \"x_obs_px\": 496.0, \"y_obs_px\": 419.1, \"x_math_px\": 494.7, \"y_math_px\": 421.63, \"squared_error_px2\": 8.09},\n    {\"t_sec\": 1.3, \"x_obs_px\": 484.3, \"y_obs_px\": 410.6, \"x_math_px\": 481.6, \"y_math_px\": 412.5, \"squared_error_px2\": 10.9},\n    {\"t_sec\": 1.4, \"x_obs_px\": 475.5, \"y_obs_px\": 405.0, \"x_math_px\": 471.2, \"y_math_px\": 403.11, \"squared_error_px2\": 22.06},\n    {\"t_sec\": 1.5, \"x_obs_px\": 466.7, \"y_obs_px\": 396.6, \"x_math_px\": 463.3, \"y_math_px\": 393.96, \"squared_error_px2\": 18.53},\n    {\"t_sec\": 1.6, \"x_obs_px\": 459.3, \"y_obs_px\": 383.9, \"x_math_px\": 457.5, \"y_math_px\": 385.41, \"squared_error_px2\": 5.52},\n    {\"t_sec\": 1.7, \"x_obs_px\": 452.0, \"y_obs_px\": 371.3, \"x_math_px\": 453.3, \"y_math_px\": 377.74, \"squared_error_px2\": 43.16},\n    {\"t_sec\": 1.8, \"x_obs_px\": 446.1, \"y_obs_px\": 362.8, \"x_math_px\": 450.26, \"y_math_px\": 371.11, \"squared_error_px2\": 86.37},\n    {\"t_sec\": 1.9, \"x_obs_px\": 444.7, \"y_obs_px\": 348.8, \"x_math_px\": 448.12, \"y_math_px\": 365.57, \"squared_error_px2\": 292.93},\n    {\"t_sec\": 2.0, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 446.62, \"y_math_px\": 361.06, \"squared_error_px2\": 241.53},\n    {\"t_sec\": 2.1, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 445.57, \"y_math_px\": 357.46, \"squared_error_px2\": 139.25},\n    {\"t_sec\": 2.2, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 444.84, \"y_math_px\": 354.65, \"squared_error_px2\": 79.25},\n    {\"t_sec\": 2.3, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 444.34, \"y_math_px\": 352.49, \"squared_error_px2\": 44.73},\n    {\"t_sec\": 2.4, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 443.99, \"y_math_px\": 350.83, \"squared_error_px2\": 24.92},\n    {\"t_sec\": 2.5, \"x_obs_px\": 443.2, \"y_obs_px\": 345.9, \"x_math_px\": 443.74, \"y_math_px\": 349.58, \"squared_error_px2\": 13.83}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 8.56\n  }\n}",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": true,
+    "score": 0.871,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.02,
+      "model_reported_internal_rmse_px": 8.56,
+      "verified_internal_rmse_px": 8.56,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 50.93,
+      "math_formula_vs_ground_truth_rmse_px": 48.57
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

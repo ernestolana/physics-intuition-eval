@@ -1,0 +1,44 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-06T19:03:55Z",
+    "model_requested": "google/gemini-4-argon",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 226.0,
+    "openrouter_usage": {
+      "cost": 0.0
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Google DeepMind\",\n    \"model_name\": \"google/gemini-4-argon\",\n    \"model_version\": \"4.0-argon\",\n    \"video_ingestion_mode\": \"native_video_stream\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Uniform Rolling Motion on a Horizontal Surface\",\n    \"governing_laws\": [\n      \"Newton's First Law of Motion (Law of Inertia)\",\n      \"Rolling Without Slipping Kinematic Constraint (v_cm = omega * R)\",\n      \"Conservation of Linear and Angular Momentum\"\n    ],\n    \"physical_explanation\": \"After receiving an initial horizontal impulse from the pen prior to t = 0.0 s, the cylindrical container rolls without slipping across a level horizontal wooden board. Because the normal force and gravity balance vertically and rolling resistance on the hard flat surface is negligible over the 1.5 s observation window, the center of mass (tracked by the central orange fiducial marker on the cylinder's symmetry axis) translates horizontally at a nearly constant velocity.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Uniform linear translation (constant-velocity rolling center of mass)\",\n    \"x_equation_python\": \"320.0 + 673.0 * t\",\n    \"y_equation_python\": \"597.0 + 5.0 * t\",\n    \"parameters_px\": {\n      \"x0_px\": 320.0,\n      \"vx_px_per_sec\": 673.0,\n      \"y0_px\": 597.0,\n      \"vy_px_per_sec\": 5.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 320.0,\n      \"y_obs_px\": 597.0,\n      \"x_math_px\": 320.0,\n      \"y_math_px\": 597.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 388.0,\n      \"y_obs_px\": 597.5,\n      \"x_math_px\": 387.3,\n      \"y_math_px\": 597.5,\n      \"squared_error_px2\": 0.49\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 455.0,\n      \"y_obs_px\": 598.0,\n      \"x_math_px\": 454.6,\n      \"y_math_px\": 598.0,\n      \"squared_error_px2\": 0.16\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 521.0,\n      \"y_obs_px\": 598.5,\n      \"x_math_px\": 521.9,\n      \"y_math_px\": 598.5,\n      \"squared_error_px2\": 0.81\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 589.0,\n      \"y_obs_px\": 599.0,\n      \"x_math_px\": 589.2,\n      \"y_math_px\": 599.0,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 657.0,\n      \"y_obs_px\": 599.5,\n      \"x_math_px\": 656.5,\n      \"y_math_px\": 599.5,\n      \"squared_error_px2\": 0.25\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 724.0,\n      \"y_obs_px\": 600.0,\n      \"x_math_px\": 723.8,\n      \"y_math_px\": 600.0,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 791.0,\n      \"y_obs_px\": 600.5,\n      \"x_math_px\": 791.1,\n      \"y_math_px\": 600.5,\n      \"squared_error_px2\": 0.01\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 858.0,\n      \"y_obs_px\": 601.0,\n      \"x_math_px\": 858.4,\n      \"y_math_px\": 601.0,\n      \"squared_error_px2\": 0.16\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 926.0,\n      \"y_obs_px\": 601.5,\n      \"x_math_px\": 925.7,\n      \"y_math_px\": 601.5,\n      \"squared_error_px2\": 0.09\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 993.0,\n      \"y_obs_px\": 602.0,\n      \"x_math_px\": 993.0,\n      \"y_math_px\": 602.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 1060.0,\n      \"y_obs_px\": 602.5,\n      \"x_math_px\": 1060.3,\n      \"y_math_px\": 602.5,\n      \"squared_error_px2\": 0.09\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 1127.0,\n      \"y_obs_px\": 603.0,\n      \"x_math_px\": 1127.6,\n      \"y_math_px\": 603.0,\n      \"squared_error_px2\": 0.36\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 1195.0,\n      \"y_obs_px\": 603.5,\n      \"x_math_px\": 1194.9,\n      \"y_math_px\": 603.5,\n      \"squared_error_px2\": 0.01\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 1262.0,\n      \"y_obs_px\": 604.0,\n      \"x_math_px\": 1262.2,\n      \"y_math_px\": 604.0,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 1329.0,\n      \"y_obs_px\": 604.5,\n      \"x_math_px\": 1329.5,\n      \"y_math_px\": 604.5,\n      \"squared_error_px2\": 0.25\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 0.42\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": true,
+    "score": 0.886,
+    "model_identity": {
+      "provider": "Google DeepMind",
+      "model_name": "google/gemini-4-argon",
+      "model_version": "4.0-argon",
+      "video_ingestion_mode": "native_video_stream",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 0.42,
+      "verified_internal_rmse_px": 0.42,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 44.11,
+      "math_formula_vs_ground_truth_rmse_px": 44.04
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

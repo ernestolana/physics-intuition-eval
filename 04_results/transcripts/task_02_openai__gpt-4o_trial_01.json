@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:15:32Z",
+    "model_requested": "openai/gpt-4o",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 30.73,
+    "openrouter_usage": {
+      "prompt_tokens": 3400,
+      "completion_tokens": 2203,
+      "total_tokens": 5603,
+      "cost": 0.03053,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.03053,
+        "upstream_inference_prompt_cost": 0.0085,
+        "upstream_inference_completions_cost": 0.02203
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "```json\n{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"GPT-4\",\n    \"model_version\": \"4.0\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rotational Motion\",\n    \"governing_laws\": [\"Newton's Laws of Motion\", \"Rotational Kinematics\"],\n    \"physical_explanation\": \"The video shows an object undergoing rotational motion around a fixed point. The motion is governed by Newton's laws, where the torque applied causes angular acceleration, leading to a change in angular velocity over time.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Rotational\",\n    \"x_equation_python\": \"540 + 100 * math.cos(t)\",\n    \"y_equation_python\": \"540 + 100 * math.sin(t)\",\n    \"parameters_px\": {\n      \"amplitude\": 100.0,\n      \"center_x\": 540.0,\n      \"center_y\": 540.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 640.0,\n      \"y_math_px\": 540.0,\n      \"squared_error_px2\": 10000.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 639.50,\n      \"y_math_px\": 549.98,\n      \"squared_error_px2\": 9999.00\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 638.01,\n      \"y_math_px\": 559.93,\n      \"squared_error_px2\": 9996.01\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 635.53,\n      \"y_math_px\": 569.83,\n      \"squared_error_px2\": 9991.04\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 632.07,\n      \"y_math_px\": 579.68,\n      \"squared_error_px2\": 9984.09\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 627.64,\n      \"y_math_px\": 589.46,\n      \"squared_error_px2\": 9975.16\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 622.25,\n      \"y_math_px\": 599.14,\n      \"squared_error_px2\": 9964.25\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 615.91,\n      \"y_math_px\": 608.73,\n      \"squared_error_px2\": 9951.36\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 608.63,\n      \"y_math_px\": 618.19,\n      \"squared_error_px2\": 9936.49\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 600.42,\n      \"y_math_px\": 627.53,\n      \"squared_error_px2\": 9919.64\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 591.30,\n      \"y_math_px\": 636.71,\n      \"squared_error_px2\": 9900.81\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 581.28,\n      \"y_math_px\": 645.73,\n      \"squared_error_px2\": 9880.00\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 570.37,\n      \"y_math_px\": 654.57,\n      \"squared_error_px2\": 9857.21\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 558.60,\n      \"y_math_px\": 663.22,\n      \"squared_error_px2\": 9832.44\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 545.98,\n      \"y_math_px\": 671.66,\n      \"squared_error_px2\": 9805.69\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 532.54,\n      \"y_math_px\": 679.88,\n      \"squared_error_px2\": 9776.96\n    },\n    {\n      \"t_sec\": 1.6,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 518.30,\n      \"y_math_px\": 687.86,\n      \"squared_error_px2\": 9746.25\n    },\n    {\n      \"t_sec\": 1.7,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 503.28,\n      \"y_math_px\": 695.59,\n      \"squared_error_px2\": 9713.56\n    },\n    {\n      \"t_sec\": 1.8,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 487.50,\n      \"y_math_px\": 703.06,\n      \"squared_error_px2\": 9678.89\n    },\n    {\n      \"t_sec\": 1.9,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 470.99,\n      \"y_math_px\": 710.24,\n      \"squared_error_px2\": 9642.24\n    },\n    {\n      \"t_sec\": 2.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 453.78,\n      \"y_math_px\": 717.13,\n      \"squared_error_px2\": 9603.61\n    },\n    {\n      \"t_sec\": 2.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 435.89,\n      \"y_math_px\": 723.71,\n      \"squared_error_px2\": 9563.00\n    },\n    {\n      \"t_sec\": 2.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 417.35,\n      \"y_math_px\": 729.97,\n      \"squared_error_px2\": 9520.41\n    },\n    {\n      \"t_sec\": 2.3,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 398.18,\n      \"y_math_px\": 735.89,\n      \"squared_error_px2\": 9475.84\n    },\n    {\n      \"t_sec\": 2.4,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 378.41,\n      \"y_math_px\": 741.46,\n      \"squared_error_px2\": 9429.29\n    },\n    {\n      \"t_sec\": 2.5,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 358.06,\n      \"y_math_px\": 746.66,\n      \"squared_error_px2\": 9380.76\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 98.99\n  }\n}\n```",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": false,
+    "score": 0.307,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "GPT-4",
+      "model_version": "4.0",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 73.2,
+      "model_reported_internal_rmse_px": 98.99,
+      "verified_internal_rmse_px": 157.02,
+      "max_squared_error_row_diff_px2": 66429.76,
+      "extracted_motion_vs_ground_truth_rmse_px": 164.09,
+      "math_formula_vs_ground_truth_rmse_px": 71.16
+    },
+    "failure_diagnosis": "Reported x_math_px/y_math_px arrays do not match evaluated Python equations (>2.0 px discrepancy); Arithmetic error in model_computed_rmse_px (>0.5 px discrepancy); Task 02 Failure: Missed frictional limit-surface coupled translation and yaw rotation (math RMSE=71.2 px)"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-10T04:51:12Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 18.48,
+    "openrouter_usage": {
+      "prompt_tokens": 4434,
+      "completion_tokens": 1720,
+      "total_tokens": 6154,
+      "cost": 0.104272,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.104272,
+        "upstream_inference_prompt_cost": 0.035472,
+        "upstream_inference_completions_cost": 0.0688
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\"model_identity\":{\"provider\":\"Anthropic\",\"model_name\":\"Claude\",\"model_version\":\"unknown\",\"video_ingestion_mode\":\"sampled_frames\",\"clean_environment_assumed\":true,\"shared_history_used\":false},\"video_metadata\":{\"resolution_width_px\":1080,\"resolution_height_px\":1080,\"sampling_interval_sec\":0.1,\"num_samples_N\":13},\"phenomenon_definition\":{\"canonical_name\":\"Elastic-band (spring) launch of a puck on a horizontal surface: elastic potential energy to kinetic energy conversion with overshoot and frictional damping\",\"governing_laws\":[\"Hooke's law (F = -k x)\",\"Newton's second law\",\"Conservation of mechanical energy (elastic potential to kinetic)\",\"Kinetic (Coulomb) friction dissipation\"],\"physical_explanation\":\"A puck attached to a stretched elastic band anchored at a pin is held at rest by a hand and released at about t = 0.5 s. The elastic restoring force accelerates the puck toward and past the anchor, converting elastic potential energy into kinetic energy. After overshooting, the band goes slack and then re-tensions on the far side, while table friction dissipates energy, so the puck reverses and settles near the anchor. The motion is approximated as a hold phase followed by a heavily damped oscillation about an equilibrium point near the anchor.\"},\"mathematical_description_px\":{\"regime_type\":\"piecewise: static hold followed by underdamped harmonic oscillation after release\",\"x_equation_python\":\"566.0 if t < 0.5 else 540.0 + 26.0*math.exp(-3.5*(t-0.5))*math.cos(7.5*(t-0.5))\",\"y_equation_python\":\"785.0 if t < 0.5 else 340.0 + 445.0*math.exp(-3.5*(t-0.5))*math.cos(7.5*(t-0.5))\",\"parameters_px\":{\"x_hold_px\":566.0,\"y_hold_px\":785.0,\"x_eq_px\":540.0,\"y_eq_px\":340.0,\"amp_x_px\":26.0,\"amp_y_px\":445.0,\"damping_rate_per_s\":3.5,\"angular_freq_rad_per_s\":7.5,\"t_release_s\":0.5}},\"trajectory_data_px\":[{\"t_sec\":0.0,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.1,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.2,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.3,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.4,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.5,\"x_obs_px\":568.0,\"y_obs_px\":785.0,\"x_math_px\":566.0,\"y_math_px\":785.0,\"squared_error_px2\":4.0},{\"t_sec\":0.6,\"x_obs_px\":571.0,\"y_obs_px\":757.0,\"x_math_px\":553.41,\"y_math_px\":569.45,\"squared_error_px2\":35484.41},{\"t_sec\":0.7,\"x_obs_px\":571.0,\"y_obs_px\":487.0,\"x_math_px\":540.91,\"y_math_px\":355.63,\"squared_error_px2\":18163.48},{\"t_sec\":0.8,\"x_obs_px\":585.0,\"y_obs_px\":262.0,\"x_math_px\":534.28,\"y_math_px\":242.18,\"squared_error_px2\":2965.35},{\"t_sec\":0.9,\"x_obs_px\":579.0,\"y_obs_px\":183.0,\"x_math_px\":533.65,\"y_math_px\":231.37,\"squared_error_px2\":4396.28},{\"t_sec\":1.0,\"x_obs_px\":560.0,\"y_obs_px\":291.0,\"x_math_px\":536.29,\"y_math_px\":276.55,\"squared_error_px2\":770.97},{\"t_sec\":1.1,\"x_obs_px\":532.0,\"y_obs_px\":360.0,\"x_math_px\":539.33,\"y_math_px\":328.53,\"squared_error_px2\":1044.09},{\"t_sec\":1.2,\"x_obs_px\":526.0,\"y_obs_px\":377.0,\"x_math_px\":541.16,\"y_math_px\":359.90,\"squared_error_px2\":522.24}],\"error_metrics\":{\"model_computed_rmse_px\":69.84}}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.726,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.07,
+      "model_reported_internal_rmse_px": 69.84,
+      "verified_internal_rmse_px": 69.82,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 104.45,
+      "math_formula_vs_ground_truth_rmse_px": 102.31
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=102.3 px)"
+  }
+}

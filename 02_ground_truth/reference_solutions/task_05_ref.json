@@ -1,0 +1,376 @@
+{
+  "model_identity": {
+    "provider": "Physics_Intuition_Eval_Oracle",
+    "model_name": "reference-solution-oracle",
+    "model_version": "1.0.0",
+    "video_ingestion_mode": "native_video_stream",
+    "clean_environment_assumed": true,
+    "shared_history_used": false
+  },
+  "video_metadata": {
+    "resolution_width_px": 1080,
+    "resolution_height_px": 1080,
+    "sampling_interval_sec": 0.1,
+    "num_samples_N": 41
+  },
+  "phenomenon_definition": {
+    "canonical_name": "3D Elastic Pendulum (Spring-Pendulum) with Non-Planar Autoparametric Resonance and Azimuthal Precession",
+    "governing_laws": [
+      "3-DOF Spherical Elastic Pendulum Lagrangian (Coupled Radial Spring Extension, Polar Swing, and Azimuthal Precession)",
+      "Vitt-Gorelik Internal Autoparametric Resonance (omega_radial ~ 2 * omega_swing Energy Transfer)",
+      "Non-Planar Ellipsoidal Precession and Coriolis-Coupled Out-of-Plane Trajectory Evolution"
+    ],
+    "physical_explanation": "A heavy dark mass with a central orange fiducial marker suspended from an overhead shelf by a compliant elastic cord undergoes three-dimensional coupled oscillations. Nonlinear coupling between radial spring stretching and spherical pendulum swinging transfers energy between vertical bouncing, horizontal swinging, and out-of-plane azimuthal precession, causing the swing plane to drift across the frame while exhibiting chirped multi-frequency oscillations."
+  },
+  "mathematical_description_px": {
+    "regime_type": "3d_elastic_spring_pendulum_autoparametric_precession",
+    "x_equation_python": "870.0 - 21.5 * t + 125.0 * math.exp(-0.04 * t) * math.cos(0.85 * t - 0.0165 * (t ** 2))",
+    "y_equation_python": "475.0 + 12.0 * t - 326.0 * math.exp(-0.65 * t) + 42.0 * math.sin(0.85 * t - 1.2)",
+    "parameters_px": {
+      "x0_precession_px": 870.0,
+      "vx_precession_drift_px_s": -21.5,
+      "x_swing_amplitude_px": 125.0,
+      "x_damping_s_inv": 0.04,
+      "omega_0_rad_s": 0.85,
+      "chirp_rate_rad_s2": -0.0165,
+      "y_base_px": 475.0,
+      "vy_creep_px_s": 12.0,
+      "y_drop_amplitude_px": 326.0,
+      "y_relaxation_rate_s_inv": 0.65,
+      "y_radial_bounce_amplitude_px": 42.0
+    }
+  },
+  "trajectory_data_px": [
+    {
+      "t_sec": 0.0,
+      "x_obs_px": 994.8,
+      "y_obs_px": 110.2,
+      "x_math_px": 995.0,
+      "y_math_px": 109.85,
+      "squared_error_px2": 0.16
+    },
+    {
+      "t_sec": 0.5,
+      "x_obs_px": 972.18,
+      "y_obs_px": 213.48,
+      "x_math_px": 971.08,
+      "y_math_px": 216.07,
+      "squared_error_px2": 7.92
+    },
+    {
+      "t_sec": 1.0,
+      "x_obs_px": 934.84,
+      "y_obs_px": 304.12,
+      "x_math_px": 929.24,
+      "y_math_px": 302.41,
+      "squared_error_px2": 34.28
+    },
+    {
+      "t_sec": 1.5,
+      "x_obs_px": 881.51,
+      "y_obs_px": 374.15,
+      "x_math_px": 876.22,
+      "y_math_px": 373.18,
+      "squared_error_px2": 28.92
+    },
+    {
+      "t_sec": 2.0,
+      "x_obs_px": 824.56,
+      "y_obs_px": 428.04,
+      "x_math_px": 819.71,
+      "y_math_px": 430.29,
+      "squared_error_px2": 28.58
+    },
+    {
+      "t_sec": 2.5,
+      "x_obs_px": 771.0,
+      "y_obs_px": 472.02,
+      "x_math_px": 766.94,
+      "y_math_px": 474.35,
+      "squared_error_px2": 21.91
+    },
+    {
+      "t_sec": 3.0,
+      "x_obs_px": 732.82,
+      "y_obs_px": 502.09,
+      "x_math_px": 723.64,
+      "y_math_px": 505.6,
+      "squared_error_px2": 96.59
+    },
+    {
+      "t_sec": 3.5,
+      "x_obs_px": 707.06,
+      "y_obs_px": 521.94,
+      "x_math_px": 693.38,
+      "y_math_px": 524.62,
+      "squared_error_px2": 194.32
+    },
+    {
+      "t_sec": 4.0,
+      "x_obs_px": 696.03,
+      "y_obs_px": 530.01,
+      "x_math_px": 677.48,
+      "y_math_px": 532.74,
+      "squared_error_px2": 351.56
+    },
+    {
+      "t_sec": 4.5,
+      "x_obs_px": 684.16,
+      "y_obs_px": 530.79,
+      "x_math_px": 675.15,
+      "y_math_px": 532.25,
+      "squared_error_px2": 83.31
+    },
+    {
+      "t_sec": 5.0,
+      "x_obs_px": 689.41,
+      "y_obs_px": 524.32,
+      "x_math_px": 683.96,
+      "y_math_px": 526.2,
+      "squared_error_px2": 33.24
+    },
+    {
+      "t_sec": 5.5,
+      "x_obs_px": 701.48,
+      "y_obs_px": 517.88,
+      "x_math_px": 700.47,
+      "y_math_px": 518.12,
+      "squared_error_px2": 1.08
+    },
+    {
+      "t_sec": 6.0,
+      "x_obs_px": 712.23,
+      "y_obs_px": 510.41,
+      "x_math_px": 720.85,
+      "y_math_px": 511.51,
+      "squared_error_px2": 75.51
+    },
+    {
+      "t_sec": 6.5,
+      "x_obs_px": 730.79,
+      "y_obs_px": 507.88,
+      "x_math_px": 741.36,
+      "y_math_px": 509.34,
+      "squared_error_px2": 113.86
+    },
+    {
+      "t_sec": 7.0,
+      "x_obs_px": 746.23,
+      "y_obs_px": 512.72,
+      "x_math_px": 758.81,
+      "y_math_px": 513.58,
+      "squared_error_px2": 159.0
+    },
+    {
+      "t_sec": 7.5,
+      "x_obs_px": 762.16,
+      "y_obs_px": 523.87,
+      "x_math_px": 770.81,
+      "y_math_px": 524.93,
+      "squared_error_px2": 75.95
+    },
+    {
+      "t_sec": 8.0,
+      "x_obs_px": 770.93,
+      "y_obs_px": 540.31,
+      "x_math_px": 775.89,
+      "y_math_px": 542.69,
+      "squared_error_px2": 30.27
+    },
+    {
+      "t_sec": 8.5,
+      "x_obs_px": 770.62,
+      "y_obs_px": 561.72,
+      "x_math_px": 773.45,
+      "y_math_px": 564.98,
+      "squared_error_px2": 18.64
+    },
+    {
+      "t_sec": 9.0,
+      "x_obs_px": 760.65,
+      "y_obs_px": 584.84,
+      "x_math_px": 763.67,
+      "y_math_px": 589.03,
+      "squared_error_px2": 26.68
+    },
+    {
+      "t_sec": 9.5,
+      "x_obs_px": 744.9,
+      "y_obs_px": 606.78,
+      "x_math_px": 747.35,
+      "y_math_px": 611.75,
+      "squared_error_px2": 30.7
+    },
+    {
+      "t_sec": 10.0,
+      "x_obs_px": 725.69,
+      "y_obs_px": 624.5,
+      "x_math_px": 725.69,
+      "y_math_px": 630.23,
+      "squared_error_px2": 32.83
+    },
+    {
+      "t_sec": 10.5,
+      "x_obs_px": 700.61,
+      "y_obs_px": 638.37,
+      "x_math_px": 700.12,
+      "y_math_px": 642.3,
+      "squared_error_px2": 15.68
+    },
+    {
+      "t_sec": 11.0,
+      "x_obs_px": 673.2,
+      "y_obs_px": 644.07,
+      "x_math_px": 672.13,
+      "y_math_px": 646.92,
+      "squared_error_px2": 9.27
+    },
+    {
+      "t_sec": 11.5,
+      "x_obs_px": 643.84,
+      "y_obs_px": 643.16,
+      "x_math_px": 643.12,
+      "y_math_px": 644.36,
+      "squared_error_px2": 1.96
+    },
+    {
+      "t_sec": 12.0,
+      "x_obs_px": 615.05,
+      "y_obs_px": 637.13,
+      "x_math_px": 614.32,
+      "y_math_px": 636.18,
+      "squared_error_px2": 1.44
+    },
+    {
+      "t_sec": 12.5,
+      "x_obs_px": 587.1,
+      "y_obs_px": 626.14,
+      "x_math_px": 586.72,
+      "y_math_px": 624.89,
+      "squared_error_px2": 1.71
+    },
+    {
+      "t_sec": 13.0,
+      "x_obs_px": 561.71,
+      "y_obs_px": 614.39,
+      "x_math_px": 561.05,
+      "y_math_px": 613.6,
+      "squared_error_px2": 1.06
+    },
+    {
+      "t_sec": 13.5,
+      "x_obs_px": 538.58,
+      "y_obs_px": 605.97,
+      "x_math_px": 537.79,
+      "y_math_px": 605.39,
+      "squared_error_px2": 0.96
+    },
+    {
+      "t_sec": 14.0,
+      "x_obs_px": 517.96,
+      "y_obs_px": 603.17,
+      "x_math_px": 517.19,
+      "y_math_px": 602.78,
+      "squared_error_px2": 0.74
+    },
+    {
+      "t_sec": 14.5,
+      "x_obs_px": 500.17,
+      "y_obs_px": 607.2,
+      "x_math_px": 499.29,
+      "y_math_px": 607.32,
+      "squared_error_px2": 0.79
+    },
+    {
+      "t_sec": 15.0,
+      "x_obs_px": 484.76,
+      "y_obs_px": 618.9,
+      "x_math_px": 483.98,
+      "y_math_px": 619.27,
+      "squared_error_px2": 0.75
+    },
+    {
+      "t_sec": 15.5,
+      "x_obs_px": 471.91,
+      "y_obs_px": 636.58,
+      "x_math_px": 471.04,
+      "y_math_px": 637.57,
+      "squared_error_px2": 1.74
+    },
+    {
+      "t_sec": 16.0,
+      "x_obs_px": 460.8,
+      "y_obs_px": 658.54,
+      "x_math_px": 460.17,
+      "y_math_px": 660.03,
+      "squared_error_px2": 2.62
+    },
+    {
+      "t_sec": 16.5,
+      "x_obs_px": 451.63,
+      "y_obs_px": 681.98,
+      "x_math_px": 451.02,
+      "y_math_px": 683.73,
+      "squared_error_px2": 3.43
+    },
+    {
+      "t_sec": 17.0,
+      "x_obs_px": 443.94,
+      "y_obs_px": 703.94,
+      "x_math_px": 443.25,
+      "y_math_px": 705.52,
+      "squared_error_px2": 2.97
+    },
+    {
+      "t_sec": 17.5,
+      "x_obs_px": 436.99,
+      "y_obs_px": 721.41,
+      "x_math_px": 436.51,
+      "y_math_px": 722.59,
+      "squared_error_px2": 1.62
+    },
+    {
+      "t_sec": 18.0,
+      "x_obs_px": 430.95,
+      "y_obs_px": 731.9,
+      "x_math_px": 430.48,
+      "y_math_px": 732.97,
+      "squared_error_px2": 1.37
+    },
+    {
+      "t_sec": 18.5,
+      "x_obs_px": 425.41,
+      "y_obs_px": 734.65,
+      "x_math_px": 424.88,
+      "y_math_px": 735.88,
+      "squared_error_px2": 1.79
+    },
+    {
+      "t_sec": 19.0,
+      "x_obs_px": 419.83,
+      "y_obs_px": 730.75,
+      "x_math_px": 419.48,
+      "y_math_px": 731.87,
+      "squared_error_px2": 1.38
+    },
+    {
+      "t_sec": 19.5,
+      "x_obs_px": 414.32,
+      "y_obs_px": 722.11,
+      "x_math_px": 414.07,
+      "y_math_px": 722.73,
+      "squared_error_px2": 0.45
+    },
+    {
+      "t_sec": 20.0,
+      "x_obs_px": 408.78,
+      "y_obs_px": 710.85,
+      "x_math_px": 408.49,
+      "y_math_px": 711.14,
+      "squared_error_px2": 0.17
+    }
+  ],
+  "error_metrics": {
+    "model_computed_rmse_px": 6.04
+  }
+}

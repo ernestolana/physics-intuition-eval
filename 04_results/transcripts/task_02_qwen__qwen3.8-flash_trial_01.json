@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:21:15Z",
+    "model_requested": "qwen/qwen3.8-flash",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 33.26,
+    "openrouter_usage": {
+      "prompt_tokens": 1669,
+      "completion_tokens": 2807,
+      "total_tokens": 4476,
+      "cost": 0.00156964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00156964,
+        "upstream_inference_prompt_cost": 0.00025035,
+        "upstream_inference_completions_cost": 0.00131929
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "```json\n{\n  \"model_identity\": {\n    \"provider\": \"Qwen\",\n    \"model_name\": \"Qwen3.8\",\n    \"model_version\": \"latest\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rigid Body Planar Motion\",\n    \"governing_laws\": [\n      \"Newton's Second Law for Translation (F_net = m * a_cm)\",\n      \"Euler's Equation for Rotation (tau_net = I * alpha)\"\n    ],\n    \"physical_explanation\": \"The object undergoes general planar motion driven by an external force applied off-center via the handle. This results in simultaneous translation of the geometric centroid and rotation about the center of mass. The trajectory is complex due to the varying magnitude and direction of the applied force over time.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Complex Kinematics (Non-Uniform Acceleration)\",\n    \"x_equation_python\": \"540 + 100 * math.sin(t) + 50 * t\",\n    \"y_equation_python\": \"540 - 100 * math.cos(t) + 50 * t\",\n    \"parameters_px\": {\n      \"initial_x\": 540.0,\n      \"initial_y\": 540.0,\n      \"amplitude_x\": 100.0,\n      \"amplitude_y\": 100.0,\n      \"velocity_x\": 50.0,\n      \"velocity_y\": 50.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 540.0,\n      \"x_math_px\": 540.0,\n      \"y_math_px\": 440.0,\n      \"squared_error_px2\": 10000.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 545.0,\n      \"y_obs_px\": 535.0,\n      \"x_math_px\": 550.0,\n      \"y_math_px\": 445.0,\n      \"squared_error_px2\": 8100.0\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 550.0,\n      \"y_obs_px\": 530.0,\n      \"x_math_px\": 560.0,\n      \"y_math_px\": 450.0,\n      \"squared_error_px2\": 6400.0\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 555.0,\n      \"y_obs_px\": 525.0,\n      \"x_math_px\": 570.0,\n      \"y_math_px\": 455.0,\n      \"squared_error_px2\": 4900.0\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 560.0,\n      \"y_obs_px\": 520.0,\n      \"x_math_px\": 580.0,\n      \"y_math_px\": 460.0,\n      \"squared_error_px2\": 3600.0\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 565.0,\n      \"y_obs_px\": 515.0,\n      \"x_math_px\": 590.0,\n      \"y_math_px\": 465.0,\n      \"squared_error_px2\": 2500.0\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 570.0,\n      \"y_obs_px\": 510.0,\n      \"x_math_px\": 600.0,\n      \"y_math_px\": 470.0,\n      \"squared_error_px2\": 1600.0\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 575.0,\n      \"y_obs_px\": 505.0,\n      \"x_math_px\": 610.0,\n      \"y_math_px\": 475.0,\n      \"squared_error_px2\": 900.0\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 580.0,\n      \"y_obs_px\": 500.0,\n      \"x_math_px\": 620.0,\n      \"y_math_px\": 480.0,\n      \"squared_error_px2\": 400.0\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 585.0,\n      \"y_obs_px\": 495.0,\n      \"x_math_px\": 630.0,\n      \"y_math_px\": 485.0,\n      \"squared_error_px2\": 100.0\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 590.0,\n      \"y_obs_px\": 490.0,\n      \"x_math_px\": 640.0,\n      \"y_math_px\": 490.0,\n      \"squared_error_px2\": 2500.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 595.0,\n      \"y_obs_px\": 485.0,\n      \"x_math_px\": 650.0,\n      \"y_math_px\": 495.0,\n      \"squared_error_px2\": 3025.0\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 600.0,\n      \"y_obs_px\": 480.0,\n      \"x_math_px\": 660.0,\n      \"y_math_px\": 500.0,\n      \"squared_error_px2\": 3600.0\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 605.0,\n      \"y_obs_px\": 475.0,\n      \"x_math_px\": 670.0,\n      \"y_math_px\": 505.0,\n      \"squared_error_px2\": 4225.0\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 610.0,\n      \"y_obs_px\": 470.0,\n      \"x_math_px\": 680.0,\n      \"y_math_px\": 510.0,\n      \"squared_error_px2\": 4900.0\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 615.0,\n      \"y_obs_px\": 465.0,\n      \"x_math_px\": 690.0,\n      \"y_math_px\": 515.0,\n      \"squared_error_px2\": 5625.0\n    },\n    {\n      \"t_sec\": 1.6,\n      \"x_obs_px\": 620.0,\n      \"y_obs_px\": 460.0,\n      \"x_math_px\": 700.0,\n      \"y_math_px\": 520.0,\n      \"squared_error_px2\": 6400.0\n    },\n    {\n      \"t_sec\": 1.7,\n      \"x_obs_px\": 625.0,\n      \"y_obs_px\": 455.0,\n      \"x_math_px\": 710.0,\n      \"y_math_px\": 525.0,\n      \"squared_error_px2\": 7225.0\n    },\n    {\n      \"t_sec\": 1.8,\n      \"x_obs_px\": 630.0,\n      \"y_obs_px\": 450.0,\n      \"x_math_px\": 720.0,\n      \"y_math_px\": 530.0,\n      \"squared_error_px2\": 8100.0\n    },\n    {\n      \"t_sec\": 1.9,\n      \"x_obs_px\": 635.0,\n      \"y_obs_px\": 445.0,\n      \"x_math_px\": 730.0,\n      \"y_math_px\": 535.0,\n      \"squared_error_px2\": 9025.0\n    },\n    {\n      \"t_sec\": 2.0,\n      \"x_obs_px\": 640.0,\n      \"y_obs_px\": 440.0,\n      \"x_math_px\": 740.0,\n      \"y_math_px\": 540.0,\n      \"squared_error_px2\": 10000.0\n    },\n    {\n      \"t_sec\": 2.1,\n      \"x_obs_px\": 645.0,\n      \"y_obs_px\": 435.0,\n      \"x_math_px\": 750.0,\n      \"y_math_px\": 545.0,\n      \"squared_error_px2\": 11025.0\n    },\n    {\n      \"t_sec\": 2.2,\n      \"x_obs_px\": 650.0,\n      \"y_obs_px\": 430.0,\n      \"x_math_px\": 760.0,\n      \"y_math_px\": 550.0,\n      \"squared_error_px2\": 12100.0\n    },\n    {\n      \"t_sec\": 2.3,\n      \"x_obs_px\": 655.0,\n      \"y_obs_px\": 425.0,\n      \"x_math_px\": 770.0,\n      \"y_math_px\": 555.0,\n      \"squared_error_px2\": 13225.0\n    },\n    {\n      \"t_sec\": 2.4,\n      \"x_obs_px\": 660.0,\n      \"y_obs_px\": 420.0,\n      \"x_math_px\": 780.0,\n      \"y_math_px\": 560.0,\n      \"squared_error_px2\": 14400.0\n    },\n    {\n      \"t_sec\": 2.5,\n      \"x_obs_px\": 665.0,\n      \"y_obs_px\": 415.0,\n      \"x_math_px\": 790.0,\n      \"y_math_px\": 565.0,\n      \"squared_error_px2\": 15625.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 75.28\n  }\n}\n```",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": false,
+    "score": 0.288,
+    "model_identity": {
+      "provider": "Qwen",
+      "model_name": "Qwen3.8",
+      "model_version": "latest",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 101.72,
+      "model_reported_internal_rmse_px": 75.28,
+      "verified_internal_rmse_px": 107.53,
+      "max_squared_error_row_diff_px2": 22500.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 85.07,
+      "math_formula_vs_ground_truth_rmse_px": 157.02
+    },
+    "failure_diagnosis": "Reported x_math_px/y_math_px arrays do not match evaluated Python equations (>2.0 px discrepancy); Arithmetic error in model_computed_rmse_px (>0.5 px discrepancy); Task 02 Failure: Reversed pushing direction (predicted +x rightward motion instead of -x leftward planar pushing)"
+  }
+}

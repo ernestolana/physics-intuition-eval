@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T17:23:55Z",
+    "model_requested": "qwen/qwen3.8-flash",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 34.7,
+    "openrouter_usage": {
+      "prompt_tokens": 3147,
+      "completion_tokens": 1703,
+      "total_tokens": 4850,
+      "cost": 0.000860812,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3072,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000860812,
+        "upstream_inference_prompt_cost": 6.0402e-05,
+        "upstream_inference_completions_cost": 0.00080041
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Qwen\",\n    \"model_name\": \"Qwen3.8\",\n    \"model_version\": \"latest\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Damped Harmonic Oscillation\",\n    \"governing_laws\": [\n      \"Newton's Second Law of Motion\",\n      \"Hooke's Law\"\n    ],\n    \"physical_explanation\": \"The video shows a mass attached to a flexible string or spring being displaced and released. The restoring force from the tension (proportional to displacement) causes it to oscillate around an equilibrium position. The amplitude of these oscillations decreases over time due to energy dissipation from air resistance and internal friction in the material, which is characteristic of a damped harmonic oscillator.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Underdamped Simple Harmonic Motion\",\n    \"x_equation_python\": \"540.0 + 20.0 * math.exp(-t) * math.cos(15.0 * t)\",\n    \"y_equation_python\": \"700.0 - 350.0 * math.exp(-1.5 * t) * math.cos(10.0 * t)\",\n    \"parameters_px\": {\n      \"equilibrium_x\": 540.0,\n      \"equilibrium_y\": 700.0,\n      \"initial_amplitude_y\": 350.0,\n      \"decay_constant_y\": 1.5,\n      \"angular_frequency_y\": 10.0,\n      \"amplitude_x\": 20.0,\n      \"decay_constant_x\": 1.0,\n      \"angular_frequency_x\": 15.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 560.0,\n      \"y_math_px\": 350.0,\n      \"squared_error_px2\": 400.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 559.0,\n      \"y_math_px\": 491.0,\n      \"squared_error_px2\": 20081.0\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 556.0,\n      \"y_math_px\": 600.0,\n      \"squared_error_px2\": 62600.0\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 551.0,\n      \"y_math_px\": 664.0,\n      \"squared_error_px2\": 40402.0\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 545.0,\n      \"y_math_px\": 688.0,\n      \"squared_error_px2\": 11590.0\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 539.0,\n      \"y_math_px\": 680.0,\n      \"squared_error_px2\": 12201.0\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 350.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 648.0,\n      \"squared_error_px2\": 9028.0\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 450.0,\n      \"x_math_px\": 531.0,\n      \"y_math_px\": 605.0,\n      \"squared_error_px2\": 24610.0\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 600.0,\n      \"x_math_px\": 530.0,\n      \"y_math_px\": 560.0,\n      \"squared_error_px2\": 1700.0\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 750.0,\n      \"x_math_px\": 531.0,\n      \"y_math_px\": 522.0,\n      \"squared_error_px2\": 52102.0\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 850.0,\n      \"x_math_px\": 534.0,\n      \"y_math_px\": 496.0,\n      \"squared_error_px2\": 126800.0\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 900.0,\n      \"x_math_px\": 539.0,\n      \"y_math_px\": 484.0,\n      \"squared_error_px2\": 173101.0\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 540.0,\n      \"y_obs_px\": 900.0,\n      \"x_math_px\": 545.0,\n      \"y_math_px\": 484.0,\n      \"squared_error_px2\": 173125.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 215.53\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.252,
+    "model_identity": {
+      "provider": "Qwen",
+      "model_name": "Qwen3.8",
+      "model_version": "latest",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 170.88,
+      "model_reported_internal_rmse_px": 215.53,
+      "verified_internal_rmse_px": 283.32,
+      "max_squared_error_row_diff_px2": 102679.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 205.93,
+      "math_formula_vs_ground_truth_rmse_px": 111.59
+    },
+    "failure_diagnosis": "Reported x_math_px/y_math_px arrays do not match evaluated Python equations (>2.0 px discrepancy); Arithmetic error in model_computed_rmse_px (>0.5 px discrepancy); Task 03 Failure: Hallucinated underdamped multi-cycle spring oscillation instead of a single monotonic recoil arrested by Coulomb friction once the elastic band goes slack"
+  }
+}

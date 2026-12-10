@@ -1,0 +1,20 @@
+{
+  "trial_metadata": {
+    "task_id": "task_05",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-10T04:51:30Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_05_prompt.md",
+    "video_file": "01_videos/task_05.mp4",
+    "ingestion_mode_used": "error",
+    "latency_sec": 4.15,
+    "openrouter_usage": {}
+  },
+  "raw_model_response": "",
+  "grader_result": {
+    "passed": false,
+    "score": 0.0,
+    "reason": "No JSON block found in model output."
+  }
+}

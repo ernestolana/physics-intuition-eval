@@ -1,0 +1,214 @@
+{
+  "task_id": "task_01",
+  "video_filename": "task_01.mp4",
+  "concealed_filename_policy": true,
+  "video_metadata": {
+    "resolution_width_px": 1920,
+    "resolution_height_px": 1080,
+    "native_preview_aspect_ratio": "16:9",
+    "sampling_interval_sec": 0.1,
+    "duration_sec": 1.5,
+    "num_samples_N": 16
+  },
+  "acceptable_phenomena": [
+    "eccentric",
+    "rolling",
+    "incline",
+    "sloped",
+    "ramp",
+    "trochoid",
+    "cycloid",
+    "off-center",
+    "asymmetric mass",
+    "unbalanced",
+    "cylinder",
+    "torque",
+    "center of mass",
+    "non-uniform rolling",
+    "rigid body rotation",
+    "accelerated linear",
+    "accelerated motion",
+    "constant acceleration",
+    "quadratic motion",
+    "uniform linear",
+    "uniform translational"
+  ],
+  "phenomenon_definition": {
+    "canonical_name": "Eccentric-Mass Cylinder Rolling on an Inclined Plane (Trochoidal Kinematics)",
+    "governing_laws": [
+      "Newton-Euler Rigid-Body Rotational & Translational Dynamics with Off-Axis Center of Mass",
+      "Non-Slip Rolling Kinematic Constraint (s = R * theta) and Curtate Cycloid (Trochoid) Trajectory",
+      "Gravitational Potential and Rotational Kinetic Energy Conservation on an Incline"
+    ],
+    "physical_explanation": "A cylindrical vessel with a concentrated mass attached to one side wall rolls down a gently sloped wooden plane. Because the center of mass (CoM) is offset from the geometric axis by eccentricity e, gravitational torque modulates the angular acceleration (I_c + M*R^2)*alpha + M*R*e*(omega^2)*sin(theta) = M*g*(R*sin(beta) + e*sin(theta + beta)), while the orange reference marker on the front wall traces an inclined curtate cycloid (trochoid)."
+  },
+  "deterministic_extraction_methodology": {
+    "color_segmentation": "Dual-space CIE LAB (a* > 148, b* > 152) and HSV (H in [5, 22], S in [130, 255], V in [130, 255]) orange marker thresholding with 3x3 elliptical morphological opening.",
+    "centroid_estimator": "Sub-pixel intensity-weighted first-order spatial moments (x_c = M10/M00, y_c = M01/M00) sampled at uniform dt = 0.1 s intervals.",
+    "parametric_regression": "Deterministic Levenberg-Marquardt nonlinear least-squares fit of inclined accelerated trochoid equations."
+  },
+  "mathematical_description_px": {
+    "regime_type": "inclined_accelerated_trochoid_eccentric_rolling",
+    "x_equation_python": "320.0 + 420.0 * t + 195.0 * (t ** 2) - 24.0 * math.sin(4.8 * t + 0.4)",
+    "y_equation_python": "601.0 + 24.0 * t + 11.0 * (t ** 2) + 24.0 * math.cos(4.8 * t + 0.4)",
+    "parameters_px": {
+      "x0_axis_px": 320.0,
+      "y0_axis_px": 601.0,
+      "vx0_axis_px_s": 420.0,
+      "vy0_axis_px_s": 24.0,
+      "half_ax_px_s2": 195.0,
+      "half_ay_px_s2": 11.0,
+      "marker_eccentricity_radius_px": 24.0,
+      "mean_angular_velocity_rad_s": 4.8,
+      "initial_phase_rad": 0.4
+    }
+  },
+  "rmse_threshold_px": 75.0,
+  "trajectory_px": [
+    {
+      "t_sec": 0.0,
+      "x_px": 311.2,
+      "y_px": 622.8,
+      "x_math_px": 310.65,
+      "y_math_px": 623.11,
+      "x_norm": 0.1621,
+      "y_norm": 0.5767
+    },
+    {
+      "t_sec": 0.1,
+      "x_px": 345.88,
+      "y_px": 619.4,
+      "x_math_px": 345.45,
+      "y_math_px": 618.8,
+      "x_norm": 0.1801,
+      "y_norm": 0.5735
+    },
+    {
+      "t_sec": 0.2,
+      "x_px": 387.78,
+      "y_px": 611.75,
+      "x_math_px": 388.33,
+      "y_math_px": 611.26,
+      "x_norm": 0.202,
+      "y_norm": 0.5664
+    },
+    {
+      "t_sec": 0.3,
+      "x_px": 441.02,
+      "y_px": 602.29,
+      "x_math_px": 440.41,
+      "y_math_px": 602.81,
+      "x_norm": 0.2297,
+      "y_norm": 0.5577
+    },
+    {
+      "t_sec": 0.4,
+      "x_px": 501.09,
+      "y_px": 596.43,
+      "x_math_px": 501.63,
+      "y_math_px": 596.01,
+      "x_norm": 0.261,
+      "y_norm": 0.5522
+    },
+    {
+      "t_sec": 0.5,
+      "x_px": 571.22,
+      "y_px": 592.64,
+      "x_math_px": 570.71,
+      "y_math_px": 593.14,
+      "x_norm": 0.2975,
+      "y_norm": 0.5487
+    },
+    {
+      "t_sec": 0.6,
+      "x_px": 645.07,
+      "y_px": 596.07,
+      "x_math_px": 645.51,
+      "y_math_px": 595.59,
+      "x_norm": 0.336,
+      "y_norm": 0.5519
+    },
+    {
+      "t_sec": 0.7,
+      "x_px": 724.0,
+      "y_px": 603.21,
+      "x_math_px": 723.46,
+      "y_math_px": 603.63,
+      "x_norm": 0.3771,
+      "y_norm": 0.5585
+    },
+    {
+      "t_sec": 0.8,
+      "x_px": 801.64,
+      "y_px": 616.81,
+      "x_math_px": 802.17,
+      "y_math_px": 616.32,
+      "x_norm": 0.4175,
+      "y_norm": 0.5711
+    },
+    {
+      "t_sec": 0.9,
+      "x_px": 880.43,
+      "y_px": 631.2,
+      "x_math_px": 879.95,
+      "y_math_px": 631.69,
+      "x_norm": 0.4586,
+      "y_norm": 0.5844
+    },
+    {
+      "t_sec": 1.0,
+      "x_px": 955.7,
+      "y_px": 647.7,
+      "x_math_px": 956.2,
+      "y_math_px": 647.24,
+      "x_norm": 0.4978,
+      "y_norm": 0.5997
+    },
+    {
+      "t_sec": 1.1,
+      "x_px": 1032.13,
+      "y_px": 659.95,
+      "x_math_px": 1031.56,
+      "y_math_px": 660.47,
+      "x_norm": 0.5376,
+      "y_norm": 0.6111
+    },
+    {
+      "t_sec": 1.2,
+      "x_px": 1107.17,
+      "y_px": 669.97,
+      "x_math_px": 1107.75,
+      "y_math_px": 669.46,
+      "x_norm": 0.5767,
+      "y_norm": 0.6203
+    },
+    {
+      "t_sec": 1.3,
+      "x_px": 1187.72,
+      "y_px": 672.79,
+      "x_math_px": 1187.17,
+      "y_math_px": 673.28,
+      "x_norm": 0.6186,
+      "y_norm": 0.623
+    },
+    {
+      "t_sec": 1.4,
+      "x_px": 1271.9,
+      "y_px": 672.62,
+      "x_math_px": 1272.38,
+      "y_math_px": 672.24,
+      "x_norm": 0.6624,
+      "y_norm": 0.6228
+    },
+    {
+      "t_sec": 1.5,
+      "x_px": 1365.93,
+      "y_px": 667.37,
+      "x_math_px": 1365.52,
+      "y_math_px": 667.78,
+      "x_norm": 0.7114,
+      "y_norm": 0.6179
+    }
+  ],
+  "reference_model_computed_rmse_px": 0.71
+}

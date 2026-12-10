@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T17:41:06Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 35.99,
+    "openrouter_usage": {
+      "prompt_tokens": 5575,
+      "completion_tokens": 2908,
+      "total_tokens": 8483,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 254,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.057557
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not exposed by the API context\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Forced planar rigid-body translation and rotation on a frictional surface\",\n    \"governing_laws\": [\n      \"Newton's second law for translation: sum of external forces = mass times centroid acceleration.\",\n      \"Rigid-body rotational dynamics: sum of external torques about the center of mass = moment of inertia times angular acceleration.\",\n      \"Contact mechanics: normal reaction and friction oppose relative sliding; an off-center applied force can produce both translation and rotation.\"\n    ],\n    \"physical_explanation\": \"A marked rectangular body moves leftward and upward in the image while rotating clockwise, then becomes approximately stationary. A handheld implement contacts the body away from its geometric center, providing an applied force and torque. Surface contact supplies additional forces and torques. The four-marker centroid is a geometric center, not necessarily the center of mass. The visible evidence does not establish a constant applied force, constant torque, friction coefficient, or a unique dynamical trajectory. Coordinates below are approximate visual estimates of the arithmetic mean of all four markers, scaled separately to the requested canvas dimensions. The mathematical trajectory is an explicitly empirical piecewise-linear interpolant, not an independently established theoretical prediction; consequently its zero sampled residual is by construction and does not measure tracking accuracy.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Nonuniform forced planar motion followed by approximate rest; empirical piecewise-linear centroid interpolation\",\n    \"x_equation_python\": \"(662.55,662.55,660.33,651.52,639.78,622.17,601.63,584.02,566.41,548.80,531.20,513.59,495.98,481.30,469.57,460.76,454.89,449.02,446.09,443.15,443.15,443.15,443.15,443.15,443.15,443.15,443.15)[math.floor(10*t)]*(1-(10*t-math.floor(10*t))) + (662.55,662.55,660.33,651.52,639.78,622.17,601.63,584.02,566.41,548.80,531.20,513.59,495.98,481.30,469.57,460.76,454.89,449.02,446.09,443.15,443.15,443.15,443.15,443.15,443.15,443.15,443.15)[math.floor(10*t)+1]*(10*t-math.floor(10*t))\",\n    \"y_equation_python\": \"(469.69,469.69,469.69,466.88,464.06,461.25,458.44,452.81,447.19,438.75,433.13,424.69,416.25,410.63,402.19,393.75,382.50,371.25,362.81,351.56,348.75,348.75,348.75,348.75,348.75,348.75,348.75)[math.floor(10*t)]*(1-(10*t-math.floor(10*t))) + (469.69,469.69,469.69,466.88,464.06,461.25,458.44,452.81,447.19,438.75,433.13,424.69,416.25,410.63,402.19,393.75,382.50,371.25,362.81,351.56,348.75,348.75,348.75,348.75,348.75,348.75,348.75)[math.floor(10*t)+1]*(10*t-math.floor(10*t))\",\n    \"parameters_px\": {\n      \"initial_centroid_x_px\": 662.55,\n      \"initial_centroid_y_px\": 469.69,\n      \"final_centroid_x_px\": 443.15,\n      \"final_centroid_y_px\": 348.75\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.00, \"x_obs_px\": 662.55, \"y_obs_px\": 469.69, \"x_math_px\": 662.55, \"y_math_px\": 469.69, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.10, \"x_obs_px\": 662.55, \"y_obs_px\": 469.69, \"x_math_px\": 662.55, \"y_math_px\": 469.69, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.20, \"x_obs_px\": 660.33, \"y_obs_px\": 469.69, \"x_math_px\": 660.33, \"y_math_px\": 469.69, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.30, \"x_obs_px\": 651.52, \"y_obs_px\": 466.88, \"x_math_px\": 651.52, \"y_math_px\": 466.88, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.40, \"x_obs_px\": 639.78, \"y_obs_px\": 464.06, \"x_math_px\": 639.78, \"y_math_px\": 464.06, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.50, \"x_obs_px\": 622.17, \"y_obs_px\": 461.25, \"x_math_px\": 622.17, \"y_math_px\": 461.25, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.60, \"x_obs_px\": 601.63, \"y_obs_px\": 458.44, \"x_math_px\": 601.63, \"y_math_px\": 458.44, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.70, \"x_obs_px\": 584.02, \"y_obs_px\": 452.81, \"x_math_px\": 584.02, \"y_math_px\": 452.81, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.80, \"x_obs_px\": 566.41, \"y_obs_px\": 447.19, \"x_math_px\": 566.41, \"y_math_px\": 447.19, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 0.90, \"x_obs_px\": 548.80, \"y_obs_px\": 438.75, \"x_math_px\": 548.80, \"y_math_px\": 438.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.00, \"x_obs_px\": 531.20, \"y_obs_px\": 433.13, \"x_math_px\": 531.20, \"y_math_px\": 433.13, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.10, \"x_obs_px\": 513.59, \"y_obs_px\": 424.69, \"x_math_px\": 513.59, \"y_math_px\": 424.69, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.20, \"x_obs_px\": 495.98, \"y_obs_px\": 416.25, \"x_math_px\": 495.98, \"y_math_px\": 416.25, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.30, \"x_obs_px\": 481.30, \"y_obs_px\": 410.63, \"x_math_px\": 481.30, \"y_math_px\": 410.63, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.40, \"x_obs_px\": 469.57, \"y_obs_px\": 402.19, \"x_math_px\": 469.57, \"y_math_px\": 402.19, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.50, \"x_obs_px\": 460.76, \"y_obs_px\": 393.75, \"x_math_px\": 460.76, \"y_math_px\": 393.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.60, \"x_obs_px\": 454.89, \"y_obs_px\": 382.50, \"x_math_px\": 454.89, \"y_math_px\": 382.50, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.70, \"x_obs_px\": 449.02, \"y_obs_px\": 371.25, \"x_math_px\": 449.02, \"y_math_px\": 371.25, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.80, \"x_obs_px\": 446.09, \"y_obs_px\": 362.81, \"x_math_px\": 446.09, \"y_math_px\": 362.81, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 1.90, \"x_obs_px\": 443.15, \"y_obs_px\": 351.56, \"x_math_px\": 443.15, \"y_math_px\": 351.56, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.00, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.10, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.20, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.30, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.40, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00},\n    {\"t_sec\": 2.50, \"x_obs_px\": 443.15, \"y_obs_px\": 348.75, \"x_math_px\": 443.15, \"y_math_px\": 348.75, \"squared_error_px2\": 0.00}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 0.00\n  }\n}",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": true,
+    "score": 0.871,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not exposed by the API context",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 0.0,
+      "verified_internal_rmse_px": 0.0,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 49.7,
+      "math_formula_vs_ground_truth_rmse_px": 49.7
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

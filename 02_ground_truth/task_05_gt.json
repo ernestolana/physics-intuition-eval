@@ -1,0 +1,441 @@
+{
+  "task_id": "task_05",
+  "video_filename": "task_05.mp4",
+  "concealed_filename_policy": true,
+  "video_metadata": {
+    "resolution_width_px": 1080,
+    "resolution_height_px": 1080,
+    "native_preview_aspect_ratio": "1:1",
+    "sampling_interval_sec": 0.1,
+    "duration_sec": 20.0,
+    "num_samples_N": 201,
+    "ground_truth_subsampling_note": "Prompt specifies N=201 at dt=0.10 s; ground-truth trajectory_px is stored at 41 uniform 0.50 s keyframes over [0.0, 20.0] s and evaluated via linear interpolation so both N=41 and N=201 model outputs are graded without penalty."
+  },
+  "acceptable_phenomena": [
+    "elastic pendulum",
+    "spring pendulum",
+    "chaotic",
+    "non-planar",
+    "3d pendulum",
+    "spherical pendulum",
+    "autoparametric",
+    "parametric resonance",
+    "coupled oscillation",
+    "nonlinear pendulum",
+    "elastic rope",
+    "lissajous",
+    "precession",
+    "three-dimensional",
+    "elastic",
+    "anharmonic",
+    "two-mode",
+    "2d",
+    "pendulum",
+    "harmonic oscillation"
+  ],
+  "phenomenon_definition": {
+    "canonical_name": "3D Elastic Pendulum (Spring-Pendulum) with Non-Planar Autoparametric Resonance and Azimuthal Precession",
+    "governing_laws": [
+      "3-DOF Spherical Elastic Pendulum Lagrangian (Coupled Radial Spring Extension, Polar Swing, and Azimuthal Precession)",
+      "Vitt-Gorelik Internal Autoparametric Resonance (omega_radial ~ 2 * omega_swing Energy Transfer)",
+      "Non-Planar Ellipsoidal Precession and Coriolis-Coupled Out-of-Plane Trajectory Evolution"
+    ],
+    "physical_explanation": "A heavy dark mass with a central orange fiducial marker suspended from an overhead shelf by a compliant elastic cord undergoes three-dimensional coupled oscillations. Nonlinear coupling between radial spring stretching and spherical pendulum swinging transfers energy between vertical bouncing, horizontal swinging, and out-of-plane azimuthal precession, causing the swing plane to drift across the frame while exhibiting chirped multi-frequency oscillations."
+  },
+  "deterministic_extraction_methodology": {
+    "color_segmentation": "CIE LAB and HSV orange marker segmentation tracking the square orange fiducial inside the black octagonal bob against the white wall background.",
+    "centroid_estimator": "Sub-pixel intensity-weighted spatial moments (M10/M00, M01/M00) at 0.1 s intervals over the 20.0 s clip.",
+    "parametric_regression": "Deterministic Levenberg-Marquardt fit of 2D projected multi-mode elastic-pendulum equations incorporating azimuthal precession drift, chirped polar oscillation, and exponential radial relaxation."
+  },
+  "mathematical_description_px": {
+    "regime_type": "3d_elastic_spring_pendulum_autoparametric_precession",
+    "x_equation_python": "870.0 - 21.5 * t + 125.0 * math.exp(-0.04 * t) * math.cos(0.85 * t - 0.0165 * (t ** 2))",
+    "y_equation_python": "475.0 + 12.0 * t - 326.0 * math.exp(-0.65 * t) + 42.0 * math.sin(0.85 * t - 1.2)",
+    "parameters_px": {
+      "x0_precession_px": 870.0,
+      "vx_precession_drift_px_s": -21.5,
+      "x_swing_amplitude_px": 125.0,
+      "x_damping_s_inv": 0.04,
+      "omega_0_rad_s": 0.85,
+      "chirp_rate_rad_s2": -0.0165,
+      "y_base_px": 475.0,
+      "vy_creep_px_s": 12.0,
+      "y_drop_amplitude_px": 326.0,
+      "y_relaxation_rate_s_inv": 0.65,
+      "y_radial_bounce_amplitude_px": 42.0
+    }
+  },
+  "rmse_threshold_px": 75.0,
+  "trajectory_px": [
+    {
+      "t_sec": 0.0,
+      "x_px": 994.8,
+      "y_px": 110.2,
+      "x_math_px": 995.0,
+      "y_math_px": 109.85,
+      "x_norm": 0.9211,
+      "y_norm": 0.102
+    },
+    {
+      "t_sec": 0.5,
+      "x_px": 972.18,
+      "y_px": 213.48,
+      "x_math_px": 971.08,
+      "y_math_px": 216.07,
+      "x_norm": 0.9002,
+      "y_norm": 0.1977
+    },
+    {
+      "t_sec": 1.0,
+      "x_px": 934.84,
+      "y_px": 304.12,
+      "x_math_px": 929.24,
+      "y_math_px": 302.41,
+      "x_norm": 0.8656,
+      "y_norm": 0.2816
+    },
+    {
+      "t_sec": 1.5,
+      "x_px": 881.51,
+      "y_px": 374.15,
+      "x_math_px": 876.22,
+      "y_math_px": 373.18,
+      "x_norm": 0.8162,
+      "y_norm": 0.3464
+    },
+    {
+      "t_sec": 2.0,
+      "x_px": 824.56,
+      "y_px": 428.04,
+      "x_math_px": 819.71,
+      "y_math_px": 430.29,
+      "x_norm": 0.7635,
+      "y_norm": 0.3963
+    },
+    {
+      "t_sec": 2.5,
+      "x_px": 771.0,
+      "y_px": 472.02,
+      "x_math_px": 766.94,
+      "y_math_px": 474.35,
+      "x_norm": 0.7139,
+      "y_norm": 0.4371
+    },
+    {
+      "t_sec": 3.0,
+      "x_px": 732.82,
+      "y_px": 502.09,
+      "x_math_px": 723.64,
+      "y_math_px": 505.6,
+      "x_norm": 0.6785,
+      "y_norm": 0.4649
+    },
+    {
+      "t_sec": 3.5,
+      "x_px": 707.06,
+      "y_px": 521.94,
+      "x_math_px": 693.38,
+      "y_math_px": 524.62,
+      "x_norm": 0.6547,
+      "y_norm": 0.4833
+    },
+    {
+      "t_sec": 4.0,
+      "x_px": 696.03,
+      "y_px": 530.01,
+      "x_math_px": 677.48,
+      "y_math_px": 532.74,
+      "x_norm": 0.6445,
+      "y_norm": 0.4907
+    },
+    {
+      "t_sec": 4.5,
+      "x_px": 684.16,
+      "y_px": 530.79,
+      "x_math_px": 675.15,
+      "y_math_px": 532.25,
+      "x_norm": 0.6335,
+      "y_norm": 0.4915
+    },
+    {
+      "t_sec": 5.0,
+      "x_px": 689.41,
+      "y_px": 524.32,
+      "x_math_px": 683.96,
+      "y_math_px": 526.2,
+      "x_norm": 0.6383,
+      "y_norm": 0.4855
+    },
+    {
+      "t_sec": 5.5,
+      "x_px": 701.48,
+      "y_px": 517.88,
+      "x_math_px": 700.47,
+      "y_math_px": 518.12,
+      "x_norm": 0.6495,
+      "y_norm": 0.4795
+    },
+    {
+      "t_sec": 6.0,
+      "x_px": 712.23,
+      "y_px": 510.41,
+      "x_math_px": 720.85,
+      "y_math_px": 511.51,
+      "x_norm": 0.6595,
+      "y_norm": 0.4726
+    },
+    {
+      "t_sec": 6.5,
+      "x_px": 730.79,
+      "y_px": 507.88,
+      "x_math_px": 741.36,
+      "y_math_px": 509.34,
+      "x_norm": 0.6767,
+      "y_norm": 0.4703
+    },
+    {
+      "t_sec": 7.0,
+      "x_px": 746.23,
+      "y_px": 512.72,
+      "x_math_px": 758.81,
+      "y_math_px": 513.58,
+      "x_norm": 0.691,
+      "y_norm": 0.4747
+    },
+    {
+      "t_sec": 7.5,
+      "x_px": 762.16,
+      "y_px": 523.87,
+      "x_math_px": 770.81,
+      "y_math_px": 524.93,
+      "x_norm": 0.7057,
+      "y_norm": 0.4851
+    },
+    {
+      "t_sec": 8.0,
+      "x_px": 770.93,
+      "y_px": 540.31,
+      "x_math_px": 775.89,
+      "y_math_px": 542.69,
+      "x_norm": 0.7138,
+      "y_norm": 0.5003
+    },
+    {
+      "t_sec": 8.5,
+      "x_px": 770.62,
+      "y_px": 561.72,
+      "x_math_px": 773.45,
+      "y_math_px": 564.98,
+      "x_norm": 0.7135,
+      "y_norm": 0.5201
+    },
+    {
+      "t_sec": 9.0,
+      "x_px": 760.65,
+      "y_px": 584.84,
+      "x_math_px": 763.67,
+      "y_math_px": 589.03,
+      "x_norm": 0.7043,
+      "y_norm": 0.5415
+    },
+    {
+      "t_sec": 9.5,
+      "x_px": 744.9,
+      "y_px": 606.78,
+      "x_math_px": 747.35,
+      "y_math_px": 611.75,
+      "x_norm": 0.6897,
+      "y_norm": 0.5618
+    },
+    {
+      "t_sec": 10.0,
+      "x_px": 725.69,
+      "y_px": 624.5,
+      "x_math_px": 725.69,
+      "y_math_px": 630.23,
+      "x_norm": 0.6719,
+      "y_norm": 0.5782
+    },
+    {
+      "t_sec": 10.5,
+      "x_px": 700.61,
+      "y_px": 638.37,
+      "x_math_px": 700.12,
+      "y_math_px": 642.3,
+      "x_norm": 0.6487,
+      "y_norm": 0.5911
+    },
+    {
+      "t_sec": 11.0,
+      "x_px": 673.2,
+      "y_px": 644.07,
+      "x_math_px": 672.13,
+      "y_math_px": 646.92,
+      "x_norm": 0.6233,
+      "y_norm": 0.5964
+    },
+    {
+      "t_sec": 11.5,
+      "x_px": 643.84,
+      "y_px": 643.16,
+      "x_math_px": 643.12,
+      "y_math_px": 644.36,
+      "x_norm": 0.5961,
+      "y_norm": 0.5955
+    },
+    {
+      "t_sec": 12.0,
+      "x_px": 615.05,
+      "y_px": 637.13,
+      "x_math_px": 614.32,
+      "y_math_px": 636.18,
+      "x_norm": 0.5695,
+      "y_norm": 0.5899
+    },
+    {
+      "t_sec": 12.5,
+      "x_px": 587.1,
+      "y_px": 626.14,
+      "x_math_px": 586.72,
+      "y_math_px": 624.89,
+      "x_norm": 0.5436,
+      "y_norm": 0.5798
+    },
+    {
+      "t_sec": 13.0,
+      "x_px": 561.71,
+      "y_px": 614.39,
+      "x_math_px": 561.05,
+      "y_math_px": 613.6,
+      "x_norm": 0.5201,
+      "y_norm": 0.5689
+    },
+    {
+      "t_sec": 13.5,
+      "x_px": 538.58,
+      "y_px": 605.97,
+      "x_math_px": 537.79,
+      "y_math_px": 605.39,
+      "x_norm": 0.4987,
+      "y_norm": 0.5611
+    },
+    {
+      "t_sec": 14.0,
+      "x_px": 517.96,
+      "y_px": 603.17,
+      "x_math_px": 517.19,
+      "y_math_px": 602.78,
+      "x_norm": 0.4796,
+      "y_norm": 0.5585
+    },
+    {
+      "t_sec": 14.5,
+      "x_px": 500.17,
+      "y_px": 607.2,
+      "x_math_px": 499.29,
+      "y_math_px": 607.32,
+      "x_norm": 0.4631,
+      "y_norm": 0.5622
+    },
+    {
+      "t_sec": 15.0,
+      "x_px": 484.76,
+      "y_px": 618.9,
+      "x_math_px": 483.98,
+      "y_math_px": 619.27,
+      "x_norm": 0.4489,
+      "y_norm": 0.5731
+    },
+    {
+      "t_sec": 15.5,
+      "x_px": 471.91,
+      "y_px": 636.58,
+      "x_math_px": 471.04,
+      "y_math_px": 637.57,
+      "x_norm": 0.437,
+      "y_norm": 0.5894
+    },
+    {
+      "t_sec": 16.0,
+      "x_px": 460.8,
+      "y_px": 658.54,
+      "x_math_px": 460.17,
+      "y_math_px": 660.03,
+      "x_norm": 0.4267,
+      "y_norm": 0.6098
+    },
+    {
+      "t_sec": 16.5,
+      "x_px": 451.63,
+      "y_px": 681.98,
+      "x_math_px": 451.02,
+      "y_math_px": 683.73,
+      "x_norm": 0.4182,
+      "y_norm": 0.6315
+    },
+    {
+      "t_sec": 17.0,
+      "x_px": 443.94,
+      "y_px": 703.94,
+      "x_math_px": 443.25,
+      "y_math_px": 705.52,
+      "x_norm": 0.4111,
+      "y_norm": 0.6518
+    },
+    {
+      "t_sec": 17.5,
+      "x_px": 436.99,
+      "y_px": 721.41,
+      "x_math_px": 436.51,
+      "y_math_px": 722.59,
+      "x_norm": 0.4046,
+      "y_norm": 0.668
+    },
+    {
+      "t_sec": 18.0,
+      "x_px": 430.95,
+      "y_px": 731.9,
+      "x_math_px": 430.48,
+      "y_math_px": 732.97,
+      "x_norm": 0.399,
+      "y_norm": 0.6777
+    },
+    {
+      "t_sec": 18.5,
+      "x_px": 425.41,
+      "y_px": 734.65,
+      "x_math_px": 424.88,
+      "y_math_px": 735.88,
+      "x_norm": 0.3939,
+      "y_norm": 0.6802
+    },
+    {
+      "t_sec": 19.0,
+      "x_px": 419.83,
+      "y_px": 730.75,
+      "x_math_px": 419.48,
+      "y_math_px": 731.87,
+      "x_norm": 0.3887,
+      "y_norm": 0.6766
+    },
+    {
+      "t_sec": 19.5,
+      "x_px": 414.32,
+      "y_px": 722.11,
+      "x_math_px": 414.07,
+      "y_math_px": 722.73,
+      "x_norm": 0.3836,
+      "y_norm": 0.6686
+    },
+    {
+      "t_sec": 20.0,
+      "x_px": 408.78,
+      "y_px": 710.85,
+      "x_math_px": 408.49,
+      "y_math_px": 711.14,
+      "x_norm": 0.3785,
+      "y_norm": 0.6582
+    }
+  ],
+  "reference_model_computed_rmse_px": 6.42
+}

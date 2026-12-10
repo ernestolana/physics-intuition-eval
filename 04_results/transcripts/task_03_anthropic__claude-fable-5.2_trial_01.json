@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-10T04:50:11Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 21.31,
+    "openrouter_usage": {
+      "prompt_tokens": 4434,
+      "completion_tokens": 1839,
+      "total_tokens": 6273,
+      "cost": 0.109032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.109032,
+        "upstream_inference_prompt_cost": 0.035472,
+        "upstream_inference_completions_cost": 0.07356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\"model_identity\":{\"provider\":\"Anthropic\",\"model_name\":\"Claude\",\"model_version\":\"unknown\",\"video_ingestion_mode\":\"sampled_frames\",\"clean_environment_assumed\":true,\"shared_history_used\":false},\"video_metadata\":{\"resolution_width_px\":1080,\"resolution_height_px\":1080,\"sampling_interval_sec\":0.1,\"num_samples_N\":13},\"phenomenon_definition\":{\"canonical_name\":\"Elastic band (slingshot) launch of a puck on a horizontal surface: spring-mass release followed by frictional deceleration and string-tethered recoil\",\"governing_laws\":[\"Hooke's law (elastic restoring force F = -kx)\",\"Newton's second law of motion\",\"Conservation of mechanical energy (elastic potential to kinetic energy)\",\"Kinetic friction and dissipation (work-energy theorem)\"],\"physical_explanation\":\"A puck attached to a stretched elastic cord anchored at a pin on a table is held at rest by hand, storing elastic potential energy. When released at about t = 0.5 s, the elastic restoring force accelerates the puck toward and past the anchor point, converting elastic potential energy into kinetic energy. After passing the anchor the cord goes slack, then re-tensions on the far side while friction dissipates energy. The puck overshoots to a maximum excursion at about t = 0.9 s, is pulled back toward the anchor, and settles near it as a heavily damped oscillator.\"},\"mathematical_description_px\":{\"regime_type\":\"piecewise: static hold (t < 0.5 s), then heavily damped spring-mass oscillation about a shifted equilibrium near the anchor\",\"x_equation_python\":\"568.0 if t < 0.5 else 520.0 + 48.0*math.exp(-3.2*(t-0.5))*math.cos(7.2*(t-0.5)) + 10.0*math.sin(7.2*(t-0.5))*math.exp(-3.2*(t-0.5))\",\"y_equation_python\":\"787.0 if t < 0.5 else 372.0 + 415.0*math.exp(-3.2*(t-0.5))*math.cos(7.2*(t-0.5))\",\"parameters_px\":{\"x_hold_px\":568.0,\"y_hold_px\":787.0,\"x_equilibrium_px\":520.0,\"y_equilibrium_px\":372.0,\"amplitude_x_px\":48.0,\"amplitude_x_sin_px\":10.0,\"amplitude_y_px\":415.0,\"damping_rate_per_s\":3.2,\"angular_frequency_rad_per_s\":7.2,\"release_time_s\":0.5}},\"trajectory_data_px\":[{\"t_sec\":0.0,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.1,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.2,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.3,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.4,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.5,\"x_obs_px\":568.0,\"y_obs_px\":787.0,\"x_math_px\":568.0,\"y_math_px\":787.0,\"squared_error_px2\":0.0},{\"t_sec\":0.6,\"x_obs_px\":571.0,\"y_obs_px\":757.0,\"x_math_px\":550.99,\"y_math_px\":598.56,\"squared_error_px2\":25503.63},{\"t_sec\":0.7,\"x_obs_px\":571.0,\"y_obs_px\":487.0,\"x_math_px\":528.53,\"y_math_px\":400.56,\"squared_error_px2\":9275.57},{\"t_sec\":0.8,\"x_obs_px\":585.0,\"y_obs_px\":262.0,\"x_math_px\":514.65,\"y_math_px\":283.88,\"squared_error_px2\":5427.86},{\"t_sec\":0.9,\"x_obs_px\":577.0,\"y_obs_px\":186.0,\"x_math_px\":509.88,\"y_math_px\":261.00,\"squared_error_px2\":10130.09},{\"t_sec\":1.0,\"x_obs_px\":557.0,\"y_obs_px\":290.0,\"x_math_px\":510.42,\"y_math_px\":296.86,\"squared_error_px2\":2216.76},{\"t_sec\":1.1,\"x_obs_px\":537.0,\"y_obs_px\":360.0,\"x_math_px\":513.08,\"y_math_px\":349.96,\"squared_error_px2\":672.97},{\"t_sec\":1.2,\"x_obs_px\":529.0,\"y_obs_px\":374.0,\"x_math_px\":515.79,\"y_math_px\":386.03,\"squared_error_px2\":319.22}],\"error_metrics\":{\"model_computed_rmse_px\":64.19}}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.749,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 1.77,
+      "model_reported_internal_rmse_px": 64.19,
+      "verified_internal_rmse_px": 64.18,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 104.63,
+      "math_formula_vs_ground_truth_rmse_px": 85.16
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=85.2 px)"
+  }
+}

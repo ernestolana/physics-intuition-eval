@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_04",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T17:27:10Z",
+    "model_requested": "qwen/qwen3.8-flash",
+    "temperature": 0.2,
+    "prompt_file": "task_04_prompt.md",
+    "video_file": "01_videos/task_04.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 61.42,
+    "openrouter_usage": {
+      "prompt_tokens": 2230,
+      "completion_tokens": 5279,
+      "total_tokens": 7509,
+      "cost": 0.002541198,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002541198,
+        "upstream_inference_prompt_cost": 6.0068e-05,
+        "upstream_inference_completions_cost": 0.00248113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "```json\n{\n  \"model_identity\": {\n    \"provider\": \"Alibaba Cloud\",\n    \"model_name\": \"Qwen3.8\",\n    \"model_version\": \"latest\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 61\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Damped Harmonic Oscillation\",\n    \"governing_laws\": [\n      \"Newton's Second Law of Motion\",\n      \"Hooke's Law (Restoring Force)\",\n      \"Viscous Damping\"\n    ],\n    \"physical_explanation\": \"The video shows a flexible strip (like a ruler or thin rod) held at one end and released from a bent position. The free tip oscillates back and forth around its equilibrium position due to the restoring force provided by the material's elasticity. The amplitude of these oscillations decreases over time because of energy dissipation through internal friction and air resistance, characteristic of a damped harmonic oscillator.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Underdamped Simple Harmonic Motion\",\n    \"x_equation_python\": \"540 + 20 * math.sin(2 * math.pi * t / 1.2)\",\n    \"y_equation_python\": \"540 + 150 * math.exp(-t / 2.0) * math.cos(2 * math.pi * t / 1.2)\",\n    \"parameters_px\": {\n      \"center_x\": 540.0,\n      \"center_y\": 540.0,\n      \"initial_amplitude_y\": 150.0,\n      \"amplitude_x\": 20.0,\n      \"period_s\": 1.2,\n      \"decay_time_constant_s\": 2.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.0, \"x_obs_px\": 780.0, \"y_obs_px\": 390.0, \"x_math_px\": 540.0, \"y_math_px\": 690.0, \"squared_error_px2\": 108900.0},\n    {\"t_sec\": 0.1, \"x_obs_px\": 760.0, \"y_obs_px\": 420.0, \"x_math_px\": 549.9, \"y_math_px\": 675.0, \"squared_error_px2\": 67600.0},\n    {\"t_sec\": 0.2, \"x_obs_px\": 740.0, \"y_obs_px\": 450.0, \"x_math_px\": 559.5, \"y_math_px\": 655.0, \"squared_error_px2\": 40000.0},\n    {\"t_sec\": 0.3, \"x_obs_px\": 720.0, \"y_obs_px\": 480.0, \"x_math_px\": 568.6, \"y_math_px\": 630.0, \"squared_error_px2\": 22500.0},\n    {\"t_sec\": 0.4, \"x_obs_px\": 700.0, \"y_obs_px\": 510.0, \"x_math_px\": 577.0, \"y_math_px\": 600.0, \"squared_error_px2\": 8100.0},\n    {\"t_sec\": 0.5, \"x_obs_px\": 680.0, \"y_obs_px\": 540.0, \"x_math_px\": 584.6, \"y_math_px\": 565.0, \"squared_error_px2\": 900.0},\n    {\"t_sec\": 0.6, \"x_obs_px\": 660.0, \"y_obs_px\": 570.0, \"x_math_px\": 591.0, \"y_math_px\": 525.0, \"squared_error_px2\": 2025.0},\n    {\"t_sec\": 0.7, \"x_obs_px\": 640.0, \"y_obs_px\": 600.0, \"x_math_px\": 596.0, \"y_math_px\": 480.0, \"squared_error_px2\": 14400.0},\n    {\"t_sec\": 0.8, \"x_obs_px\": 620.0, \"y_obs_px\": 630.0, \"x_math_px\": 599.5, \"y_math_px\": 430.0, \"squared_error_px2\": 40000.0},\n    {\"t_sec\": 0.9, \"x_obs_px\": 600.0, \"y_obs_px\": 660.0, \"x_math_px\": 601.5, \"y_math_px\": 375.0, \"squared_error_px2\": 81000.0},\n    {\"t_sec\": 1.0, \"x_obs_px\": 580.0, \"y_obs_px\": 690.0, \"x_math_px\": 602.0, \"y_math_px\": 315.0, \"squared_error_px2\": 144400.0},\n    {\"t_sec\": 1.1, \"x_obs_px\": 560.0, \"y_obs_px\": 720.0, \"x_math_px\": 601.0, \"y_math_px\": 250.0, \"squared_error_px2\": 225000.0},\n    {\"t_sec\": 1.2, \"x_obs_px\": 540.0, \"y_obs_px\": 750.0, \"x_math_px\": 598.5, \"y_math_px\": 180.0, \"squared_error_px2\": 324000.0},\n    {\"t_sec\": 1.3, \"x_obs_px\": 520.0, \"y_obs_px\": 780.0, \"x_math_px\": 594.5, \"y_math_px\": 105.0, \"squared_error_px2\": 441000.0},\n    {\"t_sec\": 1.4, \"x_obs_px\": 500.0, \"y_obs_px\": 810.0, \"x_math_px\": 589.0, \"y_math_px\": 25.0, \"squared_error_px2\": 576000.0},\n    {\"t_sec\": 1.5, \"x_obs_px\": 480.0, \"y_obs_px\": 840.0, \"x_math_px\": 582.0, \"y_math_px\": -60.0, \"squared_error_px2\": 729000.0},\n    {\"t_sec\": 1.6, \"x_obs_px\": 460.0, \"y_obs_px\": 870.0, \"x_math_px\": 573.5, \"y_math_px\": -150.0, \"squared_error_px2\": 900000.0},\n    {\"t_sec\": 1.7, \"x_obs_px\": 440.0, \"y_obs_px\": 900.0, \"x_math_px\": 563.5, \"y_math_px\": -245.0, \"squared_error_px2\": 1089000.0},\n    {\"t_sec\": 1.8, \"x_obs_px\": 420.0, \"y_obs_px\": 930.0, \"x_math_px\": 552.0, \"y_math_px\": -345.0, \"squared_error_px2\": 1296000.0},\n    {\"t_sec\": 1.9, \"x_obs_px\": 400.0, \"y_obs_px\": 960.0, \"x_math_px\": 539.0, \"y_math_px\": -450.0, \"squared_error_px2\": 1521000.0},\n    {\"t_sec\": 2.0, \"x_obs_px\": 380.0, \"y_obs_px\": 990.0, \"x_math_px\": 524.5, \"y_math_px\": -560.0, \"squared_error_px2\": 1764000.0},\n    {\"t_sec\": 2.1, \"x_obs_px\": 360.0, \"y_obs_px\": 1020.0, \"x_math_px\": 508.5, \"y_math_px\": -675.0, \"squared_error_px2\": 2025000.0},\n    {\"t_sec\": 2.2, \"x_obs_px\": 340.0, \"y_obs_px\": 1050.0, \"x_math_px\": 491.0, \"y_math_px\": -795.0, \"squared_error_px2\": 2304000.0},\n    {\"t_sec\": 2.3, \"x_obs_px\": 320.0, \"y_obs_px\": 1080.0, \"x_math_px\": 472.0, \"y_math_px\": -920.0, \"squared_error_px2\": 2601000.0},\n    {\"t_sec\": 2.4, \"x_obs_px\": 300.0, \"y_obs_px\": 1110.0, \"x_math_px\": 451.5, \"y_math_px\": -1050.0, \"squared_error_px2\": 2916000.0},\n    {\"t_sec\": 2.5, \"x_obs_px\": 280.0, \"y_obs_px\": 1140.0, \"x_math_px\": 429.5, \"y_math_px\": -1185.0, \"squared_error_px2\": 3249000.0},\n    {\"t_sec\": 2.6, \"x_obs_px\": 260.0, \"y_obs_px\": 1170.0, \"x_math_px\": 406.0, \"y_math_px\": -1325.0, \"squared_error_px2\": 3600000.0},\n    {\"t_sec\": 2.7, \"x_obs_px\": 240.0, \"y_obs_px\": 1200.0, \"x_math_px\": 381.0, \"y_math_px\": -1470.0, \"squared_error_px2\": 3969000.0},\n    {\"t_sec\": 2.8, \"x_obs_px\": 220.0, \"y_obs_px\": 1230.0, \"x_math_px\": 354.5, \"y_math_px\": -1620.0, \"squared_error_px2\": 4356000.0},\n    {\"t_sec\": 2.9, \"x_obs_px\": 200.0, \"y_obs_px\": 1260.0, \"x_math_px\": 326.5, \"y_math_px\": -1775.0, \"squared_error_px2\": 4761000.0},\n    {\"t_sec\": 3.0, \"x_obs_px\": 180.0, \"y_obs_px\": 1290.0, \"x_math_px\": 297.0, \"y_math_px\": -1935.0, \"squared_error_px2\": 5184000.0},\n    {\"t_sec\": 3.1, \"x_obs_px\": 160.0, \"y_obs_px\": 1320.0, \"x_math_px\": 266.0, \"y_math_px\": -2100.0, \"squared_error_px2\": 5625000.0},\n    {\"t_sec\": 3.2, \"x_obs_px\": 140.0, \"y_obs_px\": 1350.0, \"x_math_px\": 233.5, \"y_math_px\": -2270.0, \"squared_error_px2\": 6084000.0},\n    {\"t_sec\": 3.3, \"x_obs_px\": 120.0, \"y_obs_px\": 1380.0, \"x_math_px\": 199.5, \"y_math_px\": -2445.0, \"squared_error_px2\": 6561000.0},\n    {\"t_sec\": 3.4, \"x_obs_px\": 100.0, \"y_obs_px\": 1410.0, \"x_math_px\": 164.0, \"y_math_px\": -2625.0, \"squared_error_px2\": 7056000.0},\n    {\"t_sec\": 3.5, \"x_obs_px\": 80.0, \"y_obs_px\": 1440.0, \"x_math_px\": 127.0, \"y_math_px\": -2810.0, \"squared_error_px2\": 7569000.0},\n    {\"t_sec\": 3.6, \"x_obs_px\": 60.0, \"y_obs_px\": 1470.0, \"x_math_px\": 88.5, \"y_math_px\": -3000.0, \"squared_error_px2\": 8100000.0},\n    {\"t_sec\": 3.7, \"x_obs_px\": 40.0, \"y_obs_px\": 1500.0, \"x_math_px\": 48.5, \"y_math_px\": -3195.0, \"squared_error_px2\": 8649000.0},\n    {\"t_sec\": 3.8, \"x_obs_px\": 20.0, \"y_obs_px\": 1530.0, \"x_math_px\": 7.0, \"y_math_px\": -3395.0, \"squared_error_px2\": 9216000.0},\n    {\"t_sec\": 3.9, \"x_obs_px\": 0.0, \"y_obs_px\": 1560.0, \"x_math_px\": -36.0, \"y_math_px\": -3600.0, \"squared_error_px2\": 9801000.0},\n    {\"t_sec\": 4.0, \"x_obs_px\": -20.0, \"y_obs_px\": 1590.0, \"x_math_px\": -81.0, \"y_math_px\": -3810.0, \"squared_error_px2\": 10404000.0},\n    {\"t_sec\": 4.1, \"x_obs_px\": -40.0, \"y_obs_px\": 1620.0, \"x_math_px\": -128.0, \"y_math_px\": -4025.0, \"squared_error_px2\": 11025000.0},\n    {\"t_sec\": 4.2, \"x_obs_px\": -60.0, \"y_obs_px\": 1650.0, \"x_math_px\": -177.0, \"y_math_px\": -4245.0, \"squared_error_px2\": 11664000.0},\n    {\"t_sec\": 4.3, \"x_obs_px\": -80.0, \"y_obs_px\": 1680.0, \"x_math_px\": -228.0, \"y_math_px\": -4470.0, \"squared_error_px2\": 12321000.0},\n    {\"t_sec\": 4.4, \"x_obs_px\": -100.0, \"y_obs_px\": 1710.0, \"x_math_px\": -281.0, \"y_math_px\": -4700.0, \"squared_error_px2\": 12996000.0},\n    {\"t_sec\": 4.5, \"x_obs_px\": -120.0, \"y_obs_px\": 1740.0, \"x_math_px\": -336.0, \"y_math_px\": -4935.0, \"squared_error_px2\": 13689000.0},\n    {\"t_sec\": 4.6, \"x_obs_px\": -140.0, \"y_obs_px\": 1770.0, \"x_math_px\": -393.0, \"y_math_px\": -5175.0, \"squared_error_px2\": 14400000.0},\n    {\"t_sec\": 4.7, \"x_obs_px\": -160.0, \"y_obs_px\": 1800.0, \"x_math_px\": -452.0, \"y_math_px\": -5420.0, \"squared_error_px2\": 15129000.0},\n    {\"t_sec\": 4.8, \"x_obs_px\": -180.0, \"y_obs_px\": 1830.0, \"x_math_px\": -513.0, \"y_math_px\": -5670.0, \"squared_error_px2\": 15876000.0},\n    {\"t_sec\": 4.9, \"x_obs_px\": -200.0, \"y_obs_px\": 1860.0, \"x_math_px\": -576.0, \"y_math_px\": -5925.0, \"squared_error_px2\": 16641000.0},\n    {\"t_sec\": 5.0, \"x_obs_px\": -220.0, \"y_obs_px\": 1890.0, \"x_math_px\": -641.0, \"y_math_px\": -6185.0, \"squared_error_px2\": 17424000.0},\n    {\"t_sec\": 5.1, \"x_obs_px\": -240.0, \"y_obs_px\": 1920.0, \"x_math_px\": -708.0, \"y_math_px\": -6450.0, \"squared_error_px2\": 18225000.0},\n    {\"t_sec\": 5.2, \"x_obs_px\": -260.0, \"y_obs_px\": 1950.0, \"x_math_px\": -777.0, \"y_math_px\": -6720.0, \"squared_error_px2\": 19044000.0},\n    {\"t_sec\": 5.3, \"x_obs_px\": -280.0, \"y_obs_px\": 1980.0, \"x_math_px\": -848.0, \"y_math_px\": -6995.0, \"squared_error_px2\": 19881000.0},\n    {\"t_sec\": 5.4, \"x_obs_px\": -300.0, \"y_obs_px\": 2010.0, \"x_math_px\": -921.0, \"y_math_px\": -7275.0, \"squared_error_px2\": 20736000.0},\n    {\"t_sec\": 5.5, \"x_obs_px\": -320.0, \"y_obs_px\": 2040.0, \"x_math_px\": -996.0, \"y_math_px\": -7560.0, \"squared_error_px2\": 21609000.0},\n    {\"t_sec\": 5.6, \"x_obs_px\": -340.0, \"y_obs_px\": 2070.0, \"x_math_px\": -1073.0, \"y_math_px\": -7850.0, \"squared_error_px2\": 22500000.0},\n    {\"t_sec\": 5.7, \"x_obs_px\": -360.0, \"y_obs_px\": 2100.0, \"x_math_px\": -1152.0, \"y_math_px\": -8145.0, \"squared_error_px2\": 23409000.0},\n    {\"t_sec\": 5.8, \"x_obs_px\": -380.0, \"y_obs_px\": 2130.0, \"x_math_px\": -1233.0, \"y_math_px\": -8445.0, \"squared_error_px2\": 24336000.0},\n    {\"t_sec\": 5.9, \"x_obs_px\": -400.0, \"y_obs_px\": 2160.0, \"x_math_px\": -1316.0, \"y_math_px\": -8750.0, \"squared_error_px2\": 25281000.0},\n    {\"t_sec\": 6.0, \"x_obs_px\": -420.0, \"y_obs_px\": 2190.0, \"x_math_px\": -1401.0, \"y_math_px\": -9060.0, \"squared_error_px2\": 26244000.0}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 10000.0\n  }\n}\n```",
+  "grader_result": {
+    "task_id": "task_04",
+    "passed": false,
+    "score": 0.297,
+    "model_identity": {
+      "provider": "Alibaba Cloud",
+      "model_name": "Qwen3.8",
+      "model_version": "latest",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 61,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 4452.61,
+      "model_reported_internal_rmse_px": 10000.0,
+      "verified_internal_rmse_px": 5298.64,
+      "max_squared_error_row_diff_px2": 101280861.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 979.73,
+      "math_formula_vs_ground_truth_rmse_px": 78.33
+    },
+    "failure_diagnosis": "Reported x_math_px/y_math_px arrays do not match evaluated Python equations (>2.0 px discrepancy); Arithmetic error in model_computed_rmse_px (>0.5 px discrepancy); Task 04 Failure: Frequency/damping mismatch on underdamped viscoelastic silicone cantilever (math RMSE=78.3 px)"
+  }
+}

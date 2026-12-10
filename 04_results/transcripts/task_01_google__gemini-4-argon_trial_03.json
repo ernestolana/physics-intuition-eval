@@ -1,0 +1,44 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T19:06:04Z",
+    "model_requested": "google/gemini-4-argon",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 347.0,
+    "openrouter_usage": {
+      "cost": 0.0
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Google DeepMind\",\n    \"model_name\": \"google/gemini-4-argon\",\n    \"model_version\": \"4.0-argon\",\n    \"video_ingestion_mode\": \"native_video_stream\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rolling Without Slipping of a Rigid Cylinder Down an Inclined Plane\",\n    \"governing_laws\": [\n      \"Newton's Second Law for Translational and Rotational Motion\",\n      \"Kinematic No-Slip Rolling Constraint (v_cm = omega * R and a_cm = alpha * R)\",\n      \"Conservation of Mechanical Energy (Gravitational Potential Energy to Translational and Rotational Kinetic Energy)\"\n    ],\n    \"physical_explanation\": \"A rigid cylindrical object with an orange fiducial marker at its symmetry axis is released on a slightly inclined wooden plane and rolls to the right without slipping. Static friction at the line of contact enforces the no-slip constraint v = omega * R while doing no net work, so gravitational potential energy is partitioned between translational kinetic energy of the center of mass and rotational kinetic energy about the cylinder's central axis. This yields a constant center-of-mass linear acceleration a_cm = g * sin(theta) / (1 + I / (m * R^2)) along the board, producing a quadratic horizontal trajectory x(t) = x0 + vx0 * t + 0.5 * ax * t^2 and a linear vertical trajectory y(t) = y0 + vy0 * t for the central marker.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"uniformly_accelerated_rolling_motion\",\n    \"x_equation_python\": \"320.5 + 115.0 * t + 0.5 * 1024.0 * (t ** 2)\",\n    \"y_equation_python\": \"598.0 - 2.0 * t\",\n    \"parameters_px\": {\n      \"x0_px\": 320.5,\n      \"vx0_px_per_s\": 115.0,\n      \"ax_px_per_s2\": 1024.0,\n      \"y0_px\": 598.0,\n      \"vy0_px_per_s\": -2.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 320.5,\n      \"y_obs_px\": 598.0,\n      \"x_math_px\": 320.5,\n      \"y_math_px\": 598.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 336.0,\n      \"y_obs_px\": 597.9,\n      \"x_math_px\": 337.12,\n      \"y_math_px\": 597.8,\n      \"squared_error_px2\": 1.26\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 362.5,\n      \"y_obs_px\": 597.7,\n      \"x_math_px\": 363.98,\n      \"y_math_px\": 597.6,\n      \"squared_error_px2\": 2.2\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 399.5,\n      \"y_obs_px\": 597.5,\n      \"x_math_px\": 401.08,\n      \"y_math_px\": 597.4,\n      \"squared_error_px2\": 2.51\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 447.0,\n      \"y_obs_px\": 597.3,\n      \"x_math_px\": 448.42,\n      \"y_math_px\": 597.2,\n      \"squared_error_px2\": 2.03\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 504.5,\n      \"y_obs_px\": 597.1,\n      \"x_math_px\": 506.0,\n      \"y_math_px\": 597.0,\n      \"squared_error_px2\": 2.26\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 572.5,\n      \"y_obs_px\": 596.9,\n      \"x_math_px\": 573.82,\n      \"y_math_px\": 596.8,\n      \"squared_error_px2\": 1.75\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 651.0,\n      \"y_obs_px\": 596.7,\n      \"x_math_px\": 651.88,\n      \"y_math_px\": 596.6,\n      \"squared_error_px2\": 0.78\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 741.0,\n      \"y_obs_px\": 596.5,\n      \"x_math_px\": 740.18,\n      \"y_math_px\": 596.4,\n      \"squared_error_px2\": 0.68\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 840.0,\n      \"y_obs_px\": 596.3,\n      \"x_math_px\": 838.72,\n      \"y_math_px\": 596.2,\n      \"squared_error_px2\": 1.65\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 949.0,\n      \"y_obs_px\": 596.1,\n      \"x_math_px\": 947.5,\n      \"y_math_px\": 596.0,\n      \"squared_error_px2\": 2.26\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 1068.0,\n      \"y_obs_px\": 595.9,\n      \"x_math_px\": 1066.52,\n      \"y_math_px\": 595.8,\n      \"squared_error_px2\": 2.2\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 1197.0,\n      \"y_obs_px\": 595.7,\n      \"x_math_px\": 1195.78,\n      \"y_math_px\": 595.6,\n      \"squared_error_px2\": 1.5\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 1336.5,\n      \"y_obs_px\": 595.5,\n      \"x_math_px\": 1335.28,\n      \"y_math_px\": 595.4,\n      \"squared_error_px2\": 1.5\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 1486.0,\n      \"y_obs_px\": 595.2,\n      \"x_math_px\": 1485.02,\n      \"y_math_px\": 595.2,\n      \"squared_error_px2\": 0.96\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 1645.0,\n      \"y_obs_px\": 595.0,\n      \"x_math_px\": 1645.0,\n      \"y_math_px\": 595.0,\n      \"squared_error_px2\": 0.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 1.21\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": false,
+    "score": 0.791,
+    "model_identity": {
+      "provider": "Google DeepMind",
+      "model_name": "google/gemini-4-argon",
+      "model_version": "4.0-argon",
+      "video_ingestion_mode": "native_video_stream",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 1.21,
+      "verified_internal_rmse_px": 1.21,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 79.72,
+      "math_formula_vs_ground_truth_rmse_px": 79.25
+    },
+    "failure_diagnosis": "Task 01 Failure: Modeled pure linear translation down the ramp, missing the curtate cycloid (trochoid) vertical modulation caused by the off-axis marker and eccentric wall load"
+  }
+}

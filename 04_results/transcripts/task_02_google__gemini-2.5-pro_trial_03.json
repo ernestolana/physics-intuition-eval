@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 3,
+    "timestamp_utc": "2026-11-06T17:21:37Z",
+    "model_requested": "google/gemini-2.5-pro",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 34.3,
+    "openrouter_usage": {
+      "prompt_tokens": 2163,
+      "completion_tokens": 4744,
+      "total_tokens": 6907,
+      "cost": 0.05014375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 96,
+        "video_tokens": 789
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.05014375,
+        "upstream_inference_prompt_cost": 0.00270375,
+        "upstream_inference_completions_cost": 0.04744
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1811,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "```json\n{\n  \"model_identity\": {\n    \"provider\": \"Google\",\n    \"model_name\": \"Gemini 1.5 Pro\",\n    \"model_version\": \"1.5\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Kinetic Friction\",\n    \"governing_laws\": [\n      \"Newton's Second Law (F=ma)\",\n      \"Law of Kinetic Friction (f_k = \\u03bc_k * N)\"\n    ],\n    \"physical_explanation\": \"The object is given an initial velocity by a brief push. After the push, the only significant horizontal force acting on the object is kinetic friction, which opposes its motion. This frictional force causes a constant negative acceleration (deceleration), as described by Newton's Second Law. The object's velocity decreases linearly with time until it comes to a complete stop. The motion is a classic example of uniformly accelerated motion in one dimension.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Uniformly Accelerated Motion\",\n    \"x_equation_python\": \"x0 + v0x * t + 0.5 * ax * t**2\",\n    \"y_equation_python\": \"y0\",\n    \"parameters_px\": {\n      \"x0\": 412.50,\n      \"y0\": 487.50,\n      \"v0x\": 480.00,\n      \"ax\": -280.00\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 413.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 412.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 459.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 459.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 503.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 502.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 544.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 543.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 582.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 582.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 618.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 617.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 650.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 650.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 680.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 679.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 707.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 706.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 731.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 731.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 753.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 752.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 771.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 771.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 787.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 786.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 800.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 799.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 810.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 810.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 818.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 817.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    },\n    {\n      \"t_sec\": 1.6,\n      \"x_obs_px\": 822.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 822.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.7,\n      \"x_obs_px\": 824.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 823.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.8,\n      \"x_obs_px\": 823.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 822.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 1.9,\n      \"x_obs_px\": 819.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 819.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 2.0,\n      \"x_obs_px\": 813.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 812.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    },\n    {\n      \"t_sec\": 2.1,\n      \"x_obs_px\": 803.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 803.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 2.2,\n      \"x_obs_px\": 791.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 790.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 2.3,\n      \"x_obs_px\": 776.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 775.9,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 2.4,\n      \"x_obs_px\": 758.0,\n      \"y_obs_px\": 488.0,\n      \"x_math_px\": 758.1,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.26\n    },\n    {\n      \"t_sec\": 2.5,\n      \"x_obs_px\": 738.0,\n      \"y_obs_px\": 487.0,\n      \"x_math_px\": 737.5,\n      \"y_math_px\": 487.5,\n      \"squared_error_px2\": 0.5\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 0.6\n  }\n}\n```",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": false,
+    "score": 0.6,
+    "model_identity": {
+      "provider": "Google",
+      "model_name": "Gemini 1.5 Pro",
+      "model_version": "1.5",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 0.6,
+      "verified_internal_rmse_px": 0.56,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 198.84,
+      "math_formula_vs_ground_truth_rmse_px": 198.69
+    },
+    "failure_diagnosis": "Task 02 Failure: Reversed pushing direction (predicted +x rightward motion instead of -x leftward planar pushing)"
+  }
+}

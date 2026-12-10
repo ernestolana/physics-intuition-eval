@@ -1,0 +1,57 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-06T17:41:49Z",
+    "model_requested": "gpt-6.1-sol",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 34.93,
+    "openrouter_usage": {
+      "prompt_tokens": 3289,
+      "completion_tokens": 2471,
+      "total_tokens": 5760,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0.045288
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"OpenAI\",\n    \"model_name\": \"ChatGPT\",\n    \"model_version\": \"Not disclosed in this interface\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.10,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Elastic recoil and subsequent constrained motion\",\n    \"governing_laws\": [\n      \"Newton's second law: m a = sum of applied forces.\",\n      \"Elastic restoring forces arise from stored strain energy; Hooke's law is an approximation only within a linear elastic regime.\",\n      \"Mechanical energy is exchanged between elastic strain energy and kinetic energy, with losses through damping and contact.\"\n    ],\n    \"physical_explanation\": \"The hand initially holds the marked disk below an attachment on the board. After release, a flexible elastic element rapidly retracts, propelling the disk upward. The disk subsequently returns toward the attachment and settles while the flexible element changes shape. The images do not establish whether the dominant restoring force comes from extension, bending, or both. They also do not establish the orientation of gravity relative to the board. Coordinates below are approximate visual measurements, assuming the 13 supplied images correspond sequentially to the requested timestamps. The mathematical trajectory is explicitly a descriptive piecewise-linear reconstruction, not an independently validated dynamical fit; its zero residual must not be interpreted as evidence for a physical force law.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Initially held, followed by elastic release and settling; descriptive piecewise-linear trajectory\",\n    \"x_equation_python\": \"595.00 if t <= 0.50 else (595.00 + 30.00*(t-0.50) if t <= 0.60 else (598.00 + 30.00*(t-0.60) if t <= 0.70 else (601.00 + 90.00*(t-0.70) if t <= 0.80 else (610.00 - 60.00*(t-0.80) if t <= 0.90 else (604.00 - 230.00*(t-0.90) if t <= 1.00 else (581.00 - 190.00*(t-1.00) if t <= 1.10 else 562.00 - 70.00*(t-1.10))))))\",\n    \"y_equation_python\": \"823.00 if t <= 0.50 else (823.00 - 150.00*(t-0.50) if t <= 0.60 else (808.00 - 2910.00*(t-0.60) if t <= 0.70 else (517.00 - 2380.00*(t-0.70) if t <= 0.80 else (279.00 - 850.00*(t-0.80) if t <= 0.90 else (194.00 + 1210.00*(t-0.90) if t <= 1.00 else (315.00 + 700.00*(t-1.00) if t <= 1.10 else 385.00 + 160.00*(t-1.10))))))\",\n    \"parameters_px\": {\n      \"initial_x_px\": 595.00,\n      \"initial_y_px\": 823.00,\n      \"x_at_0_60_px\": 598.00,\n      \"y_at_0_60_px\": 808.00,\n      \"x_at_0_70_px\": 601.00,\n      \"y_at_0_70_px\": 517.00,\n      \"x_at_0_80_px\": 610.00,\n      \"y_at_0_80_px\": 279.00,\n      \"x_at_0_90_px\": 604.00,\n      \"y_at_0_90_px\": 194.00,\n      \"x_at_1_00_px\": 581.00,\n      \"y_at_1_00_px\": 315.00,\n      \"x_at_1_10_px\": 562.00,\n      \"y_at_1_10_px\": 385.00,\n      \"x_at_1_20_px\": 555.00,\n      \"y_at_1_20_px\": 401.00\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.00,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.10,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.20,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.30,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.40,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.50,\n      \"x_obs_px\": 595.00,\n      \"y_obs_px\": 823.00,\n      \"x_math_px\": 595.00,\n      \"y_math_px\": 823.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.60,\n      \"x_obs_px\": 598.00,\n      \"y_obs_px\": 808.00,\n      \"x_math_px\": 598.00,\n      \"y_math_px\": 808.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.70,\n      \"x_obs_px\": 601.00,\n      \"y_obs_px\": 517.00,\n      \"x_math_px\": 601.00,\n      \"y_math_px\": 517.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.80,\n      \"x_obs_px\": 610.00,\n      \"y_obs_px\": 279.00,\n      \"x_math_px\": 610.00,\n      \"y_math_px\": 279.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 0.90,\n      \"x_obs_px\": 604.00,\n      \"y_obs_px\": 194.00,\n      \"x_math_px\": 604.00,\n      \"y_math_px\": 194.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 1.00,\n      \"x_obs_px\": 581.00,\n      \"y_obs_px\": 315.00,\n      \"x_math_px\": 581.00,\n      \"y_math_px\": 315.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 1.10,\n      \"x_obs_px\": 562.00,\n      \"y_obs_px\": 385.00,\n      \"x_math_px\": 562.00,\n      \"y_math_px\": 385.00,\n      \"squared_error_px2\": 0.00\n    },\n    {\n      \"t_sec\": 1.20,\n      \"x_obs_px\": 555.00,\n      \"y_obs_px\": 401.00,\n      \"x_math_px\": 555.00,\n      \"y_math_px\": 401.00,\n      \"squared_error_px2\": 0.00\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 0.00\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.711,
+    "model_identity": {
+      "provider": "OpenAI",
+      "model_name": "ChatGPT",
+      "model_version": "Not disclosed in this interface",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 0.0,
+      "verified_internal_rmse_px": 0.0,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 108.79,
+      "math_formula_vs_ground_truth_rmse_px": 108.79
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=108.8 px)"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "trial_metadata": {
+    "task_id": "task_02",
+    "trial_index": 1,
+    "timestamp_utc": "2026-11-06T19:01:54Z",
+    "model_requested": "google/gemini-4-argon",
+    "temperature": 0.2,
+    "prompt_file": "task_02_prompt.md",
+    "video_file": "01_videos/task_02.mp4",
+    "ingestion_mode_used": "native_video_stream",
+    "latency_sec": 146.0,
+    "openrouter_usage": {
+      "cost": 0.0
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Google DeepMind\",\n    \"model_name\": \"google/gemini-4-argon\",\n    \"model_version\": \"4.0-argon\",\n    \"video_ingestion_mode\": \"native_video_stream\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 26\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Quasi-Static Planar Pushing and Coupled Rigid-Body Translation-Rotation with Dry Friction\",\n    \"governing_laws\": [\n      \"Newton-Euler Equations of Planar Rigid-Body Motion\",\n      \"Coulomb Dry Friction Law and Limit Surface Mechanics (Mason's Voting Theorem)\",\n      \"Eccentric Torque Balance (tau = r x F)\"\n    ],\n    \"physical_explanation\": \"A rectangular rigid block resting on a horizontal wood-grain surface is pushed via an off-center loop handle on its right edge by a rod moving leftward. Because the line of action of the applied force does not pass through the center of mass (and center of friction), the eccentric force generates both a leftward/upward translational impulse and a clockwise torque. Under quasi-static sliding where distributed surface friction balances the applied load along the frictional limit surface, the block undergoes coupled planar translation and clockwise rotation (~77 degrees) from t = 0.4 s to t = 1.5 s before coming back to rest once the pushing ceases.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"Smooth Sigmoidal Kinematic Transition for Finite-Duration Quasi-Static Planar Pushing\",\n    \"x_equation_python\": \"445.25 + 167.75 / (1.0 + math.exp(8.5 * (t - 0.80)))\",\n    \"y_equation_python\": \"339.00 + 122.00 / (1.0 + math.exp(8.0 * (t - 1.00)))\",\n    \"parameters_px\": {\n      \"x_initial_px\": 613.0,\n      \"x_final_px\": 445.25,\n      \"delta_x_px\": 167.75,\n      \"k_x_inv_sec\": 8.5,\n      \"t_0x_sec\": 0.8,\n      \"y_initial_px\": 461.0,\n      \"y_final_px\": 339.0,\n      \"delta_y_px\": 122.0,\n      \"k_y_inv_sec\": 8.0,\n      \"t_0y_sec\": 1.0\n    }\n  },\n  \"trajectory_data_px\": [\n    {\n      \"t_sec\": 0.0,\n      \"x_obs_px\": 613.0,\n      \"y_obs_px\": 461.0,\n      \"x_math_px\": 612.81,\n      \"y_math_px\": 460.96,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 0.1,\n      \"x_obs_px\": 613.0,\n      \"y_obs_px\": 461.0,\n      \"x_math_px\": 612.56,\n      \"y_math_px\": 460.91,\n      \"squared_error_px2\": 0.2\n    },\n    {\n      \"t_sec\": 0.2,\n      \"x_obs_px\": 613.0,\n      \"y_obs_px\": 461.0,\n      \"x_math_px\": 611.98,\n      \"y_math_px\": 460.8,\n      \"squared_error_px2\": 1.08\n    },\n    {\n      \"t_sec\": 0.3,\n      \"x_obs_px\": 612.5,\n      \"y_obs_px\": 460.8,\n      \"x_math_px\": 610.64,\n      \"y_math_px\": 460.55,\n      \"squared_error_px2\": 3.52\n    },\n    {\n      \"t_sec\": 0.4,\n      \"x_obs_px\": 610.2,\n      \"y_obs_px\": 460.3,\n      \"x_math_px\": 607.58,\n      \"y_math_px\": 460.0,\n      \"squared_error_px2\": 6.95\n    },\n    {\n      \"t_sec\": 0.5,\n      \"x_obs_px\": 603.5,\n      \"y_obs_px\": 459.2,\n      \"x_math_px\": 600.85,\n      \"y_math_px\": 458.81,\n      \"squared_error_px2\": 7.17\n    },\n    {\n      \"t_sec\": 0.6,\n      \"x_obs_px\": 589.4,\n      \"y_obs_px\": 456.8,\n      \"x_math_px\": 587.09,\n      \"y_math_px\": 456.22,\n      \"squared_error_px2\": 5.67\n    },\n    {\n      \"t_sec\": 0.7,\n      \"x_obs_px\": 564.2,\n      \"y_obs_px\": 451.5,\n      \"x_math_px\": 562.77,\n      \"y_math_px\": 450.85,\n      \"squared_error_px2\": 2.47\n    },\n    {\n      \"t_sec\": 0.8,\n      \"x_obs_px\": 528.5,\n      \"y_obs_px\": 441.2,\n      \"x_math_px\": 529.13,\n      \"y_math_px\": 440.51,\n      \"squared_error_px2\": 0.87\n    },\n    {\n      \"t_sec\": 0.9,\n      \"x_obs_px\": 494.6,\n      \"y_obs_px\": 422.5,\n      \"x_math_px\": 495.48,\n      \"y_math_px\": 423.18,\n      \"squared_error_px2\": 1.24\n    },\n    {\n      \"t_sec\": 1.0,\n      \"x_obs_px\": 470.75,\n      \"y_obs_px\": 399.25,\n      \"x_math_px\": 471.16,\n      \"y_math_px\": 400.0,\n      \"squared_error_px2\": 0.73\n    },\n    {\n      \"t_sec\": 1.1,\n      \"x_obs_px\": 456.8,\n      \"y_obs_px\": 376.1,\n      \"x_math_px\": 457.4,\n      \"y_math_px\": 376.82,\n      \"squared_error_px2\": 0.88\n    },\n    {\n      \"t_sec\": 1.2,\n      \"x_obs_px\": 450.1,\n      \"y_obs_px\": 358.8,\n      \"x_math_px\": 450.67,\n      \"y_math_px\": 359.49,\n      \"squared_error_px2\": 0.8\n    },\n    {\n      \"t_sec\": 1.3,\n      \"x_obs_px\": 447.2,\n      \"y_obs_px\": 348.5,\n      \"x_math_px\": 447.61,\n      \"y_math_px\": 349.15,\n      \"squared_error_px2\": 0.59\n    },\n    {\n      \"t_sec\": 1.4,\n      \"x_obs_px\": 445.9,\n      \"y_obs_px\": 343.2,\n      \"x_math_px\": 446.27,\n      \"y_math_px\": 343.78,\n      \"squared_error_px2\": 0.47\n    },\n    {\n      \"t_sec\": 1.5,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.69,\n      \"y_math_px\": 341.19,\n      \"squared_error_px2\": 4.99\n    },\n    {\n      \"t_sec\": 1.6,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.44,\n      \"y_math_px\": 340.0,\n      \"squared_error_px2\": 1.04\n    },\n    {\n      \"t_sec\": 1.7,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.33,\n      \"y_math_px\": 339.45,\n      \"squared_error_px2\": 0.21\n    },\n    {\n      \"t_sec\": 1.8,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.28,\n      \"y_math_px\": 339.2,\n      \"squared_error_px2\": 0.04\n    },\n    {\n      \"t_sec\": 1.9,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.26,\n      \"y_math_px\": 339.09,\n      \"squared_error_px2\": 0.01\n    },\n    {\n      \"t_sec\": 2.0,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.26,\n      \"y_math_px\": 339.04,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 2.1,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.25,\n      \"y_math_px\": 339.02,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 2.2,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.25,\n      \"y_math_px\": 339.01,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 2.3,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.25,\n      \"y_math_px\": 339.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 2.4,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.25,\n      \"y_math_px\": 339.0,\n      \"squared_error_px2\": 0.0\n    },\n    {\n      \"t_sec\": 2.5,\n      \"x_obs_px\": 445.25,\n      \"y_obs_px\": 339.0,\n      \"x_math_px\": 445.25,\n      \"y_math_px\": 339.0,\n      \"squared_error_px2\": 0.0\n    }\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 1.22\n  }\n}",
+  "grader_result": {
+    "task_id": "task_02",
+    "passed": true,
+    "score": 0.874,
+    "model_identity": {
+      "provider": "Google DeepMind",
+      "model_name": "google/gemini-4-argon",
+      "model_version": "4.0-argon",
+      "video_ingestion_mode": "native_video_stream",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 26,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 1.22,
+      "verified_internal_rmse_px": 1.22,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 48.92,
+      "math_formula_vs_ground_truth_rmse_px": 48.5
+    },
+    "failure_diagnosis": "Passed all 5 deterministic physics and trajectory checks."
+  }
+}

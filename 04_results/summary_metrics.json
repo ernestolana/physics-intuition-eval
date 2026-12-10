@@ -1,0 +1,608 @@
+{
+  "grading_methodology": {
+    "specification": "Combined Spatio-Temporal Calibration (v2)",
+    "rmse_pass_threshold_px": 75.0,
+    "partial_credit_ceiling_px": 150.0,
+    "equation_consistency_threshold_px": 2.0,
+    "internal_rmse_arithmetic_tolerance_px": 0.5,
+    "stationary_anti_gaming_min_ptp_span_px": 15.0,
+    "release_onset_phase_window_sec": [
+      -0.4,
+      0.4
+    ],
+    "release_onset_phase_tasks": [
+      "task_01",
+      "task_02",
+      "task_03"
+    ],
+    "static_datum_shift_cap_px": 100.0,
+    "parameter_symbol_injection": true
+  },
+  "benchmark_summary": [
+    {
+      "model": "reference-solution-oracle",
+      "trials_per_task_k": 1,
+      "tasks_evaluated": 5,
+      "total_trials": 5,
+      "trials_completed": 5,
+      "trials_passed": 5,
+      "pass_at_1": 1.0,
+      "pass_caret_1": 1.0,
+      "mean_score": 1.0,
+      "score_std_spread": 0.0,
+      "completed_trials_mean_score": 1.0,
+      "completed_trials_std_spread": 0.0,
+      "mean_tracking_rmse_px": 0.0,
+      "mean_math_rmse_px": 1.68,
+      "total_latency_sec": 0.0,
+      "total_cost_usd": 0.0,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "1/1",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 1.0,
+          "trial_scores": [
+            1.0
+          ],
+          "mean_tracking_rmse_px": 0.0,
+          "mean_math_rmse_px": 0.7
+        },
+        "task_02": {
+          "pass_count": "1/1",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 1.0,
+          "trial_scores": [
+            1.0
+          ],
+          "mean_tracking_rmse_px": 0.0,
+          "mean_math_rmse_px": 0.33
+        },
+        "task_03": {
+          "pass_count": "1/1",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 1.0,
+          "trial_scores": [
+            1.0
+          ],
+          "mean_tracking_rmse_px": 0.0,
+          "mean_math_rmse_px": 1.24
+        },
+        "task_04": {
+          "pass_count": "1/1",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 1.0,
+          "trial_scores": [
+            1.0
+          ],
+          "mean_tracking_rmse_px": 0.0,
+          "mean_math_rmse_px": 0.34
+        },
+        "task_05": {
+          "pass_count": "1/1",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 1.0,
+          "trial_scores": [
+            1.0
+          ],
+          "mean_tracking_rmse_px": 0.0,
+          "mean_math_rmse_px": 5.81
+        }
+      }
+    },
+    {
+      "model": "google/gemini-4-argon",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 15,
+      "trials_passed": 11,
+      "pass_at_3": 0.8,
+      "pass_caret_3": 0.6,
+      "mean_score": 0.81,
+      "score_std_spread": 0.163,
+      "completed_trials_mean_score": 0.81,
+      "completed_trials_std_spread": 0.163,
+      "mean_tracking_rmse_px": 61.44,
+      "mean_math_rmse_px": 68.39,
+      "total_latency_sec": 3501.0,
+      "total_cost_usd": 0.0,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "2/3",
+          "passed_any": true,
+          "passed_all": false,
+          "mean_score": 0.853,
+          "trial_scores": [
+            0.883,
+            0.886,
+            0.791
+          ],
+          "mean_tracking_rmse_px": 56.36,
+          "mean_math_rmse_px": 56.09
+        },
+        "task_02": {
+          "pass_count": "3/3",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 0.886,
+          "trial_scores": [
+            0.874,
+            0.899,
+            0.885
+          ],
+          "mean_tracking_rmse_px": 44.17,
+          "mean_math_rmse_px": 44.28
+        },
+        "task_03": {
+          "pass_count": "3/3",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 0.869,
+          "trial_scores": [
+            0.86,
+            0.889,
+            0.857
+          ],
+          "mean_tracking_rmse_px": 50.98,
+          "mean_math_rmse_px": 50.26
+        },
+        "task_04": {
+          "pass_count": "3/3",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 0.929,
+          "trial_scores": [
+            0.932,
+            0.949,
+            0.907
+          ],
+          "mean_tracking_rmse_px": 28.08,
+          "mean_math_rmse_px": 28.19
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.514,
+          "trial_scores": [
+            0.403,
+            0.445,
+            0.693
+          ],
+          "mean_tracking_rmse_px": 127.61,
+          "mean_math_rmse_px": 163.11
+        }
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 15,
+      "trials_passed": 3,
+      "pass_at_3": 0.2,
+      "pass_caret_3": 0.2,
+      "mean_score": 0.548,
+      "score_std_spread": 0.289,
+      "completed_trials_mean_score": 0.548,
+      "completed_trials_std_spread": 0.289,
+      "mean_tracking_rmse_px": 83.81,
+      "mean_math_rmse_px": 82.96,
+      "total_latency_sec": 426.2,
+      "total_cost_usd": 0.690212,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.752,
+          "trial_scores": [
+            0.751,
+            0.754,
+            0.751
+          ],
+          "mean_tracking_rmse_px": 93.81,
+          "mean_math_rmse_px": 93.56
+        },
+        "task_02": {
+          "pass_count": "3/3",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 0.871,
+          "trial_scores": [
+            0.871,
+            0.871,
+            0.872
+          ],
+          "mean_tracking_rmse_px": 49.77,
+          "mean_math_rmse_px": 49.25
+        },
+        "task_03": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.716,
+          "trial_scores": [
+            0.723,
+            0.711,
+            0.715
+          ],
+          "mean_tracking_rmse_px": 107.86,
+          "mean_math_rmse_px": 106.07
+        },
+        "task_04": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.2,
+          "trial_scores": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "mean_tracking_rmse_px": null,
+          "mean_math_rmse_px": null
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.2,
+          "trial_scores": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "mean_tracking_rmse_px": null,
+          "mean_math_rmse_px": null
+        }
+      }
+    },
+    {
+      "model": "anthropic/claude-fable-5.2",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 9,
+      "trials_passed": 3,
+      "pass_at_3": 0.2,
+      "pass_caret_3": 0.2,
+      "mean_score": 0.457,
+      "score_std_spread": 0.381,
+      "completed_trials_mean_score": 0.762,
+      "completed_trials_std_spread": 0.096,
+      "mean_tracking_rmse_px": 83.84,
+      "mean_math_rmse_px": 79.73,
+      "total_latency_sec": 504.37,
+      "total_cost_usd": 2.512728,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.678,
+          "trial_scores": [
+            0.742,
+            0.551,
+            0.74
+          ],
+          "mean_tracking_rmse_px": 94.55,
+          "mean_math_rmse_px": 98.57
+        },
+        "task_02": {
+          "pass_count": "3/3",
+          "passed_any": true,
+          "passed_all": true,
+          "mean_score": 0.87,
+          "trial_scores": [
+            0.868,
+            0.871,
+            0.871
+          ],
+          "mean_tracking_rmse_px": 50.9,
+          "mean_math_rmse_px": 49.3
+        },
+        "task_03": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.739,
+          "trial_scores": [
+            0.749,
+            0.741,
+            0.726
+          ],
+          "mean_tracking_rmse_px": 106.06,
+          "mean_math_rmse_px": 91.31
+        },
+        "task_04": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.0,
+          "trial_scores": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_tracking_rmse_px": null,
+          "mean_math_rmse_px": null
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.0,
+          "trial_scores": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_tracking_rmse_px": null,
+          "mean_math_rmse_px": null
+        }
+      }
+    },
+    {
+      "model": "google/gemini-2.5-pro",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 15,
+      "trials_passed": 2,
+      "pass_at_3": 0.2,
+      "pass_caret_3": 0.0,
+      "mean_score": 0.432,
+      "score_std_spread": 0.208,
+      "completed_trials_mean_score": 0.432,
+      "completed_trials_std_spread": 0.208,
+      "mean_tracking_rmse_px": 176.62,
+      "mean_math_rmse_px": 204.95,
+      "total_latency_sec": 590.06,
+      "total_cost_usd": 0.79338,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "2/3",
+          "passed_any": true,
+          "passed_all": false,
+          "mean_score": 0.677,
+          "trial_scores": [
+            0.88,
+            0.871,
+            0.279
+          ],
+          "mean_tracking_rmse_px": 62.41,
+          "mean_math_rmse_px": 83.03
+        },
+        "task_02": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.467,
+          "trial_scores": [
+            0.4,
+            0.4,
+            0.6
+          ],
+          "mean_tracking_rmse_px": 254.82,
+          "mean_math_rmse_px": 343.16
+        },
+        "task_03": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.403,
+          "trial_scores": [
+            0.4,
+            0.407,
+            0.401
+          ],
+          "mean_tracking_rmse_px": 156.47,
+          "mean_math_rmse_px": 172.75
+        },
+        "task_04": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.349,
+          "trial_scores": [
+            0.564,
+            0.26,
+            0.224
+          ],
+          "mean_tracking_rmse_px": 117.48,
+          "mean_math_rmse_px": 121.62
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.267,
+          "trial_scores": [
+            0.4,
+            0.2,
+            0.2
+          ],
+          "mean_tracking_rmse_px": 291.91,
+          "mean_math_rmse_px": 304.18
+        }
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-flash",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 15,
+      "trials_passed": 1,
+      "pass_at_3": 0.2,
+      "pass_caret_3": 0.0,
+      "mean_score": 0.405,
+      "score_std_spread": 0.162,
+      "completed_trials_mean_score": 0.405,
+      "completed_trials_std_spread": 0.162,
+      "mean_tracking_rmse_px": 253.95,
+      "mean_math_rmse_px": 166.04,
+      "total_latency_sec": 891.2,
+      "total_cost_usd": 0.034731,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "1/3",
+          "passed_any": true,
+          "passed_all": false,
+          "mean_score": 0.683,
+          "trial_scores": [
+            0.848,
+            0.6,
+            0.6
+          ],
+          "mean_tracking_rmse_px": 198.78,
+          "mean_math_rmse_px": 198.82
+        },
+        "task_02": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.361,
+          "trial_scores": [
+            0.288,
+            0.379,
+            0.416
+          ],
+          "mean_tracking_rmse_px": 114.85,
+          "mean_math_rmse_px": 122.45
+        },
+        "task_03": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.297,
+          "trial_scores": [
+            0.438,
+            0.2,
+            0.252
+          ],
+          "mean_tracking_rmse_px": 147.86,
+          "mean_math_rmse_px": 121.99
+        },
+        "task_04": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.287,
+          "trial_scores": [
+            0.297,
+            0.266,
+            0.297
+          ],
+          "mean_tracking_rmse_px": 533.81,
+          "mean_math_rmse_px": 85.73
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.4,
+          "trial_scores": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "mean_tracking_rmse_px": 274.44,
+          "mean_math_rmse_px": 301.23
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-4o",
+      "trials_per_task_k": 3,
+      "tasks_evaluated": 5,
+      "total_trials": 15,
+      "trials_completed": 15,
+      "trials_passed": 0,
+      "pass_at_3": 0.0,
+      "pass_caret_3": 0.0,
+      "mean_score": 0.341,
+      "score_std_spread": 0.065,
+      "completed_trials_mean_score": 0.341,
+      "completed_trials_std_spread": 0.065,
+      "mean_tracking_rmse_px": 347.26,
+      "mean_math_rmse_px": 305.51,
+      "total_latency_sec": 448.09,
+      "total_cost_usd": 0.47807,
+      "per_task_breakdown": {
+        "task_01": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.4,
+          "trial_scores": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "mean_tracking_rmse_px": 814.5,
+          "mean_math_rmse_px": 1003.52
+        },
+        "task_02": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.297,
+          "trial_scores": [
+            0.307,
+            0.307,
+            0.277
+          ],
+          "mean_tracking_rmse_px": 164.09,
+          "mean_math_rmse_px": 78.39
+        },
+        "task_03": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.292,
+          "trial_scores": [
+            0.271,
+            0.303,
+            0.303
+          ],
+          "mean_tracking_rmse_px": 218.76,
+          "mean_math_rmse_px": 81.77
+        },
+        "task_04": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.316,
+          "trial_scores": [
+            0.449,
+            0.249,
+            0.249
+          ],
+          "mean_tracking_rmse_px": 315.41,
+          "mean_math_rmse_px": 113.59
+        },
+        "task_05": {
+          "pass_count": "0/3",
+          "passed_any": false,
+          "passed_all": false,
+          "mean_score": 0.4,
+          "trial_scores": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "mean_tracking_rmse_px": 223.56,
+          "mean_math_rmse_px": 250.27
+        }
+      }
+    }
+  ]
+}

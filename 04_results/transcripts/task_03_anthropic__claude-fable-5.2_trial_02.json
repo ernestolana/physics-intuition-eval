@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_03",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-10T04:50:53Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_03_prompt.md",
+    "video_file": "01_videos/task_03.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 42.03,
+    "openrouter_usage": {
+      "prompt_tokens": 4434,
+      "completion_tokens": 4381,
+      "total_tokens": 8815,
+      "cost": 0.210712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.210712,
+        "upstream_inference_prompt_cost": 0.035472,
+        "upstream_inference_completions_cost": 0.17524
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2419,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Anthropic\",\n    \"model_name\": \"Claude\",\n    \"model_version\": \"unknown\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1080,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 13\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Elastic-cord launch and recoil of a puck on a horizontal surface (damped spring-mass oscillation / elastic potential energy release)\",\n    \"governing_laws\": [\n      \"Hooke's law (elastic restoring force F = -k x)\",\n      \"Newton's second law\",\n      \"Conservation of energy with dissipation by kinetic friction and cord damping\"\n    ],\n    \"physical_explanation\": \"A puck tied to an elastic cord anchored at a fixed point on the table is pulled back and held at rest by a hand, storing elastic potential energy. On release (about t = 0.58 s) the cord tension accelerates the puck toward the anchor, converting elastic energy to kinetic energy. The puck overshoots the anchor, the cord re-tensions on the far side, and the puck decelerates, reverses and is pulled back toward the anchor. Friction and cord losses dissipate the energy quickly, so the motion is a strongly damped oscillation that settles near the anchor, with a small lateral drift.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"piecewise: static hold, then underdamped harmonic oscillation about the anchor equilibrium with lateral drift\",\n    \"x_equation_python\": \"571.0 - 48.0*(1.0 - math.exp(-((max(0.0, t - 0.85))/0.2)**2))\",\n    \"y_equation_python\": \"395.0 + 424.0*math.exp(-4.0*max(0.0, t - 0.58))*math.cos(9.0*max(0.0, t - 0.58))\",\n    \"parameters_px\": {\n      \"x0_px\": 571.0,\n      \"x_drift_amplitude_px\": 48.0,\n      \"x_drift_onset_sec\": 0.85,\n      \"x_drift_timescale_sec\": 0.2,\n      \"y_equilibrium_px\": 395.0,\n      \"y_amplitude_px\": 424.0,\n      \"damping_rate_per_sec\": 4.0,\n      \"angular_frequency_rad_per_sec\": 9.0,\n      \"release_time_sec\": 0.58\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.0, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.1, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.2, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.3, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.4, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.5, \"x_obs_px\": 570.94, \"y_obs_px\": 818.80, \"x_math_px\": 571.00, \"y_math_px\": 819.00, \"squared_error_px2\": 0.04},\n    {\"t_sec\": 0.6, \"x_obs_px\": 570.94, \"y_obs_px\": 789.46, \"x_math_px\": 571.00, \"y_math_px\": 780.08, \"squared_error_px2\": 87.99},\n    {\"t_sec\": 0.7, \"x_obs_px\": 570.94, \"y_obs_px\": 507.72, \"x_math_px\": 571.00, \"y_math_px\": 518.66, \"squared_error_px2\": 119.69},\n    {\"t_sec\": 0.8, \"x_obs_px\": 585.00, \"y_obs_px\": 270.00, \"x_math_px\": 571.00, \"y_math_px\": 325.03, \"squared_error_px2\": 3224.30},\n    {\"t_sec\": 0.9, \"x_obs_px\": 576.56, \"y_obs_px\": 193.70, \"x_math_px\": 568.09, \"y_math_px\": 281.12, \"squared_error_px2\": 7714.00},\n    {\"t_sec\": 1.0, \"x_obs_px\": 556.88, \"y_obs_px\": 305.22, \"x_math_px\": 550.35, \"y_math_px\": 331.54, \"squared_error_px2\": 735.38},\n    {\"t_sec\": 1.1, \"x_obs_px\": 534.38, \"y_obs_px\": 375.65, \"x_math_px\": 533.06, \"y_math_px\": 393.28, \"squared_error_px2\": 312.56},\n    {\"t_sec\": 1.2, \"x_obs_px\": 525.94, \"y_obs_px\": 390.33, \"x_math_px\": 525.24, \"y_math_px\": 422.09, \"squared_error_px2\": 1009.19}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 31.87\n  }\n}",
+  "grader_result": {
+    "task_id": "task_03",
+    "passed": false,
+    "score": 0.741,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 13,
+      "phenomenon_matched": true,
+      "phenomenon_check_note": "Matched acceptable phenomenon.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 31.87,
+      "verified_internal_rmse_px": 31.87,
+      "max_squared_error_row_diff_px2": 0.0,
+      "extracted_motion_vs_ground_truth_rmse_px": 109.09,
+      "math_formula_vs_ground_truth_rmse_px": 86.47
+    },
+    "failure_diagnosis": "Task 03 Failure: Miscalculated sigmoidal recoil inflection or Coulomb stopping position (math RMSE=86.5 px)"
+  }
+}

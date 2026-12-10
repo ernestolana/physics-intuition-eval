@@ -1,0 +1,64 @@
+{
+  "trial_metadata": {
+    "task_id": "task_01",
+    "trial_index": 2,
+    "timestamp_utc": "2026-11-10T04:45:20Z",
+    "model_requested": "anthropic/claude-fable-5.2",
+    "temperature": 0.2,
+    "prompt_file": "task_01_prompt.md",
+    "video_file": "01_videos/task_01.mp4",
+    "ingestion_mode_used": "sampled_frames",
+    "latency_sec": 66.9,
+    "openrouter_usage": {
+      "prompt_tokens": 10865,
+      "completion_tokens": 6739,
+      "total_tokens": 17604,
+      "cost": 0.35648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.35648,
+        "upstream_inference_prompt_cost": 0.08692,
+        "upstream_inference_completions_cost": 0.26956
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4337,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "raw_model_response": "{\n  \"model_identity\": {\n    \"provider\": \"Anthropic\",\n    \"model_name\": \"Claude\",\n    \"model_version\": \"unknown\",\n    \"video_ingestion_mode\": \"sampled_frames\",\n    \"clean_environment_assumed\": true,\n    \"shared_history_used\": false\n  },\n  \"video_metadata\": {\n    \"resolution_width_px\": 1920,\n    \"resolution_height_px\": 1080,\n    \"sampling_interval_sec\": 0.1,\n    \"num_samples_N\": 16\n  },\n  \"phenomenon_definition\": {\n    \"canonical_name\": \"Rolling motion of a cylinder on a horizontal surface (push-driven acceleration followed by free rolling with periodic speed modulation, consistent with an eccentric or unbalanced cylinder)\",\n    \"governing_laws\": [\n      \"Newton's second law for translation (F = m a)\",\n      \"Rotational dynamics about the centre of mass (tau = I alpha)\",\n      \"Rolling-without-slipping constraint (v = omega R)\",\n      \"Conservation of mechanical energy during free rolling (translational + rotational kinetic energy + gravitational potential energy of an offset centre of mass)\"\n    ],\n    \"physical_explanation\": \"A white cylinder lying on a horizontal wooden board is pushed by a rod from the left and accelerates from near rest, with static friction enforcing rolling without slipping. The rod drops away at about 0.6-0.8 s and the cylinder then rolls freely to the right. The marker sits near the end-face centre, so its height stays almost constant and it moves essentially horizontally. After release the horizontal speed is not constant: it dips and then rises again. This is consistent with a non-uniform mass distribution (centre of mass offset from the axis) exchanging gravitational potential and kinetic energy each revolution, possibly combined with a small marker offset from the axis; the cause is inferred from the speed pattern, not directly seen. The model is an empirical piecewise fit: a linear-plus-cubic displacement for the pushed phase and a constant drift plus sinusoidal modulation for the free-rolling phase.\"\n  },\n  \"mathematical_description_px\": {\n    \"regime_type\": \"piecewise: push-driven accelerating roll (t <= 0.8 s), then free rolling with sinusoidal speed modulation (t > 0.8 s); marker height approximately constant\",\n    \"x_equation_python\": \"(224.82 + 77.79*t + 496.86*t**3) if t <= 0.8 else (541.44 + 696.95*(t - 0.8) + 35.97*math.sin(7.5*(t - 0.8)))\",\n    \"y_equation_python\": \"597.61 + 0.0*t\",\n    \"parameters_px\": {\n      \"x0_px\": 224.82,\n      \"linear_velocity_phase1_px_per_s\": 77.79,\n      \"cubic_coefficient_phase1_px_per_s3\": 496.86,\n      \"transition_time_s\": 0.8,\n      \"x_at_transition_px\": 541.44,\n      \"mean_velocity_phase2_px_per_s\": 696.95,\n      \"modulation_amplitude_phase2_px\": 35.97,\n      \"modulation_angular_frequency_rad_per_s\": 7.5,\n      \"y0_px\": 597.61\n    }\n  },\n  \"trajectory_data_px\": [\n    {\"t_sec\": 0.0, \"x_obs_px\": 224.82, \"y_obs_px\": 598.03, \"x_math_px\": 224.82, \"y_math_px\": 597.61, \"squared_error_px2\": 0.18},\n    {\"t_sec\": 0.1, \"x_obs_px\": 233.82, \"y_obs_px\": 598.03, \"x_math_px\": 233.10, \"y_math_px\": 597.61, \"squared_error_px2\": 0.70},\n    {\"t_sec\": 0.2, \"x_obs_px\": 247.31, \"y_obs_px\": 598.03, \"x_math_px\": 244.35, \"y_math_px\": 597.61, \"squared_error_px2\": 8.94},\n    {\"t_sec\": 0.3, \"x_obs_px\": 263.04, \"y_obs_px\": 598.03, \"x_math_px\": 261.58, \"y_math_px\": 597.61, \"squared_error_px2\": 2.31},\n    {\"t_sec\": 0.4, \"x_obs_px\": 287.77, \"y_obs_px\": 598.03, \"x_math_px\": 287.74, \"y_math_px\": 597.61, \"squared_error_px2\": 0.18},\n    {\"t_sec\": 0.5, \"x_obs_px\": 323.75, \"y_obs_px\": 595.78, \"x_math_px\": 325.83, \"y_math_px\": 597.61, \"squared_error_px2\": 7.68},\n    {\"t_sec\": 0.6, \"x_obs_px\": 375.46, \"y_obs_px\": 593.54, \"x_math_px\": 378.81, \"y_math_px\": 597.61, \"squared_error_px2\": 27.78},\n    {\"t_sec\": 0.7, \"x_obs_px\": 449.65, \"y_obs_px\": 593.54, \"x_math_px\": 449.69, \"y_math_px\": 597.61, \"squared_error_px2\": 16.56},\n    {\"t_sec\": 0.8, \"x_obs_px\": 541.83, \"y_obs_px\": 593.54, \"x_math_px\": 541.44, \"y_math_px\": 597.61, \"squared_error_px2\": 16.71},\n    {\"t_sec\": 0.9, \"x_obs_px\": 636.25, \"y_obs_px\": 598.03, \"x_math_px\": 635.66, \"y_math_px\": 597.61, \"squared_error_px2\": 0.53},\n    {\"t_sec\": 1.0, \"x_obs_px\": 712.69, \"y_obs_px\": 600.28, \"x_math_px\": 716.71, \"y_math_px\": 597.61, \"squared_error_px2\": 23.29},\n    {\"t_sec\": 1.1, \"x_obs_px\": 771.15, \"y_obs_px\": 600.28, \"x_math_px\": 778.52, \"y_math_px\": 597.61, \"squared_error_px2\": 61.45},\n    {\"t_sec\": 1.2, \"x_obs_px\": 820.61, \"y_obs_px\": 602.53, \"x_math_px\": 825.30, \"y_math_px\": 597.61, \"squared_error_px2\": 46.21},\n    {\"t_sec\": 1.3, \"x_obs_px\": 870.07, \"y_obs_px\": 600.28, \"x_math_px\": 869.36, \"y_math_px\": 597.61, \"squared_error_px2\": 7.63},\n    {\"t_sec\": 1.4, \"x_obs_px\": 921.78, \"y_obs_px\": 598.03, \"x_math_px\": 924.45, \"y_math_px\": 597.61, \"squared_error_px2\": 7.31},\n    {\"t_sec\": 1.5, \"x_obs_px\": 995.97, \"y_obs_px\": 595.78, \"x_math_px\": 998.41, \"y_math_px\": 597.61, \"squared_error_px2\": 9.30}\n  ],\n  \"error_metrics\": {\n    \"model_computed_rmse_px\": 3.85\n  }\n}",
+  "grader_result": {
+    "task_id": "task_01",
+    "passed": false,
+    "score": 0.551,
+    "model_identity": {
+      "provider": "Anthropic",
+      "model_name": "Claude",
+      "model_version": "unknown",
+      "video_ingestion_mode": "sampled_frames",
+      "clean_environment_assumed": true,
+      "shared_history_used": false
+    },
+    "metrics": {
+      "trial_isolation_attested": true,
+      "resolution_metadata_matched": true,
+      "num_samples_reported": 16,
+      "phenomenon_matched": false,
+      "phenomenon_check_note": "Anti-gaming trigger: canonical_name is overly long or lists multiple unrelated phenomena.",
+      "equation_eval_consistency_rmse_px": 0.0,
+      "model_reported_internal_rmse_px": 3.85,
+      "verified_internal_rmse_px": 3.85,
+      "max_squared_error_row_diff_px2": 0.01,
+      "extracted_motion_vs_ground_truth_rmse_px": 94.52,
+      "math_formula_vs_ground_truth_rmse_px": 93.81
+    },
+    "failure_diagnosis": "Misclassified underlying physical phenomenon; Task 01 Failure: Modeled pure linear translation down the ramp, missing the curtate cycloid (trochoid) vertical modulation caused by the off-axis marker and eccentric wall load"
+  }
+}
