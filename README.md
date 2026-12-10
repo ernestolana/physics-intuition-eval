@@ -1,7 +1,7 @@
 # Physics Intuition Eval
 
 **Author:** Ernesto Lana  
-**Contact:** `e.p.lana@ieee.org` | `erla7397@expert.micro1.ai`
+**Contact:** `e.p.lana@ieee.org`
 
 ---
 
